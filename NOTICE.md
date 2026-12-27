@@ -26,6 +26,8 @@ PHerc1447 is held by the Biblioteca Nazionale di Napoli “Vittorio Emanuele III
 
 Ryan Campbell documented the reconstruction discrepancy in [Villa #3139](https://github.com/ScrollPrize/villa/issues/3139) and supplied [global transforms](https://github.com/campbelltron1/villa/tree/2c0d964e8919718f4cad0d76d32ce554c2900ac2/transforms-20261223). A same-acquisition alignment informed the search for calibration measurements used in the route through reconstruction C. That comparison uses a refitted field. Campbell's files are not redistributed.
 
+For prior work on canvas conventions, see Sebastien Chicoineau and Chris Thomas, [tifxyz-canvas-map](https://github.com/slchicoineau-creator/tifxyz-canvas-map/tree/21083f2de92c0bedf3081e7843ce84dd48c48e82), and their [Villa discussion](https://github.com/ScrollPrize/villa/issues/1912#issuecomment-6282845826). Their software maps between different renders of a segment. No code or lookup tables from that project are bundled here.
+
 Thanks to [ScrollPrize/villa and its contributors](https://github.com/ScrollPrize/villa/tree/c8f498097390750cf514c4029281f332ed863a15) for the deformation and tifxyz conventions and reference implementation. Changes include local CT matching across acquisitions, refitting, a periodic correction, inversion, vertex filtering, strict interpolation support, crop selection, resampling, analysis, packaging and visualization. CT display contrast can differ from stored uint8 intensities.
 
 This is independent, AI-assisted research. No endorsement by the data providers, contributors or prize organizers is implied.

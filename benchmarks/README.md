@@ -46,7 +46,7 @@ python benchmarks/verify_vertices.py --cache cache/study
 
 [match.py](match.py) implements an independent local matcher. It requires at least 97% positive values in each cube, subtracts Gaussian responses at σ 0.86 and 4 voxels and searches a 32³ central template within ±12 voxels by normalized cross-correlation. It rejects a boundary peak, a peak below 0.44, insufficient texture or separation below 0.035 outside the three-sample neighborhood. A symmetric gradient solve refines the displacement in both directions. Inconsistent or unstable shifts are rejected. Average the signed estimates, transform the offset through the linear part of the search pose and add the B seed. [metrics.py](metrics.py) measures the Euclidean distance from each map prediction to this common local target in B voxels. A reported discrepancy must be **strictly greater than 1**, or 8.139 µm.
 
-Position 58 hit the search boundary and 199 had a competing peak. Each block contributed 127 retained positions. The two measurements are image-based estimates from this scroll. They are not manual landmarks.
+Position 58 hit the search boundary and 199 had a competing peak. Each block contributed 127 retained positions. Local CT matching supplies the 254 retained estimates. No manual landmarks were used.
 
 | Map | > 1 in first 127 | > 1 in second 127 | Median | 95th percentile | Maximum |
 | --- | ---: | ---: | ---: | ---: | ---: |

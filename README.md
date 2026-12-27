@@ -124,7 +124,9 @@ The default benchmark refits the endpoint models, computes distances from saved 
 
 ## Prior work and rights
 
-Ryan Campbell documented the reconstruction discrepancy and transforms in [Villa #3139](https://github.com/ScrollPrize/villa/issues/3139). He explicitly excluded the separate 8.139 µm PHerc1447 scan. ScanPair addresses that acquisition. The route through C credits his same-acquisition work. This project makes no claim of priority over unpublished or later work. See also the community discussion of [pixel centres](https://github.com/ScrollPrize/villa/issues/2243), [sampling](https://github.com/ScrollPrize/villa/issues/2246) and the [w058 trace caveat](https://github.com/ScrollPrize/villa/issues/3076).
+Ryan Campbell documented the reconstruction discrepancy and transforms in [Villa #3139](https://github.com/ScrollPrize/villa/issues/3139). He explicitly excluded the separate 8.139 µm PHerc1447 scan. ScanPair addresses that acquisition. The route through C credits his same-acquisition work. This project makes no claim of priority over unpublished or later work.
+
+Sebastien Chicoineau and Chris Thomas’s [tifxyz-canvas-map](https://github.com/slchicoineau-creator/tifxyz-canvas-map/tree/21083f2de92c0bedf3081e7843ce84dd48c48e82) maps pixels between fine and coarse renders of one segment. Here the original raster stays fixed while the 3D mesh moves into the other acquisition. See also the community discussion of [pixel centres](https://github.com/ScrollPrize/villa/issues/2243), [sampling](https://github.com/ScrollPrize/villa/issues/2246) and the [w058 trace caveat](https://github.com/ScrollPrize/villa/issues/3076).
 
 Original code is [MIT](LICENSE). [Villa’s MIT notice](LICENSES/Villa-MIT.txt) is retained. PHerc1447 data, examples, measurements, maps, masks and figures are provided for noncommercial reuse with attribution under [CC BY-NC 4.0](LICENSES/CC-BY-NC-4.0.txt). See [full credits, sources and changes](NOTICE.md).
 
