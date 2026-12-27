@@ -1,0 +1,30 @@
+# Local state and credentials
+.env
+.env.*
+.netlify/
+.venv*/
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Build and test output
+node_modules/
+dist/
+build/
+__pycache__/
+*.egg-info/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+playwright-report/
+test-results/
+
+# Local CT caches and generated examples
+/cache/
+/output/
+/examples/output/
+*.zip
+*.zarr/
+*.pdf

@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#101315" />
+    <meta
+      name="description"
+      content="Explore matched CT layers of PHerc1447 at 116 and 99 keV. Inspect transferred surface traces, compare registration methods and export paired data."
+    />
+    <title>ScanPair · PHerc1447 CT comparison</title>
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="data/cases.json" as="fetch" crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" id="symbols" aria-hidden="true">
+      <symbol id="info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 16v-5m0-3v-.25" />
+      </symbol>
+      <symbol id="git" viewBox="0 0 24 24">
+        <path
+          d="M9 20v-2c-4 1-4-2-6-3m12 6v-3c0-1-.2-1.6-.8-2 4-.6 6.5-2.3 6.5-6.5 0-1.4-.5-2.8-1.7-3.8.3-1.2.3-2.3-.1-3.5-1.6 0-3 1-4.4 1.8a13 13 0 0 0-5 0C8 3.2 6.5 2.2 5 2.2c-.5 1.2-.5 2.3-.1 3.5-1.2 1-1.6 2.4-1.6 3.8 0 4.2 2.3 5.9 6.6 6.5-.5.4-.9.9-.9 2v3"
+        />
+      </symbol>
+      <symbol id="download" viewBox="0 0 24 24">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" />
+      </symbol>
+      <symbol id="compare" viewBox="0 0 24 24"><path d="M9 5H4v14h5m6-14h5v14h-5M12 2v20" /></symbol>
+      <symbol id="section" viewBox="0 0 24 24">
+        <path d="M3 5h18v5H3zM3 14h18v5H3zM9 2v20M4 7.5h3m8 9h4" />
+      </symbol>
+      <symbol id="cube" viewBox="0 0 24 24">
+        <path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10" />
+      </symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></symbol>
+      <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol>
+      <symbol id="fit" viewBox="0 0 24 24">
+        <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" />
+        <rect x="8" y="8" width="8" height="8" rx="1" />
+      </symbol>
+      <symbol id="full" viewBox="0 0 24 24">
+        <path d="M9 4H4v5m11-5h5v5m0 6v5h-5m-6 0H4v-5m0 5 6-6m4-4 6-6" />
+      </symbol>
+      <symbol id="left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6" /></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12" /></symbol>
+      <symbol id="back" viewBox="0 0 24 24"><path d="m6 9-3 3 3 3m-3-3h11c5 0 6-3 6-7" /></symbol>
+      <symbol id="layers" viewBox="0 0 24 24">
+        <path d="m12 3 10 5-10 5L2 8zm-9 10 9 4.5 9-4.5M3 17l9 4.5 9-4.5" />
+      </symbol>
+      <symbol id="target" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="7" />
+        <path d="M12 2v5m0 10v5M2 12h5m10 0h5" />
+      </symbol>
+      <symbol id="mask" viewBox="0 0 24 24">
+        <path d="M4 4h16v16H4zm1 7 6-6M4 18 18 4m-5 16 7-7" />
+      </symbol>
+      <symbol id="tint" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path fill="currentColor" stroke="none" d="M12 3a9 9 0 1 0 0 18z" />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></symbol>
+      <symbol id="plot" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15v-3m5 3V6m5 9V9" /></symbol>
+      <symbol id="link" viewBox="0 0 24 24">
+        <path d="m9 15 6-6m-5 0 4-4a4 4 0 0 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4" />
+      </symbol>
+    </svg>
+    <header class="mast">
+      <div class="bar">
+        <div class="brand">
+          <img src="mark.svg" width="35" height="35" alt="" />
+          <h1>ScanPair</h1>
+        </div>
+        <div class="identity">PHerc1447 <span>Paired CT viewer</span></div>
+        <nav aria-label="Project actions">
+          <button class="plain" data-dialog="guide" aria-label="Open viewer guide">
+            <svg><use href="#info" /></svg><span>Guide</span>
+          </button>
+          <a
+            class="plain"
+            href="https://github.com/YosanAI/vesuvius-scanpair"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub repository"
+            ><svg><use href="#git" /></svg><span>GitHub</span></a
+          >
+          <button class="primary" id="export" data-dialog="exportBox" disabled>
+            <svg><use href="#download" /></svg>Export<span class="wide"> pair</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="examples" aria-label="Measured examples">
+        <div class="side-heading">
+          <h2>Examples</h2>
+          <span class="counter" id="count">06</span>
+        </div>
+        <div id="exampleList" class="example-list"></div>
+        <label class="mobile-field" for="caseSelect"
+          ><span>Example</span>
+          <span class="select"
+            ><select id="caseSelect" aria-label="Example" disabled></select
+            ><svg><use href="#down" /></svg
+          ></span>
+        </label>
+        <button class="results-link" data-dialog="study">
+          <svg><use href="#plot" /></svg>All results<svg><use href="#arrow" /></svg>
+        </button>
+      </section>
+      <section id="viewer" class="viewer" aria-label="Paired CT viewer">
+        <div class="toolbar">
+          <div id="viewSwitch" class="segmented" role="group" aria-label="View">
+            <button data-view="compare" aria-pressed="true" title="Compare scans">
+              <svg><use href="#compare" /></svg>Compare
+            </button>
+            <button data-view="sections" aria-pressed="false" title="Aligned CT cross-sections">
+              <svg><use href="#section" /></svg>Sections
+            </button>
+            <button data-view="trace" aria-pressed="false" title="Rotate the 3D trace">
+              <svg><use href="#cube" /></svg>3D<span class="wide"> trace</span>
+            </button>
+          </div>
+          <div class="zoom" id="zoom">
+            <button id="zoomOut" aria-label="Zoom out" title="Zoom out (−)">
+              <svg><use href="#minus" /></svg>
+            </button>
+            <output id="zoomValue" aria-label="Zoom">1.0×</output>
+            <button id="zoomIn" aria-label="Zoom in" title="Zoom in (+)">
+              <svg><use href="#plus" /></svg>
+            </button>
+            <button id="reset" aria-label="Reset view" title="Reset view (0)">
+              <svg><use href="#fit" /></svg>
+            </button>
+            <button
+              id="expand"
+              aria-label="Expand viewer"
+              title="Expand or restore viewer (F)"
+              aria-pressed="false"
+            >
+              <svg><use href="#full" /></svg>
+            </button>
+          </div>
+        </div>
+        <div id="stage" class="stage" data-mode="compare">
+          <canvas
+            id="scene"
+            tabindex="0"
+            aria-label="Paired CT. Tap to probe, drag to pan, pinch or scroll to zoom. Use arrow keys to move the probe and brackets to change layers."
+          ></canvas>
+          <div class="badge a"><b>A</b>116 keV</div>
+          <div class="badge b"><b>B</b>99 keV</div>
+          <span id="ruler"></span>
+          <div id="cuts" class="segmented" role="group" aria-label="Section plane">
+            <button data-cut="x" aria-pressed="true">Trace X</button>
+            <button data-cut="y" aria-pressed="false">Trace Y</button>
+            <button data-cut="axial" aria-pressed="false">Axial CT</button>
+          </div>
+          <div
+            id="divider"
+            role="slider"
+            aria-label="Comparison divider"
+            aria-valuenow="50"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            tabindex="0"
+          >
+            <span
+              ><svg><use href="#left" /></svg><svg><use href="#right" /></svg
+            ></span>
+          </div>
+          <div id="status">
+            <div class="spinner"></div>
+            <p id="loadMessage" role="status">Loading measured layers…</p>
+            <button id="retry" hidden>Try again</button>
+          </div>
+          <button id="returnProbe" hidden>
+            <svg><use href="#target" /></svg>Find probe
+          </button>
+        </div>
+        <div class="layer-panel">
+          <label for="layer"
+            ><svg><use href="#layers" /></svg>Layer <strong id="k">15</strong><span> / 30</span></label
+          >
+          <output id="depth" for="layer">0.00 µm</output>
+          <div class="layer-row">
+            <button id="prev" aria-label="Previous layer" title="Previous layer ([)">
+              <svg><use href="#left" /></svg>
+            </button>
+            <input type="range" min="0" max="30" step="1" value="15" id="layer" aria-label="Layer" />
+            <button id="next" aria-label="Next layer" title="Next layer (])">
+              <svg><use href="#right" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="status-row">
+          <span id="viewHint">Drag the divider · Click to probe · Scroll to zoom</span>
+          <button id="copyLink" class="text" title="Copy a link to this view">
+            <svg><use href="#link" /></svg>Copy view
+          </button>
+        </div>
+      </section>
+      <section class="method" aria-label="Registration method">
+        <label for="method"
+          ><span>Registration<span class="wide"> method</span></span>
+          <span class="select"
+            ><select id="method" disabled>
+              <option value="direct">Direct map</option>
+              <option value="spline">Plain spline</option>
+              <option value="composed">Via C</option>
+              <option value="affine">Affine only</option></select
+            ><svg><use href="#down" /></svg
+          ></span>
+        </label>
+      </section>
+      <aside class="inspector" aria-label="Inspection">
+        <div id="display">
+          <button role="switch" aria-checked="true" id="color">
+            <svg><use href="#tint" /></svg>Tint scans<span class="switch"></span>
+          </button>
+          <button role="switch" aria-checked="false" id="validity">
+            <svg><use href="#mask" /></svg>Validity<span class="wide"> overlay</span
+            ><span class="switch"></span>
+          </button>
+          <div id="legend" hidden>
+            <div><i class="warm"></i>A only<i class="cool"></i>B only</div>
+            <div><i class="blank"></i>Neither<i class="ok"></i>Both</div>
+            <small id="legendNote"></small>
+          </div>
+        </div>
+        <section class="probe">
+          <div class="side-heading">
+            <h2>
+              <svg><use href="#target" /></svg>Pixel probe
+            </h2>
+            <span class="valid" id="support">—</span>
+          </div>
+          <div class="xy">
+            <label
+              >X<input id="px" type="number" aria-label="Surface X" inputmode="numeric" disabled
+            /></label>
+            <label
+              >Y<input id="py" type="number" aria-label="Surface Y" inputmode="numeric" disabled
+            /></label>
+          </div>
+          <div class="signals">
+            <div>
+              <span class="warm"><b>A</b> 116 keV</span><strong id="aValue">—</strong>
+            </div>
+            <div>
+              <span class="cool"><b>B</b> 99 keV</span><strong id="bValue">—</strong>
+            </div>
+          </div>
+          <div class="profile-title"><span>Intensity by layer</span><span>0–255</span></div>
+          <canvas
+            id="profile"
+            tabindex="0"
+            role="slider"
+            aria-label="Intensity profile, choose a layer"
+            aria-valuenow="15"
+            aria-valuemin="0"
+            aria-valuemax="30"
+          ></canvas>
+          <details id="coords">
+            <summary>
+              Native coordinates<svg><use href="#down" /></svg>
+            </summary>
+            <div class="mono" id="nativeA"></div>
+            <div class="mono" id="nativeB"></div>
+            <small
+              >Nominal XYZ voxel centres at the chosen depth. A intensities come from the published
+              layers.</small
+            >
+          </details>
+        </section>
+        <section class="window">
+          <div class="side-heading">
+            <h2>Window metrics</h2>
+            <span class="mono" id="siteId">—</span>
+          </div>
+          <div class="scores">
+            <div><small id="scoreLabel">Texture r</small><strong id="texture">—</strong></div>
+            <div><small id="depthLabel">Exact depth</small><strong id="matches">—</strong></div>
+          </div>
+          <p id="note"></p>
+          <button class="text" data-dialog="study">
+            How these scores work<svg><use href="#right" /></svg>
+          </button>
+        </section>
+      </aside>
+    </main>
+    <footer>
+      <div>
+        <span>Trace <span id="segment" class="mono">—</span></span
+        ><span class="mono" id="extent"></span>
+      </div>
+      <div>
+        <button data-dialog="guide" class="text">Data &amp; credits</button
+        ><a
+          href="https://creativecommons.org/licenses/by-nc/4.0/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >CC BY-NC 4.0<svg><use href="#arrow" /></svg
+        ></a>
+      </div>
+    </footer>
+    <div class="pocket" aria-hidden="true">
+      <div>
+        <span id="quickPoint">—</span>
+        <div>
+          <span class="warm">A <strong id="quickA">—</strong></span>
+          <span class="cool">B <strong id="quickB">—</strong></span>
+        </div>
+      </div>
+    </div>
+    <noscript>JavaScript is required to sample and compare the two scans.</noscript>
+    <div role="status" id="toast" hidden></div>
+    <dialog id="guide" aria-labelledby="guideTitle">
+      <div class="dialog-head">
+        <h2 id="guideTitle">Reading a scan pair</h2>
+        <button data-close aria-label="Close guide">
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <p>
+        PHerc1447 was scanned twice at ESRF Grenoble. ScanPair takes a trace drawn on the earlier volume,
+        moves the vertices into the second scan, and samples the surrounding CT. All six examples use
+        measured intensities.
+      </p>
+      <div class="volume-legend">
+        <div>
+          <b class="warm">A · 116 keV</b><span>8.640 µm per voxel</span><code>20250521151220</code>
+        </div>
+        <div>
+          <b class="cool">B · 99 keV</b><span>8.139 µm per voxel</span><code>20261223111419</code>
+        </div>
+      </div>
+      <h3>Compare, probe and rotate</h3>
+      <p>
+        Drag the split line to reveal more of either scan. Use the wheel, pinch or zoom buttons. Drag the
+        image to pan both scans together. Pick any point or enter its full surface X and Y. The probe
+        shows original 8-bit values. The small profile plots A in amber and B in cyan from layer 0 to 30,
+        with gaps for missing samples. Pick a layer on the plot to inspect it. A warm tint marks A and a
+        cool tint marks B. Both use the same display contrast. The display clips values outside its
+        contrast window while numeric exports preserve the full range.
+      </p>
+      <p>
+        <b>Sections</b> shows two aligned CT cuts through the probe along the trace’s X and Y axes. Rows
+        run through all 31 depths. Layer 15 lies on the trace. Each step toward 0 moves 8.64 µm along its
+        oriented normal. This is a curved reslice, separate from an axial scanner slice. Tap a curved
+        section to change the probe and layer. Axial CT holds native A Z fixed near the window centre and
+        samples B at the transformed A coordinates. Its axial probe is separate from the trace probe.
+      </p>
+      <p>
+        <b>3D trace</b> shows the transferred B mesh, with the selected window in amber. Drag to turn it.
+        The geometry is drawn in B voxel coordinates. A blank gap indicates missing support.
+      </p>
+      <h3>Support and limitations</h3>
+      <p>
+        Green marks positive support in both images. Amber means A only, cyan B only, and dark hatching
+        neither. A needs a present source tile and positive intensity. B requires a complete 4 × 4
+        neighborhood of valid vertices and at least 99.9999% interpolation weight on positive CT. Missing
+        samples carry no negative label.
+      </p>
+      <p>
+        The default direct map includes a periodic correction. The plain spline and affine use the same
+        1,270 calibration pairs. Via C uses another 116 keV reconstruction of A before the spline to B. C
+        adds a separate registration step. No setting verifies sheet identity, establishes ink presence
+        or proves a reading.
+      </p>
+      <h3>Keyboard</h3>
+      <dl class="keys">
+        <dt>← ↑ ↓ →</dt>
+        <dd>Move the focused probe, divider or trace</dd>
+        <dt>[ &nbsp; ]</dt>
+        <dd>Step a layer</dd>
+        <dt>− &nbsp; + &nbsp; 0</dt>
+        <dd>Zoom out, in or reset</dd>
+        <dt>V &nbsp; T</dt>
+        <dd>Toggle validity or tint</dd>
+        <dt>F &nbsp; Esc</dt>
+        <dd>Expand or return</dd>
+      </dl>
+      <h3>Data and credits</h3>
+      <p>
+        PHerc1447, Biblioteca Nazionale di Napoli “Vittorio Emanuele III”, Officina dei Papiri
+        Ercolanesi. Giorgio Angelotti et al., <i>Vesuvius Challenge – CT Scans of Herculaneum Papyri</i>.
+        Thanks to the Vesuvius Challenge tracing and rendering teams, the Villa contributors and Ryan
+        Campbell for the
+        <a
+          href="https://github.com/ScrollPrize/villa/issues/3139"
+          target="_blank"
+          rel="noopener noreferrer"
+          >reconstruction work</a
+        >.
+      </p>
+      <p>
+        Independent, AI-assisted software by YosanAI, MIT.
+        <a href="https://scrollprize.org/data" target="_blank" rel="noopener noreferrer">Data</a>,
+        cropped and resampled images, numerical maps, masks and exports are
+        <a
+          href="https://creativecommons.org/licenses/by-nc/4.0/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >CC BY-NC 4.0</a
+        >. Please retain attribution. No endorsement is implied.
+      </p>
+    </dialog>
+    <dialog id="study" aria-labelledby="studyTitle">
+      <div class="dialog-head">
+        <h2 id="studyTitle">Across 48 windows</h2>
+        <button data-close aria-label="Close results">
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <p>
+        Each of 16 traces contributes three windows. The checkpoint is separate. We compared 28 query
+        layers against all 31 candidates. Layers 11, 15 and 19 were reserved for a secondary check.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Method</th>
+            <th>Texture r</th>
+            <th>A → B</th>
+            <th>B → A</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="best">
+            <th>Direct</th>
+            <td>0.85746</td>
+            <td>1,228</td>
+            <td>1,232</td>
+          </tr>
+          <tr>
+            <th>Spline</th>
+            <td>0.83960</td>
+            <td>1,102</td>
+            <td>1,098</td>
+          </tr>
+          <tr>
+            <th>Via C</th>
+            <td>0.85553</td>
+            <td>1,188</td>
+            <td>1,195</td>
+          </tr>
+          <tr>
+            <th>Affine</th>
+            <td>−0.00131</td>
+            <td>71</td>
+            <td>58</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Both depth columns count unique same-index matches out of 1,344 queries. All 116 direct forward
+        misses were one layer away. Two windows touched earlier coarse search regions. Omitting them
+        gives 1,172 direct and 1,046 spline forward matches in 1,288 queries.
+      </p>
+      <p>
+        <b>Texture r</b> averages Pearson correlations of equally indexed, spatially filtered layers. The
+        analysis uses only shared support across all methods and depths with a 14-pixel border around
+        each included position. <b>Exact depth</b> counts how often the strongest match in B has the
+        requested A index. The window scores stay fixed as you move the probe.
+      </p>
+      <p>
+        The direct map has higher texture agreement in 40 of 48 windows against the spline and 24 of 48
+        against the route via C. Its +0.00193 mean gain over C falls short of the planned +0.005
+        threshold.
+      </p>
+      <p>
+        In a separate check at 254 retained CT positions, the discrepancy from local image matching
+        exceeded one B voxel 61 times for the spline, 17 for direct and 13 via C. Two ambiguous positions
+        were excluded. These measurements come from a single scroll. The queries are correlated.
+      </p>
+    </dialog>
+    <dialog id="exportBox" aria-labelledby="exportTitle">
+      <div class="dialog-head">
+        <h2 id="exportTitle">Export paired crop</h2>
+        <button data-close aria-label="Close export">
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <p class="mono" id="exportId"></p>
+      <p>
+        The NumPy archive includes both untinted CT channels, the four-state support mask, source
+        presence, both trace grids and JSON metadata for the displayed window. Pan and zoom affect only
+        the display.
+      </p>
+      <fieldset>
+        <legend>Layers</legend>
+        <label><input type="radio" name="scope" value="all" checked />All 31 layers</label>
+        <label
+          ><input type="radio" name="scope" value="one" />Current layer <span id="exportLayer"></span
+        ></label>
+      </fieldset>
+      <p class="restriction">
+        Research data under
+        <a
+          href="https://creativecommons.org/licenses/by-nc/4.0/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >CC BY-NC 4.0</a
+        >. Noncommercial reuse requires credit and a statement of changes.
+      </p>
+      <button id="downloadBtn" class="primary">
+        <svg><use href="#download" /></svg>Download .npz
+      </button>
+    </dialog>
+  </body>
+</html>

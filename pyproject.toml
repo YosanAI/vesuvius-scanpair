@@ -1,0 +1,41 @@
+[build-system]
+requires = ["uv_build==0.13.9"]
+build-backend = "uv_build"
+
+[project]
+name = "vesuvius-scanpair"
+version = "1.0.0"
+description = "Transfer PHerc1447 traces between 116 keV and 99 keV CT and compare matched surface layers."
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+authors = [{name = "YosanAI"}]
+license = "MIT AND CC-BY-NC-4.0"
+license-files = ["LICENSE", "LICENSES/*.txt", "NOTICE.md"]
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "tifffile==2026.12.12",
+    "imagecodecs==2026.11.11",
+    "numcodecs==0.18.0",
+    "google-crc32c==1.9.1",
+    "vc-delta3d==0.3.2",
+    "requests==2.34.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0", "zarr==3.5.0"]
+viewer = ["playwright==1.66.1", "pillow==13.0.0"]
+
+[project.scripts]
+scanpair = "scanpair.cli:main"
+
+[tool.uv.build-backend]
+module-name = "scanpair"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

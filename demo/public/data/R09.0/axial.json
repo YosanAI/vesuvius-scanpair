@@ -1,0 +1,46 @@
+{
+  "A": {
+    "bounds": [
+      [
+        4889,
+        4326,
+        22084
+      ],
+      [
+        5017,
+        4454,
+        22085
+      ]
+    ],
+    "hash": "4728581041d127f8606474f3e7f61dc4e967d9a79d4e8ae36c9c81583f5c9fff"
+  },
+  "B": {
+    "bounds": [
+      [
+        3639,
+        4448,
+        22333
+      ],
+      [
+        3778,
+        4595,
+        22336
+      ]
+    ],
+    "hash": "2fc64a5d8dc5e9de9a1e7aebe79b35349ea58be513fea3eb5adbf45c51ee41c1"
+  },
+  "channels": [
+    "original",
+    "direct",
+    "affine",
+    "spline",
+    "composed"
+  ],
+  "samples": "3ed8888fcd9a796fab04696ed47617175ce5d6e8a99610148291e26992f73643",
+  "center": [
+    4952.860035612714,
+    4389.651896759402,
+    22084.218023043126
+  ],
+  "sha256": "6f5af30ad8634f85be4eb3c366926ebf7b1e51859a6ff9e2e4ba2e2a4700cc05"
+}

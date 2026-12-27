@@ -1,0 +1,258 @@
+{
+  "20250502180708": {
+    "width": 3540,
+    "height": 2660,
+    "total": 2160,
+    "examined": 2160,
+    "selected": 0,
+    "skipped": {
+      "empty geometry": 1956,
+      "empty support": 116,
+      "limited geometry": 88
+    },
+    "previous": 0,
+    "prefix_hash": "da6061756db06ba1e9c1d882e0b5d89d6b9e9ae0bd6dea46f4b27e3612337b18"
+  },
+  "20250502180748": {
+    "width": 2240,
+    "height": 4120,
+    "total": 2142,
+    "examined": 82,
+    "selected": 3,
+    "skipped": {
+      "empty geometry": 57,
+      "near old window": 9,
+      "limited geometry": 9,
+      "same surface spacing": 1,
+      "empty support": 3
+    },
+    "previous": 9,
+    "prefix_hash": "b7fa57a1ff29ade73f3708c3ec00e4da45cab5ea90fbe400e2964b0fdc7bbdbe"
+  },
+  "20250502182142": {
+    "width": 2560,
+    "height": 3760,
+    "total": 2223,
+    "examined": 20,
+    "selected": 3,
+    "skipped": {
+      "limited geometry": 2,
+      "empty geometry": 10,
+      "empty support": 3,
+      "near old window": 1,
+      "same surface spacing": 1
+    },
+    "previous": 10,
+    "prefix_hash": "870876aeda64876757f45c68e213e638cf9e6edb076a38378f675bfe38e90b6a"
+  },
+  "20250502182456": {
+    "width": 3240,
+    "height": 4720,
+    "total": 3528,
+    "examined": 45,
+    "selected": 3,
+    "skipped": {
+      "empty geometry": 32,
+      "empty support": 2,
+      "near old window": 2,
+      "limited geometry": 5,
+      "same surface spacing": 1
+    },
+    "previous": 9,
+    "prefix_hash": "5c1691ae0becbcabc8639d710c8527ee2a4337d5d9879f18752db59418c126a6"
+  },
+  "20250502183138": {
+    "width": 2120,
+    "height": 3220,
+    "total": 1568,
+    "examined": 95,
+    "selected": 3,
+    "skipped": {
+      "empty geometry": 61,
+      "limited geometry": 13,
+      "same surface spacing": 8,
+      "empty support": 6,
+      "near old window": 4
+    },
+    "previous": 2,
+    "prefix_hash": "886e5e7628573c4be5f79c8bbdee64ac3fdb0033c04821a0acd5e88a6f8d9750"
+  },
+  "20250502183421": {
+    "width": 3860,
+    "height": 3820,
+    "total": 3422,
+    "examined": 82,
+    "selected": 3,
+    "skipped": {
+      "empty support": 5,
+      "empty geometry": 53,
+      "limited geometry": 8,
+      "overlapping native source": 6,
+      "near old window": 3,
+      "same surface spacing": 4
+    },
+    "previous": 8,
+    "prefix_hash": "6d2c56cdc52938c9415ce8b42464e0417d3924a0353c3abd5935d85eaf62a9ce"
+  },
+  "20250502184201": {
+    "width": 2220,
+    "height": 3580,
+    "total": 1782,
+    "examined": 26,
+    "selected": 3,
+    "skipped": {
+      "empty geometry": 15,
+      "near old window": 4,
+      "limited geometry": 1,
+      "empty support": 2,
+      "same surface spacing": 1
+    },
+    "previous": 9,
+    "prefix_hash": "dd4eb7729440669c56fa056dd7a5e698a1baaac11a755f6cc41083caaeeea503"
+  },
+  "20250502184658": {
+    "width": 2860,
+    "height": 4220,
+    "total": 2752,
+    "examined": 94,
+    "selected": 3,
+    "skipped": {
+      "empty geometry": 65,
+      "near old window": 5,
+      "limited geometry": 10,
+      "empty support": 9,
+      "overlapping native source": 1,
+      "same surface spacing": 1
+    },
+    "previous": 8,
+    "prefix_hash": "b4ccdc9dca402337ac89e2bd8b5d22ddb7425336173033e490f6af090be915f8"
+  },
+  "20250502184845": {
+    "width": 2200,
+    "height": 4620,
+    "total": 2343,
+    "examined": 24,
+    "selected": 3,
+    "skipped": {
+      "empty geometry": 14,
+      "near old window": 2,
+      "empty support": 2,
+      "same surface spacing": 1,
+      "limited geometry": 2
+    },
+    "previous": 8,
+    "prefix_hash": "71882f27fe12d6b3b81f1258d689e164721910e343c26a408803e164bce2e821"
+  },
+  "20250502185519": {
+    "width": 2660,
+    "height": 3200,
+    "total": 1960,
+    "examined": 19,
+    "selected": 3,
+    "skipped": {
+      "near old window": 4,
+      "empty geometry": 9,
+      "same surface spacing": 1,
+      "limited geometry": 1,
+      "empty support": 1
+    },
+    "previous": 7,
+    "prefix_hash": "48f30a224d20ee86894a03eca4dd1584fca42b2b035534cce96a0f3af8dfdcae"
+  },
+  "20250502205333": {
+    "width": 2580,
+    "height": 3760,
+    "total": 2223,
+    "examined": 6,
+    "selected": 3,
+    "skipped": {
+      "empty support": 1,
+      "empty geometry": 1,
+      "limited geometry": 1
+    },
+    "previous": 10,
+    "prefix_hash": "69107a4085e3c4df1c5ca7964da2a3654c6a43f9b488c4052147fa6ec6d22e9e"
+  },
+  "20250703025628": {
+    "width": 4260,
+    "height": 4100,
+    "total": 4095,
+    "examined": 25,
+    "selected": 3,
+    "skipped": {
+      "empty support": 7,
+      "empty geometry": 8,
+      "limited geometry": 7
+    },
+    "previous": 10,
+    "prefix_hash": "801467df62ba8503818053fbfc4a2079cca88d2da182b3ef32e1f4b67f77465f"
+  },
+  "20250703034159": {
+    "width": 5220,
+    "height": 3620,
+    "total": 4400,
+    "examined": 18,
+    "selected": 3,
+    "skipped": {
+      "empty support": 5,
+      "near old window": 2,
+      "empty geometry": 6,
+      "limited geometry": 2
+    },
+    "previous": 10,
+    "prefix_hash": "3a926fbe366536aa432955bbb6a08166b1a845ff5878484dd71a16daea5af35c"
+  },
+  "20251105093211": {
+    "width": 8220,
+    "height": 13640,
+    "total": 26924,
+    "examined": 75,
+    "selected": 3,
+    "skipped": {
+      "empty geometry": 64,
+      "limited geometry": 3,
+      "empty support": 4,
+      "near old window": 1
+    },
+    "previous": 10,
+    "prefix_hash": "ed84a561c5247c47f1335d8a01c6b31ad7861ce68e907c8975e396e109a6334b"
+  },
+  "20260928183143": {
+    "width": 8080,
+    "height": 4580,
+    "total": 8750,
+    "examined": 4,
+    "selected": 3,
+    "skipped": {
+      "empty support": 1
+    },
+    "previous": 11,
+    "prefix_hash": "13718cb324f6e3d54a486875f1c2b58c7eebfecaaea76fea64b700f7aff15f9e"
+  },
+  "20260928183144": {
+    "width": 8400,
+    "height": 4620,
+    "total": 9230,
+    "examined": 7,
+    "selected": 3,
+    "skipped": {
+      "empty support": 1,
+      "empty geometry": 3
+    },
+    "previous": 10,
+    "prefix_hash": "5d008af2f453dc38a6919aeaf3b72bbbbe6efa2307b585f34d9fb75b14e95d4f"
+  },
+  "20260928183145": {
+    "width": 8760,
+    "height": 4760,
+    "total": 9855,
+    "examined": 6,
+    "selected": 3,
+    "skipped": {
+      "empty geometry": 2,
+      "near old window": 1
+    },
+    "previous": 10,
+    "prefix_hash": "4c4515c5ef01a1ffc261d86380e579f9b36574d93c0160e644168c4f622a02fc"
+  }
+}

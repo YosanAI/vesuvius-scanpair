@@ -1,0 +1,9 @@
+{
+  "catalog.json": "2b18bb8097c546c496fbe941f2589ae292c6918bf059be7d16a6ad2a2207450b",
+  "direct.npz": "b09363e6281c3334760b4d011ea07f49659da9df492588cc30673ea44b1267a6",
+  "example.npz": "6bb3e31a1d777a2afc4cf7c5580d5d71553931ac5eba6ba2626cbeeab51795df",
+  "reconstruction.npz": "be5678d467869c70d0ac117e0b7c2858f61c8bc19f14652d7c475c17c9cef620",
+  "second.npz": "6e76f9084edc8dbb4da3f99143821d9ccc86d0e2dd0d978c9423055e9eb1f93f",
+  "spline.npz": "32fd03de9e6bd092ad1fe461d62e86687818e58d2b20e24e02cc61ea5d0f8205",
+  "support.npz": "e84cfbfbf345a689342aa669eeda3de895c5580b92e29b23deb73bc7a51b6c28"
+}
