@@ -198,10 +198,76 @@ def axial(path):
     img.save(path, optimize=True)
 
 
+def whole_surface(path, store):
+    """Draw the whole centre layer with two unscaled excerpts and a measured edge."""
+    import whole_trace as whole
+
+    spec = whole.plan()
+    whole.verify(store, spec)
+    group = whole.zarr.open_group(store, mode="r", zarr_format=2)
+    data = group["0"][:, 15]
+    mask = group["labels/support/0"][15]
+    if not np.array_equal(mask, (data[0] > 0) + 2 * (data[1] > 0)):
+        raise ValueError("Inconsistent centre-layer labels")
+    if data[:, 2139, 1663].tolist() != [132, 138] or mask[2139, 1663] != 3:
+        raise ValueError("Checkpoint changed")
+    n = int((mask == 3).sum())
+    img = Image.new("RGB", (W, 1260), BG)
+    d = ImageDraw.Draw(img)
+    text(d, 32, 22, "One trace across two acquisitions", 31, INK, True)
+    text(d, 1140, 31, whole.SEG, 19, GRAY, False, "ra")
+    text(
+        d,
+        32,
+        66,
+        f"Layer 15    /    3,240 × 2,980 surface pixels    /    {n:,} supported in both scans",
+        20,
+        GRAY,
+    )
+    text(d, 32, 107, "A    116 keV     ·     Original layers", 22, A_COLOR, True)
+    text(d, 600, 107, "B    99 keV     ·     Direct transfer", 22, B_COLOR, True)
+    # The full panels are reduced by six. The detail panels are shown at 1:1.
+    details = [(1932, 300, 693, "1", HIT), (1393, 2043, 982, "2", MISS)]
+    for col, pos in enumerate((32, 600)):
+        plane = Image.fromarray(
+            np.rint(np.clip((data[col].astype(float) - 27) * 1.68, 0, 255)).astype("u1")
+        )
+        img.paste(plane.resize((540, 497), Image.Resampling.BOX), (pos, 146))
+        for x, y, top, label, color in details:
+            crop = plane.crop((x, y, x + 540, y + 192))
+            img.paste(crop, (pos, top + 5))
+            left, up = pos + round(x / 6), 146 + round(y * 497 / 2980)
+            box = (left, up, left + 90, up + 32)
+            d.rectangle((left - 1, up - 1, left + 91, up + 33), outline=BG, width=4)
+            d.rectangle(box, outline=color, width=2)
+            d.rectangle((left - 26, up, left - 2, up + 25), fill=color)
+            text(d, left - 14, up + 2, label, 17, BG, True, "ma")
+        # Leave the central pixel visible inside the marker.
+        px, py = pos + 1663 - details[1][0], details[1][2] + 5 + 2139 - details[1][1]
+        for r, color, width in [(10, BG, 4), (9, MISS, 2)]:
+            d.ellipse((px - r, py - r, px + r, py + r), outline=color, width=width)
+    text(d, 32, 659, "1    Fiber detail", 21, HIT, True)
+    text(d, 1140, 660, "X 1932     Y 300      ·      540 × 192 px", 18, GRAY, False, "ra")
+    text(d, 32, 901, "Both panels use the same surface coordinates and grayscale window.", 18, GRAY)
+    d.line((32, 937, 1140, 937), fill=LINE)
+    text(d, 32, 951, "2    Mask edge", 21, MISS, True)
+    text(d, 1140, 953, "X 1393     Y 2043      ·      540 × 192 px", 18, GRAY, False, "ra")
+    text(d, 32, 1184, "Circle    /    X 1663    Y 2139", 18, MISS, True)
+    text(d, 432, 1184, "A   132", 18, A_COLOR, True)
+    text(d, 600, 1184, "B   138", 18, B_COLOR, True)
+    text(d, 1140, 1184, "Zero fill marks missing support.", 18, GRAY, False, "ra")
+    end(d, 1214)
+    img.save(path, optimize=True)
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", type=Path, required=True, help="New directory")
-    target = p.parse_args().out
+    p.add_argument("--whole", type=Path, help="Also illustrate the complete checked OME-Zarr pair")
+    args = p.parse_args()
+    target = args.out
     target.mkdir(parents=True, exist_ok=False)
     surfaces(target / "surface.png")
     axial(target / "axial.png")
+    if args.whole:
+        whole_surface(target / "trace.png", args.whole)

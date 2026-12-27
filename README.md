@@ -1,6 +1,6 @@
 # ScanPair · PHerc1447
 
-**[Compare the two CT scans in your browser](https://vesuvius-scanpair.netlify.app/)** · [Rebuild a crop](#rebuild-a-real-crop) · [Check the evidence](benchmarks/README.md) · [Data and credit](NOTICE.md)
+**[Compare the two CT scans in your browser](https://vesuvius-scanpair.netlify.app/)** · [Rebuild a crop](#rebuild-a-real-crop) · [See a full trace](#need-the-whole-trace) · [Check the evidence](benchmarks/README.md) · [Data and credit](NOTICE.md)
 
 A researcher who has traced a piece of PHerc1447 at 116 keV can inspect it in the separate 99 keV acquisition without tracing the surface a second time. ScanPair moves the vertices of an existing `tifxyz` surface, keeps its row and column indices, and samples the new CT at the same physical depth increments. It exports both images together with masks that say which samples have support.
 
@@ -68,6 +68,10 @@ Support is a bit field. **0** means neither sample, **1** A only, **2** B only a
 ### Need the whole trace?
 
 [Rebuild all 2 × 31 × 2980 × 3240 samples](docs/usage.md#rebuild-an-entire-trace) for the separate checkpoint trace as one tiled OME-Zarr image. A fresh public build reproduced **153,524,039** jointly supported samples and the masks across all 156 tiles. The repository contains the generator and digests. Plan for about 2 GB of local disk space.
+
+The upper panels show the full raster at layer 15. The numbers locate two unscaled details below. Both scans support 4,952,397 pixels on this layer and 4,952,069 pixels through all 31 layers. The [circled checkpoint](https://vesuvius-scanpair.netlify.app/#case=edge&mask=1) sits close to a gap. Use the support mask to distinguish missing samples from dark papyrus.
+
+![The same PHerc1447 trace at 116 and 99 keV, with fiber detail and the X 1663, Y 2139 checkpoint next to missing coverage.](docs/figures/trace.png)
 
 ## What changed between scans?
 

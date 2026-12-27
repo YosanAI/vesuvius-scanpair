@@ -126,3 +126,12 @@ print(g["labels/support/0"][15, 2139, 1663])  # 3
 ```
 
 The 299,311,200 layer samples partition into 142,054,401 with neither side positive, 3,732,399 with A alone, 361 with B alone and 153,524,039 with both. Exactly 4,952,069 raster pixels have support in both channels at every depth. These counts describe coverage of a single trace. It is deliberately separate from the [48-window evaluation](../benchmarks/README.md).
+
+### Reproduce the full-trace figure
+
+After the build above, install the [figure dependencies](../requirements-viewer.txt). The plotting command checks all 156 tiles before it uses them. It writes the [whole-trace comparison](figures/trace.png) and the two window comparisons. The layer-15 overviews use box averaging, and the two details retain the original pixels. The coordinates above each detail give its top left. Use the support labels when interpreting a dark area. Display values at or below 27 also map to black.
+
+```sh
+python -m pip install -r requirements-viewer.txt
+python scripts/figures.py --out output/figures --whole output/PHerc1447.ome.zarr
+```

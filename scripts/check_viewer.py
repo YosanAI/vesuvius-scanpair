@@ -365,20 +365,24 @@ def mobile(browser, url):
 
 
 def failures(browser, url):
-    for path, damage in [("cases.json", "503"), ("R09.0/direct.bin", "checksum")]:
+    def unavailable(route):
+        route.fulfill(status=503, body="Temporary failure")
+
+    def truncated(route):
+        route.fulfill(status=200, body=b"incomplete")
+
+    for path, damage, intercept in [
+        ("cases.json", "503", unavailable),
+        ("R09.0/direct.bin", "checksum", truncated),
+    ]:
         ctx = browser.new_context()
         page = ctx.new_page()
-
-        def intercept(route, damage=damage):
-            if damage == "503":
-                route.fulfill(status=503, body="Temporary failure")
-            else:
-                route.fulfill(status=200, body=b"incomplete")
-
         page.route("**/data/" + path, intercept, times=1)
         page.goto(url, wait_until="domcontentloaded")
         page.wait_for_selector("#retry")
-        assert damage in page.inner_text("#loadMessage") and page.is_disabled("#export")
+        message = page.inner_text("#loadMessage")
+        assert damage in message, (path, message)
+        assert page.is_disabled("#export")
         page.click("#retry")
         ready(page)
         assert page.is_enabled("#export")
