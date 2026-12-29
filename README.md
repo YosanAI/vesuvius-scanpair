@@ -1,6 +1,6 @@
 # ScanPair
 
-**[Open the viewer](https://vesuvius-scanpair.netlify.app/)** · [Watch the 87-second walkthrough](https://vesuvius-scanpair.netlify.app/watch/) · [Get the maps](src/scanpair/data/reconstructions/) · [Read the study](research/README.md) · [Separate scans](RESCANS.md)
+**[Open the viewer](https://vesuvius-scanpair.netlify.app/)** · [Watch the 87-second walkthrough](https://vesuvius-scanpair.netlify.app/watch/) · [Get the maps](src/scanpair/data/reconstructions/) · [Illustrated report (PDF)](research/ScanPair-Study.pdf) · [Read the study](research/README.md) · [Separate scans](RESCANS.md)
 
 Move an existing papyrus trace into a different reconstruction of the same X-rays. ScanPair maps every valid `tifxyz` vertex in 3D, keeps the grid layout and writes a new surface. Inspect a fiber, see where the map extrapolates and open the result in VC3D. The original stays untouched.
 

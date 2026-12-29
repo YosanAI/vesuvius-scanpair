@@ -126,9 +126,22 @@ done
 
 Each block is sampled on both triangles of every intact quad. A half-open block convention assigns shared edges once. The renderer verifies the center surface pixels, shared XY pixels, duplicated tile hashes and source area. Outer C slices use the same integer displacement between inspection windows as the center. No fit chooses the C pixels for a comparison. The three cuts are for inspection, with no new test addresses or labels.
 
+## 7. Rebuild the illustrated PDF
+
+The [eight-page PDF](ScanPair-Study.pdf) contains the main comparisons, map choices, two native plates and a VC3D screenshot. The renderer reads the published tables and images and uses the same bundled fonts as the viewer. Its small set of extra dependencies is optional. Run from the repository root with CPython 3.12.
+
+```sh
+python -m pip install -r research/requirements-brief.txt
+python research/brief.py --out output/ScanPair-Study.pdf
+cmp research/ScanPair-Study.pdf output/ScanPair-Study.pdf
+```
+
+The report uses a fixed timestamp and embedded fonts. Its SHA-256 on the tested Linux system is `7500777295991ecf71030b0931d02d1b17905b5608141c38f29c8d72942d9c75`. Compression can vary across systems. Read the [underlying report](README.md) and use the numerical replay above to check the scientific results.
+
 ## Where to look
 
 * [All attempts](results/attempts.csv) and [Villa predictions](results/villa-attempts.csv) join on `id`. The `kind` field distinguishes `height`, `angle`, `high` and `mesh`. A blank error means unavailable. Read `status` and the method's availability flag before interpreting it.
-* [Pair decisions](results/per-pair.csv) use the original conventional set. [Per-scroll counts](results/per-scroll.csv) add the external fit-only comparison. `standard` excludes Villa, `extended` includes it, `prior` also considers the earlier PHerc1447 full field and `default` is the released selection. The two PHerc0490 parts share one bootstrap cluster.
+* [Pair decisions](results/per-pair.csv) give both the release rule and the actual method. Use `applied_method` for the default name seen in a receipt. A `release` of `guarded` applies an ordinary spline whenever `gate` is `ordinary` or `insufficient`. The `best_conventional_hits` column uses the original conventional set.
+* [Per-scroll counts](results/per-scroll.csv) add the external fit-only comparison. `standard` excludes Villa, `extended` includes it, `prior` also considers the earlier PHerc1447 full field and `default` is the released selection. The two PHerc0490 parts share one bootstrap cluster.
 * [Gates](results/gates.csv), [error distributions](results/tolerances.csv), [region counts](results/strata.csv), [continuity](results/continuity.csv) and [geometry](results/geometry.csv) expose uncertainty, losses, gaps and omissions. A vertex in frame is a file and geometry result. A local CT hit is a separate measurement. Neither establishes sheet identity.
 * [Calibration records](data/calibration/), [frozen choices](data/selection/), [predictions](data/predictions/) and [measurements](data/observations/) preserve rejected and accepted rows. Fields and [formula definitions](../MAPS.md#coefficient-definitions) are versioned with the code.

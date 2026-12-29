@@ -27,8 +27,19 @@ def verify(browser, root):
     url = urljoin(root, "watch/")
     p.goto(url, wait_until="domcontentloaded")
     for key in ("ScanPair.mp4", "poster.jpg", "ScanPair.vtt", "ScanPair.srt"):
-        r = ctx.request.get(urljoin(url, key))
-        assert r.ok and digest(r.body()) == digest((MEDIA / key).read_bytes()), key
+        # Fetch through the page so the check uses the viewer's origin, policy
+        # and browser network settings, including managed HTTPS proxies.
+        observed = p.evaluate(
+            """async path => {
+                const response = await fetch(path);
+                if (!response.ok) throw Error(path + " returned " + response.status);
+                const bytes = await response.arrayBuffer();
+                const hash = await crypto.subtle.digest("SHA-256", bytes);
+                return Array.from(new Uint8Array(hash), x => x.toString(16).padStart(2, "0")).join("");
+            }""",
+            urljoin(url, key),
+        )
+        assert observed == digest((MEDIA / key).read_bytes()), key
     p.click("summary")
     text = " ".join(p.locator("details p").all_inner_texts())
     script = " ".join(

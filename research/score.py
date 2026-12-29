@@ -13,6 +13,8 @@ from audit_lock import audit, load
 from catalogue import ROOT, write
 from lock import pack, unpack
 
+from scanpair.reconstruction import applied_method
+
 
 def write_csv(path, rows):
     with path.open("w", encoding="utf8", newline="") as f:
@@ -279,6 +281,7 @@ def run(root, out):
             mesh_refs=results.get("mesh", {}).get("policy", {}).get("refs"),
             mesh_ordinary=results.get("mesh", {}).get("ordinary", {}).get("hits"),
             mesh_policy=results.get("mesh", {}).get("policy", {}).get("hits"),
+            applied_method=applied_method({"selected": ship, "decision": info["selected"]}),
         )
         per_pair.append(row)
         report[key] = {

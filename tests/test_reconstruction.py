@@ -1,5 +1,6 @@
 """Frame, provenance and export invariants for the forward same-scan workflow."""
 
+import csv
 import gzip
 import hashlib
 import json
@@ -63,6 +64,21 @@ def test_index_is_pinned_and_one_to_one(tmp_path, monkeypatch):
     (tmp_path / "index.json").write_text("{}")
     with pytest.raises(ValueError, match="Checksum"):
         rec.inventory()
+
+
+def test_released_pair_table_names_the_method_used_by_the_cli():
+    with (ROOT / "research/results/per-pair.csv").open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == len({r["source"] for r in rows}) == 18
+    for r in rows:
+        model = rec.get_map(r["source"], r["target"])
+        assert (r["gate"], r["release"]) == (model["decision"], model["selected"])
+        method = rec.applied_method(model)
+        assert r["applied_method"] == method
+        if method == "guarded":
+            assert r["gate"] == "periodic" and "periodic" in model["methods"]
+        else:
+            assert method in model["methods"]
 
 
 def test_every_pair_and_comparator_against_frozen_predictions():

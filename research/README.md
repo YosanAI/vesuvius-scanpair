@@ -2,7 +2,7 @@
 
 **29 December 2026 · ScanPair 2.0**
 
-[Protocol](PLAN.md) · [Freeze](FREEZE.md) · [Decisions and deviations](LOG.md) · [Reproduce](REPRODUCE.md) · [All 4,300 attempts](results/attempts.csv) · [Try the viewer](https://vesuvius-scanpair.netlify.app/)
+[Eight-page illustrated report (PDF)](ScanPair-Study.pdf) · [Protocol](PLAN.md) · [Freeze](FREEZE.md) · [Decisions and deviations](LOG.md) · [Reproduce](REPRODUCE.md) · [All 4,300 attempts](results/attempts.csv) · [Try the viewer](https://vesuvius-scanpair.netlify.app/)
 
 The correction helped inside the region covered by calibration. Its ordinary fallback lost enough matches outside that region to reverse the conclusion on traced surfaces. **We found no reliable overall gain in transferable surface over the strongest conventional comparison.** A tracer can still benefit from choosing the right map, keeping the holes visible and checking the target CT directly.
 

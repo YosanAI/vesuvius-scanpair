@@ -17,7 +17,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 from zipfile import ZipFile
 
 import numpy as np
@@ -726,23 +726,30 @@ def exercise(browser, url, offline, local):
     p.click(".brand")
     ready(p)
     assert not errors, errors
-    for method, path, kind in requests:
-        assert method == "GET" and urlsplit(path).netloc == urlsplit(url).netloc, (
-            method,
-            path[:90],
+    allowed = {url}
+    if not offline:
+        allowed.update(
+            urljoin(url, asset.relative_to(BUILD).as_posix())
+            for asset in BUILD.rglob("*")
+            if asset.is_file() and asset.name != "_headers"
         )
+    for method, path, kind in requests:
+        assert method == "GET", (method, path[:90])
         if offline:
             assert kind == "document", (kind, path[:90])
         u = urlsplit(path)
         if u.query:
-            # Netlify adds this exact script on its public free tier.
+            # Netlify adds this exact script on its public free tier. Chromium
+            # also reports it as "other" during a cross-workflow reload.
             assert (
                 not offline
                 and not local
-                and kind == "script"
-                and (u.path, u.query) == ("/.netlify/scripts/hud", "variant=public")
-            ), path[:90]
-    print("Both workflows and all six bookmarks. Requests", len(requests), "all same-origin GET.")
+                and kind in {"script", "other"}
+                and path == urljoin(url, "/.netlify/scripts/hud?variant=public")
+            ), (kind, path[:90])
+        else:
+            assert path in allowed, (kind, path[:90])
+    print("Both workflows and all six bookmarks.", len(requests), "known same-origin GETs.")
     ctx.close()
     mobile(browser, url, offline)
     if local:

@@ -28,6 +28,7 @@ test-results/
 *.zip
 *.zarr/
 *.pdf
+!/research/ScanPair-Study.pdf
 
 # Local CT inspection files may reveal a location on a private trace.
 *.spct

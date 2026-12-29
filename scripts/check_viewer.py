@@ -58,6 +58,9 @@ def data(ex, key):
 
 
 def ready(page):
+    # The router mounts this template after its stylesheet loads. Before then
+    # Playwright treats a missing status element as hidden, even on a cold GET.
+    page.locator("#status").wait_for(state="attached", timeout=42000)
     page.locator("#status").wait_for(state="hidden", timeout=42000)
     page.wait_for_function("document.querySelector('#scene').width>100")
     page.evaluate(

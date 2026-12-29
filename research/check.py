@@ -156,6 +156,10 @@ def run():
         for name in ("ordinary", "policy", "affine", "best_conventional"):
             require(int(check[name + "_hits"]) == counter[name], key + " " + name)
         release = check["release"]
+        method = release if release != "guarded" or check["gate"] == "periodic" else "ordinary"
+        require(check["applied_method"] == method, key + " applied method")
+        if release == "guarded" and method == "ordinary":
+            require(counter["policy"] == counter["ordinary"], key + " disabled correction")
         counter["released"] = counter["policy" if release == "guarded" else release]
         require(int(check["released_hits"]) == counter["released"], key + " release")
         (total if pair["primary"] else additional).update(counter)

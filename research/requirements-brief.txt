@@ -1,0 +1,5 @@
+brotli==1.2.1
+charset-normalizer==3.5.3
+fonttools==4.69.1
+pillow==13.0.0
+reportlab==5.2.0
