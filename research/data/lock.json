@@ -1,0 +1,128 @@
+{
+  "1447": {
+    "calibration": "8016e438856c6206165ebb0fc83c66a413fcb62b4c646e362f0dabeb7660527e",
+    "predictions": "da434f4872987d0877a680bd6ddbc3ab1dda35f33b0d0600f30ccd87acbf30c6",
+    "selection": "2f5197ec4efc4d305f2b705a3509a44a3376329439f2c04074ee859d11e484c3",
+    "test_n": 312,
+    "choice": "periodic"
+  },
+  "1218": {
+    "calibration": "d0814b9257be46f07fa346b23c052a1d4048689ddb397751fc414ff6c623709d",
+    "predictions": "54bc0ea8a73d0c4e9828bbb668cb3137becfdbaa1737339d9e81f71f7ac52689",
+    "selection": "376b082d73c916d1afc51c2c5349e14c24f154b1bf783862796828b9c8887f2f",
+    "test_n": 216,
+    "choice": "periodic"
+  },
+  "0268": {
+    "calibration": "1a70fbe6b4b067212864408eea72ff9154ac9076c3e7f4992dd0e0d3abfa875c",
+    "predictions": "746fa5bf7f5f77a0d0eb98c4e3eba4fa4d7f675099f7330b6ca56df4baebdb21",
+    "selection": "92b473b26f9eee4d7ea01131183e4d76d0b1ca06c5885afad093714c84de2d6c",
+    "test_n": 216,
+    "choice": "periodic"
+  },
+  "0211": {
+    "calibration": "2438cbae33a79b43a9942ca42877a47bf8d7befa2f8e1ea4d900c9f164a3eb6e",
+    "predictions": "ea7c4b165502ece9441eed30fe1fa8bafa0ffe5762d82985cac7dcf299fcd87d",
+    "selection": "5d15e9ece8b9648071d9a94f675437b2e570e46549bfd2adb90dffb87a9827ea",
+    "test_n": 281,
+    "choice": "ordinary"
+  },
+  "0257": {
+    "calibration": "cdb188a0b5d5fb9e34ba54af2bca8141edb4cd4343bf8bb5f7efc79dc03b7cc1",
+    "predictions": "7dc68bdcd855b705dbaf9e40efdb7b59f256db800abd07c4fe9e2f6b10eb64f8",
+    "selection": "c50e43ec2a7948a82f5709a2d144059fb3756b7dedd976949e147d6704d2c8a2",
+    "test_n": 216,
+    "choice": "ordinary"
+  },
+  "1203": {
+    "calibration": "bdc97aabbd5cd470c6ed78f65998ff69f9c6af2c24404af36d7424832d3f138f",
+    "predictions": "f505b0e5bd09df0c20560511b4c312120773aa04e155d1136628bd3d698f4a77",
+    "selection": "e4a2da0f1c7f6455a21ce0e5a9e60e939a2c262974aec1a956a185933e08a87f",
+    "test_n": 216,
+    "choice": "ordinary"
+  },
+  "0125": {
+    "calibration": "dcb2da20e06f2b963885fa9e051e088e45cb930b8dfab2c0c1332f7f9fdde035",
+    "predictions": "32c10a6c0a82ea2e0bc91a902a43ceddbc56816a74697c94befad5e1db50a4f3",
+    "selection": "4253a73713b31934a6ea954a960bbf159d95a936cfc65be30e360e2d284c0f66",
+    "test_n": 216,
+    "choice": "ordinary"
+  },
+  "0191": {
+    "calibration": "055477820c361a15bb138d239fa33f7b7cd0f40dbf7ebb2162e991c8cdb8749f",
+    "predictions": "983963a5a99c4fbe6e9b1ac448d2b064d4d64779decaf7d2f9016af897df5d96",
+    "selection": "6bb6eefbd9d2d950d19dbe6a69ca85f2acfa323c272c66ee87f0e521fcb6bdb4",
+    "test_n": 216,
+    "choice": "ordinary"
+  },
+  "0358": {
+    "calibration": "308f13fa71f230e6c8172e7e215bad54e0f1b14ced555d0a3b4e1144cddeed95",
+    "predictions": "05d65126a7d5b9fcac8161b5544d26232a3a5da7650bd1ec87b428da10f91267",
+    "selection": "d69641ac9eb79971e00d0f77b93e178ec6f7eb7a3c57925fac6a821c5d0b1295",
+    "test_n": 216,
+    "choice": "ordinary"
+  },
+  "0813": {
+    "calibration": "9c2292240c09839ac5e5199cfdcd0ed2cfbdaa2902a2af2031ea1ef944490146",
+    "predictions": "0276dd1a3f5aa822915fdb33aa6db06008efe44177cd82871adf73bea190f471",
+    "selection": "7ae4c95d13abb876789d474c39dd2b5cf084e3f3e55f556f4e47d0c702c7e004",
+    "test_n": 216,
+    "choice": "ordinary"
+  },
+  "0343": {
+    "calibration": "bf02dfd8c9e8760b61b1a8c34c69003eaea60dbff2484c04e58ac05a998262eb",
+    "predictions": "ab9ade9ae2bc49c7aecd73eab3df7d5074875f7b9b2e5e34d42b20a0c3021c20",
+    "selection": "89b2792afff0912505bd86070c95bd5d8889a25a90d3a93842805764aa45e85c",
+    "test_n": 275,
+    "choice": "periodic"
+  },
+  "0306B": {
+    "calibration": "30c828e3ecf35857a194ef0c609b6e0134a24bfbb5f4c31e446f91310fc012bf",
+    "predictions": "7af8435eb464f669a85b23f217cf142ef51ee512acc33c9816d93c6329ab81df",
+    "selection": "140aadbd52e95ca1c925755eb675b1d2ec2ab1265475b712c0ddc24c83a6b3b8",
+    "test_n": 312,
+    "choice": "periodic"
+  },
+  "0175B": {
+    "calibration": "84d93982ab5cfa6286a1c15d17506bb943a6043bdb1b234f90f4a073c20d0ef2",
+    "predictions": "7fbe72400e5f94c41c8886bfa5191f798610de7c6384405bc18fded522af8ff2",
+    "selection": "7661637d32eacc3ab0a619cfaaecdcb84a98df72e28bfc257cdb8fd954b16891",
+    "test_n": 216,
+    "choice": "periodic"
+  },
+  "0483A": {
+    "calibration": "35c192859df6c00b33944f092ee076834cdde0209020b73684c20ba882f70973",
+    "predictions": "dc322bcde2fd1fb7d92af9a941869dea8ab40929f560b5fb1e9986f1e0b0c7b4",
+    "selection": "5b5fc2f2c3212e20a3e0518d82cd9a07c963183aa00b45b32da98318630351ec",
+    "test_n": 216,
+    "choice": "periodic"
+  },
+  "0139": {
+    "calibration": "45530ec9f48be03da0a3ab57109b2d0f8dbefdf51239b58e0a1f8eabe5d01b7e",
+    "predictions": "426cbabac478235550975722f0ec2370da5b22d39d538b3da2c4b8cc16a8b1dd",
+    "selection": "354f000cd50b3762dcab60b81a7f5f25e24d54becdc7bf6abbbcada4f362006d",
+    "test_n": 216,
+    "choice": "ordinary"
+  },
+  "0814": {
+    "calibration": "bf949c49d685f2c124228b7912a229089b0477061a5fe36a5bebcd6dccc16c22",
+    "predictions": "12b5a3bf7e41f04f41aca177fbeb7f81c2346accff2d0a6d5110d97a955a7efe",
+    "selection": "b3f9e8d64af68dbac1401ff0773438eb266b5aa279bd30736175df0d6d34fdb6",
+    "test_n": 312,
+    "choice": "ordinary"
+  },
+  "0490A": {
+    "calibration": "b2cbe724cc6fc27e31a7eef04d18b01778566bf091cdeb782d62418c3272874e",
+    "predictions": "9b9dfdff7da5f76aa2e66b17d1071acbd89f473d46ae5d0d64d5f4a95318f219",
+    "selection": "fd686092941503aabd927cbc4468e5d8271a5065bb05432206832d97200a217a",
+    "test_n": 216,
+    "choice": "insufficient"
+  },
+  "0490B": {
+    "calibration": "0610824d9bc947d64accda59056908aaf32ab0e6cf2e64ad9a3fad64ee14f14d",
+    "predictions": "4b5eb59d673f4e17380ba9bc58eafa6263581b682ff369a8c54a942606a94abe",
+    "selection": "7612f69067fceda8652ccd8ffffd4c6547f0d8042e071da3981c311c4b2ad9c1",
+    "test_n": 216,
+    "choice": "insufficient"
+  }
+}

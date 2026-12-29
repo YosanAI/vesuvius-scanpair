@@ -1,0 +1,1326 @@
+{
+  "1447": {
+    "scroll": "PHerc1447",
+    "acquisition": "20250509011039",
+    "pitch": 8.64,
+    "keV": 116.0,
+    "primary": true,
+    "A": {
+      "id": "20250521151220",
+      "shape": [
+        8343,
+        8343,
+        24297
+      ],
+      "path": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "b78f809b4a67b7af67356f46037e81983045c16ef0dabe16492b27b64cd893c4",
+        "0/zarr.json": "cd227cf54ae71ff1942136ac8ba3b77db6ab2218cc3bc1b6fb60dfd5ff9390a1",
+        "6/zarr.json": "52db74ae0cd052e92a2a56dc693afa599f950be4665290bb27c353643bde5b37"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223155235",
+      "shape": [
+        8343,
+        8343,
+        24298
+      ],
+      "path": "PHerc1447/volumes/20261223155235-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "6000c0f9be2df9088e4d6e65681be6d8fc6324d6f23090742ec4c8f63a8ca49e",
+        "0/zarr.json": "300d40144502c6f59ad9986032c0dd22e47866eb975143b8f00ba3840be394dd"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {
+      "20250502180708": {
+        "path": "PHerc1447/segments/20250502180708-auto_grown_20250502160708188/mesh/20250502180708-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "fded6fcce5a0fa24aa4e2cbadb770164b603a4d12fd9c1089897687afe351340",
+          "x.tif": "7a01d72dd630a23d8e6c1ac2e98fa8d12199982ffd8d264438defb5395cc41fa",
+          "y.tif": "d4937e677815ce94c9d063b37b728b206cb3a1be8af09496e01b2ac89a474a9b",
+          "z.tif": "6c2923fa3573b09133bcb9adc2e95327ea3898f61df3405d07af7760b81899a6"
+        }
+      },
+      "20250502180748": {
+        "path": "PHerc1447/segments/20250502180748-auto_grown_20250502160748721/mesh/20250502180748-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "c652c8b66dd358e6c0d25bea76d95874192a96eb6e0d43eafd0b8486d2291f91",
+          "x.tif": "0d0ae383930ffaa8bd06c91cbbe10e964ec0b2b6f42f11f8c339e8964946e7b6",
+          "y.tif": "b981e7422ff95eb6cd00c5d77b90b3f2e39168e0d287603bd86ee12390cd5040",
+          "z.tif": "368d2891ace6fb8152c7af81a1784abd43705d8a5462c99c67decaeb253e16c2"
+        }
+      },
+      "20250502182142": {
+        "path": "PHerc1447/segments/20250502182142-auto_grown_20250502161324419/mesh/20250502182142-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "fbe5c5bb6b9fb21cc9428efd4d01022c7c98766cbfd5d6d166784db30ff191b2",
+          "x.tif": "470261a4fd685c5b7727f026896a27eefb50011c522bf28cc55642f7fe5929c5",
+          "y.tif": "910a3a8afe800999e314b3b6907cae8a0e2cb15bea7fee42f765c63db68cce50",
+          "z.tif": "78ba0c564abb24bb885140d78a51c9b79e1bacd9e9f907d44963e99e5ce6b38c"
+        }
+      },
+      "20250502182456": {
+        "path": "PHerc1447/segments/20250502182456-auto_grown_20250502161202782/mesh/20250502182456-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "bbd9ad8e3aa5ffcf6019411e2bb9179fead90840f18f4f5c23764b46b2ba5736",
+          "x.tif": "9d9243a786ce3b0489de30dc8443e4c66b45f1fa4644e97de5dfca22eaa00f7f",
+          "y.tif": "f3a092c8df45cdbe2a5e1ec02d80ff2dfcee9c62cd596ef92558a2d819ea0463",
+          "z.tif": "bf2807991615d9a90e58d3273fb1a21827e4b2358fa4b15fe4f76e75501ab968"
+        }
+      },
+      "20250502183138": {
+        "path": "PHerc1447/segments/20250502183138-auto_grown_20250502162038685/mesh/20250502183138-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "ccef2b007701fa79ebb82b66e9b37cbd41d3db46af0b22b6139bb55367b367b1",
+          "x.tif": "3392786772c31f18153ee4c660e8a9efb76cd95323c3c7facc4a61681ef2f53d",
+          "y.tif": "608815e06f18b869778a322b949c7365a3d9f63880fe9f34126dd51d9e1f7d0f",
+          "z.tif": "8296a4e2f6e7c6d8e1be9ca63a8abae4ec80ba39b7f0f31a2ae043bc5ea004cc"
+        }
+      },
+      "20250502183421": {
+        "path": "PHerc1447/segments/20250502183421-auto_grown_20250502161744358/mesh/20250502183421-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "b9bb9eac33eccaf5edff399ea76450610a087c342c7fc39d26b3d4117d775fb2",
+          "x.tif": "e5f90f281df070fdc66380e0b57b44bd49b80ac5ec2c6c8d1207ba7cb9d9a472",
+          "y.tif": "31031be702013e6d4a73e484707d34b1d7ed3c4b9276d084e1dd0a7f8c3a58f2",
+          "z.tif": "b52bfdd07a48cb143b56d987b2ff9207e6d80a5994a16f1aea64d7727d9af4a0"
+        }
+      },
+      "20250502184201": {
+        "path": "PHerc1447/segments/20250502184201-auto_grown_20250502163549332/mesh/20250502184201-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "417289fa897a60c50554d37f72e7e5bb1eff557b22f14714d83b3f579b6da2fd",
+          "x.tif": "79b3f55f01edcd94d50e358ab569bc1645e4b32c481cc870f7fefc184a9efc49",
+          "y.tif": "ebce0561cb39192b3a64cb875297662548adc43c016de373b23eb031d9a07701",
+          "z.tif": "c0819bb7bd89507220d85ed8b9377d0697178c8346a9025e568d652bbe9509e7"
+        }
+      },
+      "20250502184658": {
+        "path": "PHerc1447/segments/20250502184658-auto_grown_20250502163923577/mesh/20250502184658-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "5e0d04972f53ed7568daf819f1ee7cf8deb063b38f2c5e0840fd35fe3747df05",
+          "x.tif": "88c5397cb18957603d330200ccb31022cbcef1d5e9fda6f70733d7724bc5b655",
+          "y.tif": "520e77efb7473ff16159b43ed9cb19dbc671cecf12ffc18bf521efaca272a52c",
+          "z.tif": "da7fd5a9be4dacdcc133d8e413ecb9854b588710517b4176255ca7a994ba530e"
+        }
+      },
+      "20250502184845": {
+        "path": "PHerc1447/segments/20250502184845-auto_grown_20250502164121265/mesh/20250502184845-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "91cf7a99e8d81fc0e558753735a71fd6ca3fa339e03ac80d2d23c6edb7dcc997",
+          "x.tif": "aa2fe56e0023a41e370377860eb8fec87fb02f86e7c284bb5fd7ee9d8af9eb72",
+          "y.tif": "88abf73e4fc37b006016d82c54b221bb965df45407fa0f14c356b9992bbc365b",
+          "z.tif": "e3c9161b7112e2a55252c0d724ccbb777cf1d52b38330845bdf2f42ec403f00d"
+        }
+      },
+      "20250502185519": {
+        "path": "PHerc1447/segments/20250502185519-auto_grown_20250502164303733/mesh/20250502185519-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "e2219eff8b58755903258ca11c0eac7382d169cfc323266ea7a67433427df61d",
+          "x.tif": "6343962e5e70df90b3c5b48f8d0a950c3c9be704e11c09c00b91db6a63c41e4f",
+          "y.tif": "3c750a0c1657f58ae8053fb37b9f590a248ee9e16b556493c11a65769c3ca838",
+          "z.tif": "1d06fe2a2ebc4bc5b3f0ba8b2494f40f6ef20cb356b11e370a41381a8311b444"
+        }
+      },
+      "20250502205333": {
+        "path": "PHerc1447/segments/20250502205333-auto_grown_20250502181030065/mesh/20250502205333-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "50e9e645e53319f36605c8b2ca23db55edbffe9739d8cac95c832a6a8f6a385c",
+          "x.tif": "5a8e45cad6ac97522887294076669381bef4503c24fe4f47c23bf6fbe6ac9d77",
+          "y.tif": "d7d086029e687f2088440fc5ade77f16ecf9dbdb30b825849036aef165d15570",
+          "z.tif": "41103852222a54c28d375959ad3c04711dd6babe2f6be75e5a06cf92ed6448da"
+        }
+      },
+      "20250702235910": {
+        "path": "PHerc1447/segments/20250702235910-auto_grown_20250702235910292/mesh/20250702235910-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "d19882afbecf635fd378e8b3f44dc3c167a48f19c3309febc855e1a999810e28",
+          "x.tif": "3bc9b8025ec1d9e1414d5e630069b58b8509a736a3af0e475110d1c984c9077c",
+          "y.tif": "19286a4db62a09200f36961a564df2c3dce216dfdd3b2ef0a1d08b40c24bc7e3",
+          "z.tif": "28ece743025036492c1fd57ef4262ab7b1069883bfe69e506c7ca92d6888ba6e"
+        }
+      },
+      "20250703025628": {
+        "path": "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/mesh/20250703025628-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "fa0498cd4c1022642c17360b2993d097ec161ec968d7f0964f80ac7a9844ddb6",
+          "x.tif": "906a471d8ffa19aa994832b0d03ee75c914122b847d3df502b95369105bfb467",
+          "y.tif": "85fbfedf23d92ce8c9ce79fe48ae5ad6ccd8e7c218982e9f63cb67e34efa09ab",
+          "z.tif": "5d8345156090a1a7d825a3c2cf2c97ce306c37f556f49aea57afc45f2690df43"
+        }
+      },
+      "20250703034159": {
+        "path": "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/mesh/20250703034159-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "e8e0ced0e87e64298b7d344ddfad542793e1599e640f4851e15413c30c7d34d1",
+          "x.tif": "f43199d2845c1564e8ef3e3db3ebe3ff25d5c4ea4eece4aeaa5dc4162daa5dd8",
+          "y.tif": "312127de7bb89f50985a114735ea6ee793544316a2fdf714a88b44b05bea3d26",
+          "z.tif": "89c61309be801ca08ecab6ae05cfaab27e0919a5277ef1e0039dcc27646589a0"
+        }
+      },
+      "20251105093211": {
+        "path": "PHerc1447/segments/20251105093211-z_dbg_gen_00320/mesh/20251105093211-on-20250521151220-8.64um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "5e21fd4cc013255d5bfef0c2c490a6d99286af692710196e9879fb5d2f45ac98",
+          "x.tif": "f7db4456af3dcb1d2045afe32280e0b3d106259a7c5d3c4b63b2bebe2736abfb",
+          "y.tif": "f0eb52fd72659d1f5f837672fc8e7b3f986c91f71df36979749668e2b454652f",
+          "z.tif": "b1714b6afc54ce7169aac1c9633ff5ceaaacbcc398f2d54e8d7dd0c9adc57293"
+        }
+      },
+      "20260928183143": {
+        "path": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/",
+        "credits": [
+          "Youssef Nader"
+        ],
+        "files": {
+          "meta.json": "7354b092ed7add4459b95f64c1c79123226a5599fcf4fbeb73b0348b078f2a2a",
+          "x.tif": "7dd6ffcf44553294a85a80db319b22dfdd53d1dcaf8f2eba3501c999ef4f5c3c",
+          "y.tif": "063128a1e298009a7223677ce309fb5c5350baf2264e350a88aad653c1686358",
+          "z.tif": "be23d7c00a23cd47ca1b88a91b4283e34e875a75c31c0cd963a38b665470dc1d"
+        }
+      },
+      "20260928183144": {
+        "path": "PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/",
+        "credits": [
+          "Youssef Nader"
+        ],
+        "files": {
+          "meta.json": "0d3fae14ff9bd548556f4cd014dc66c5b2703aa62b39f49ffc76825b35f01fbb",
+          "x.tif": "95236e6d94862ab0da66929ce8a44fc3f392220deda5a64df733f2a5e941695e",
+          "y.tif": "513148b4bf7bbbd7a6f1d9a890450b9f34d191ba6bbf31bd81a4cd1fff900620",
+          "z.tif": "0f3a725515a151ead4c60a8c870e9428d937d061def0c1911985a80044dfba32"
+        }
+      },
+      "20260928183145": {
+        "path": "PHerc1447/segments/20260928183145-w062/mesh/20260928183145-on-20250521151220-8.64um.tifxyz/",
+        "credits": [
+          "Youssef Nader"
+        ],
+        "files": {
+          "meta.json": "d95bd4a59525ad55ac15bcf0203723645a075b4aaf5c988af0644e6852f04338",
+          "x.tif": "b3e15df0c25d7cdbbe3dd62ddde8745650e5262b72135ec2ef46d8159e46c649",
+          "y.tif": "ac90f5517ca39ff2f0f8562963b93a89022822d2ffa84668e86274a22f5c89ba",
+          "z.tif": "1c00ad6d9f899128e54fa42bdf4268a31cf539c972312320acd6c3b7812ee411"
+        }
+      }
+    },
+    "official_folders": [],
+    "campbell": {
+      "matrix": [
+        [
+          1.0000028936706111,
+          2.4550943257489058e-05,
+          1.182775046209497e-05,
+          -0.29518691044111
+        ],
+        [
+          -1.6834927753737663e-05,
+          0.9999509677924117,
+          -6.974003883693987e-06,
+          0.4506415373445587
+        ],
+        [
+          -4.885846251819107e-05,
+          -0.00025732581743130134,
+          1.003348713732803,
+          -77.01385809649854
+        ]
+      ],
+      "file": "20261223155235-to-20250521151220-r1/fit/transform.json",
+      "sha256": "d62f21952e08f0e37ef04638b948ad560a7a17dfb92a396b40477ae6024461d1"
+    }
+  },
+  "1218": {
+    "scroll": "PHerc1218",
+    "acquisition": "20250510170249",
+    "pitch": 8.64,
+    "keV": 116.0,
+    "primary": true,
+    "A": {
+      "id": "20250521120456",
+      "shape": [
+        7593,
+        7593,
+        23247
+      ],
+      "path": "PHerc1218/volumes/20250521120456-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "75b1da789728ba216323a5d12df38c229269f712110fb294ff2d20f6536cecc7",
+        "0/zarr.json": "d2ecba170db5c1fe4aa8d00e11d8ee3afc3077c58fdc4f99b0a312436528678a",
+        "6/zarr.json": "5ab59a4c5b6299b7361006d2984609c1a16cb24c0f2545a59033497f4f0b52a9"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223210333",
+      "shape": [
+        7593,
+        7593,
+        23249
+      ],
+      "path": "PHerc1218/volumes/20261223210333-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "579872863c06b5213ce874ab366466ee21f79a50c90b22fe2024b21d12288be7",
+        "0/zarr.json": "82161a4e275081fc723856fe5cdaa5274c38c6a79f404d16737564b1a4d74bfc"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": [],
+    "campbell": {
+      "matrix": [
+        [
+          0.9999293814396035,
+          -8.590624182734028e-05,
+          5.4293743026716e-06,
+          0.4718549738260123
+        ],
+        [
+          -0.00010476452541635478,
+          0.9999721844698319,
+          -1.661395838271911e-05,
+          0.7304446271115456
+        ],
+        [
+          -3.490356331941521e-05,
+          0.00030596040663435323,
+          1.0033636814180777,
+          -75.96532767137067
+        ]
+      ],
+      "file": "20261223210333-to-20250521120456-r1/fit/transform.json",
+      "sha256": "9ad12f1ec236ea911d740fe5550163cd45f2db3749193ca7c0fe292ef6fe919d"
+    }
+  },
+  "0268": {
+    "scroll": "PHerc0268",
+    "acquisition": "20250511054932",
+    "pitch": 8.64,
+    "keV": 116.0,
+    "primary": true,
+    "A": {
+      "id": "20251110183117",
+      "shape": [
+        12145,
+        12145,
+        14833
+      ],
+      "path": "PHerc0268/volumes/20251110183117-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "f7e628eb18f566774fac304accfbee3ec640c5283a7a14f017da96d7e1c52d08",
+        "0/zarr.json": "d26518f1aca508613043510c3a0007eb0e1e4ab8daa9fd0b740e68926e4c8857",
+        "6/zarr.json": "241c90bd575793036221788177eb4fd65e8f4563c66408e7e495fc0d65fd033f"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223214137",
+      "shape": [
+        12145,
+        12145,
+        14848
+      ],
+      "path": "PHerc0268/volumes/20261223214137-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "b1c7ecbdf167eb45d78ed680ae20128e16f861bb8254eb2c52c7ed5f9b5a7cf2",
+        "0/zarr.json": "e5db55fc9f1b275d7a7b97964484add0263d77231021a80e2bd156ce32ac31ac"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": [],
+    "campbell": {
+      "matrix": [
+        [
+          1.000012061462072,
+          1.2583025322429119e-05,
+          1.1800824111110803e-05,
+          -0.08411280949733697
+        ],
+        [
+          -1.841618218784013e-05,
+          0.9999752965767885,
+          -5.858160860386573e-06,
+          0.4735973800207324
+        ],
+        [
+          -1.7134603409219084e-06,
+          0.0001198730501770129,
+          1.003184405788908,
+          -44.13294256962688
+        ]
+      ],
+      "file": "20261223214137-to-20251110183117-r1/fit/transform.json",
+      "sha256": "2cf99e9928f5c402dbd7518ef0b1e9ec79c4a43236b0a2f15d6f5d1fd75ec7f2"
+    }
+  },
+  "0211": {
+    "scroll": "PHerc0211",
+    "acquisition": "20250720140115",
+    "pitch": 9.362,
+    "keV": 113.0,
+    "primary": true,
+    "A": {
+      "id": "20250821151803",
+      "shape": [
+        7948,
+        7948,
+        19416
+      ],
+      "path": "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "53de8773fe96e9a0b0c78e2749bb0543cdc6ad17d563d2f2fb100718572c8454",
+        "0/zarr.json": "9e235d1757d9b4e193797a0210c9c9c62c484e43e2f285fdab30e214c2af7cca",
+        "6/zarr.json": "8ba1389751541109763106c8924b0f67fe9d34ab510622ad9d7179e744c46d12"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223201402",
+      "shape": [
+        7949,
+        7949,
+        19982
+      ],
+      "path": "PHerc0211/volumes/20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "78343d9d17cb71e80ecad336947118ad2e63eafdd89477bcf8cd844df10773f3",
+        "0/zarr.json": "a697b85437f419c76d0325dd3b763c8042aabff3f9ca5c0f6aed698159d19a4c"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {
+      "20261028201525": {
+        "path": "PHerc0211/segments/20261028201525-crop1711-lines123-v9/mesh/20261028201525-on-20250821151803-9.362um.tifxyz/",
+        "credits": [
+          "Priyank Aranke"
+        ],
+        "files": {
+          "meta.json": "226a79efac5de59e45f21eba9488d70d98ca58881c05a6e64a6f7a104468ac20",
+          "x.tif": "f0e5b5ddffa853112e730f43b02693cff69f7abbef12b16068786735fd774a6d",
+          "y.tif": "258708247c94bec01c4563e66e14f9689421e6ce1ee51f6d50c566267a188d4e",
+          "z.tif": "f8dc5b4c3a7e54bc27945d002bc3f7a617ee6be76ff960bde1653da2550b42ca"
+        }
+      }
+    },
+    "official_folders": [],
+    "campbell": {
+      "matrix": [
+        [
+          0.9997669570623737,
+          -7.274491260305003e-05,
+          2.673245298623138e-05,
+          1.2976673448252931
+        ],
+        [
+          -2.0464527730988106e-05,
+          0.9999837280405613,
+          1.858692444608582e-05,
+          0.4206376547507654
+        ],
+        [
+          -4.005459664956979e-05,
+          3.3211549769610917e-05,
+          1.0028521956691259,
+          -2.005520757691863
+        ]
+      ],
+      "file": "20261223201402-to-20250821151803-r1/fit/transform.json",
+      "sha256": "d4556480e6a2a5cbe622abc37f32ce023076cb6955c17e0faa27a9471acf633c"
+    }
+  },
+  "0257": {
+    "scroll": "PHerc0257",
+    "acquisition": "20250720113058",
+    "pitch": 9.362,
+    "keV": 113.0,
+    "primary": true,
+    "A": {
+      "id": "20250821151750",
+      "shape": [
+        8388,
+        8388,
+        18872
+      ],
+      "path": "PHerc0257/volumes/20250821151750-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "4226d42084ffae6bca2aefab13ad703665acdd14712082d7a003ad8d6040d5cd",
+        "0/zarr.json": "89676826050ce5c1f42b8b14679c513564358417bb7b8819f4dd534b7e348e4f",
+        "6/zarr.json": "26976ea60a8dd3ea72d51c01937dd3733b0f4454ad4ced21c8a828d1fc58ce78"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223202814",
+      "shape": [
+        8388,
+        8388,
+        18988
+      ],
+      "path": "PHerc0257/volumes/20261223202814-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "60c60a4575a83e5d984f31b0dce2e95c0686f4dbc1542f86c6987fc9ef6d7255",
+        "0/zarr.json": "1ca4cf6d09c18014b330e6c46b6d401bdd054c53aeb5f27be6cbe011b75ecf36"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": [],
+    "campbell": {
+      "matrix": [
+        [
+          0.9999037250475343,
+          -6.12750976008321e-05,
+          -4.37696888017835e-07,
+          0.7139215358736091
+        ],
+        [
+          -8.466230697025905e-05,
+          0.999834179872871,
+          -1.3379361387440779e-05,
+          1.185498921502899
+        ],
+        [
+          6.162375795936272e-06,
+          -3.332057765397909e-05,
+          1.002811478734133,
+          -1.934243534921809
+        ]
+      ],
+      "file": "20261223202814-to-20250821151750-r1/fit/transform.json",
+      "sha256": "11fe4aabd7523abbd1089304d6c47a6544ac0b85f3d099b653449b302b4794da"
+    }
+  },
+  "1203": {
+    "scroll": "PHerc1203",
+    "acquisition": "20250720004030",
+    "pitch": 9.362,
+    "keV": 113.0,
+    "primary": true,
+    "A": {
+      "id": "20250820131727",
+      "shape": [
+        6844,
+        6844,
+        18977
+      ],
+      "path": "PHerc1203/volumes/20250820131727-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "d8abad4894826e6b9f01b447c3dd8e9da869a5bec07968a6ed080d07a6ceee64",
+        "0/zarr.json": "4350fcf3e38679fe04df32452d81d783d3bfb5d40fda11658e92bd0d9d04a801",
+        "6/zarr.json": "93517184ded04772e551680d6d568c15a0a3da07a8b1fb9f0621f160ca7a8c06"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223201356",
+      "shape": [
+        6845,
+        6845,
+        18987
+      ],
+      "path": "PHerc1203/volumes/20261223201356-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "466f4763e120969b806024f01dd876c171600bd44c869bff3987e1b84bdfc200",
+        "0/zarr.json": "20478fc8d20064c779398a8a5edd01aadf1dceec5f930723f7c096c76fb8e019"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": [],
+    "campbell": {
+      "matrix": [
+        [
+          1.0000469817968052,
+          -7.53848511777981e-05,
+          -1.0058101365041614e-05,
+          0.8121196162330866
+        ],
+        [
+          2.8332724437454292e-05,
+          0.999994477583652,
+          -2.046764780651999e-05,
+          0.7149804136749358
+        ],
+        [
+          -6.168833568556396e-05,
+          -2.5141940137940583e-05,
+          1.0026513081574808,
+          -1.9356184884043854
+        ]
+      ],
+      "file": "20261223201356-to-20250820131727-r1/fit/transform.json",
+      "sha256": "3c2d76dd15df0d383f56f75ddb9b1a0053389d48b2679e23ff732f592976e0fe"
+    }
+  },
+  "0125": {
+    "scroll": "PHerc0125",
+    "acquisition": "20250720091415",
+    "pitch": 9.362,
+    "keV": 113.0,
+    "primary": true,
+    "A": {
+      "id": "20250821151825",
+      "shape": [
+        8387,
+        8387,
+        20840
+      ],
+      "path": "PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "12cf33cc1059c71564b8612d493e92291e79c775a6b71125aefdcde60741b4a3",
+        "0/zarr.json": "540ee6d6e5dbbb1dc374e0ccfa643cd8896f14c8153fd45ed6ed74989f62fef7",
+        "6/zarr.json": "feadb9c0acf1b446556435324fede392a54c266af01dffe495802c6060b4fee2"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223220532",
+      "shape": [
+        8388,
+        8388,
+        20976
+      ],
+      "path": "PHerc0125/volumes/20261223220532-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "8f076b157e9b574bd8b78f74f85da96c6541f9a705807cc28cd571ce89cd5147",
+        "0/zarr.json": "23ee64f8ff9d3a17f2ddfc0e7184da21add18c460acc146bccda9dc7f286da92"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": [
+      "PHerc0125/transforms/20261202110721-to-20250821151825-r1/"
+    ],
+    "campbell": {
+      "matrix": [
+        [
+          0.9998076493243779,
+          -5.745584890998758e-05,
+          1.484315734919051e-05,
+          1.2491057436841806
+        ],
+        [
+          -3.355906975333377e-05,
+          0.9998991293345906,
+          3.1316426044273804e-06,
+          0.9483137864987116
+        ],
+        [
+          3.2860401940988833e-06,
+          -9.90644284195456e-06,
+          1.0027653168033497,
+          -1.8440093256960495
+        ]
+      ],
+      "file": "20261223220532-to-20250821151825-r1/fit/transform.json",
+      "sha256": "bb6ad34268d9f63148b3ef15a7e06ea0db6eb393bf5d0240764fe2e7b63a2803"
+    }
+  },
+  "0191": {
+    "scroll": "PHerc0191",
+    "acquisition": "20250720024445",
+    "pitch": 9.362,
+    "keV": 113.0,
+    "primary": true,
+    "A": {
+      "id": "20250821151635",
+      "shape": [
+        8387,
+        8387,
+        18977
+      ],
+      "path": "PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "c7af42cb750e20d2e9558c063272d98d959208565343449545bb789b65e61ac6",
+        "0/zarr.json": "9f2614f73a2839a68fde93ebe00cee0a897219f687e8ca0ceace4af548f442e3",
+        "6/zarr.json": "42cc6f3f8a5aeb9ccd4d28cb29b0070d187c8016ae0b707482f4c7ce2acd05d6"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223220531",
+      "shape": [
+        8388,
+        8388,
+        18989
+      ],
+      "path": "PHerc0191/volumes/20261223220531-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "af515843b9d2b59a131c9e7dffc2d1a69929e478e77063bb594341d02a08d79c",
+        "0/zarr.json": "abab7ebf4d798170069e19067aec047bf4527ba5117537c1ee909d393b6dd177"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": [],
+    "campbell": {
+      "matrix": [
+        [
+          1.0000647433071148,
+          -0.00013436945187828635,
+          2.4441671697247175e-05,
+          0.44287549552327626
+        ],
+        [
+          -1.3960909026497295e-05,
+          1.0000161766157833,
+          1.9119684671014417e-05,
+          0.17504559624300117
+        ],
+        [
+          -5.484193844411896e-05,
+          -8.662707667351137e-05,
+          1.0026932951882987,
+          0.22924410609619597
+        ]
+      ],
+      "file": "20261223220531-to-20250821151635-r1/fit/transform.json",
+      "sha256": "acfb24a914de5aca24dfa98ab50b20af56d282482f46944830926682c2bbd8c3"
+    }
+  },
+  "0358": {
+    "scroll": "PHerc0358",
+    "acquisition": "20250719150703",
+    "pitch": 9.362,
+    "keV": 113.0,
+    "primary": true,
+    "A": {
+      "id": "20250821151737",
+      "shape": [
+        7783,
+        7783,
+        14744
+      ],
+      "path": "PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "88dff068e3bdccea8382e9f07d84249f3c696c3a32d2d7f604b321ba9ca0436f",
+        "0/zarr.json": "98a62a7de75150728948b7f48c9dc4cfb8f1c3941256a2823e04a6a13f2bf8cc",
+        "6/zarr.json": "4b7375fea1aebd399b0893d4484b52cd70dda2333df35bb47161a0963195ffad"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223203033",
+      "shape": [
+        7783,
+        7783,
+        15013
+      ],
+      "path": "PHerc0358/volumes/20261223203033-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "64ffc2c925e1d0783bb5da3e5915847b52a4aa5599d939563a9a9e6260eb0803",
+        "0/zarr.json": "1a96dc78335cbb1335e86fc2a7ae7f788aa4bf85ad595ce7523c9c06027f43b2"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": [],
+    "campbell": {
+      "matrix": [
+        [
+          1.0000518609786795,
+          -4.5066303643513475e-05,
+          1.5243629580137362e-05,
+          -0.11142104144199505
+        ],
+        [
+          3.361239213271836e-05,
+          0.9998301578798224,
+          1.2296255249829283e-05,
+          0.43429814298491903
+        ],
+        [
+          -0.00016155290679504538,
+          0.00022317880529287558,
+          1.0026817714026488,
+          -37.21362950650398
+        ]
+      ],
+      "file": "20261223203033-to-20250821151737-r1/fit/transform.json",
+      "sha256": "ef0eafe26cf02612167a3c7727ed7522f74edaa1660dca513990d264bddae568"
+    }
+  },
+  "0813": {
+    "scroll": "PHerc0813",
+    "acquisition": "20250720160015",
+    "pitch": 9.362,
+    "keV": 113.0,
+    "primary": true,
+    "A": {
+      "id": "20250821151723",
+      "shape": [
+        7947,
+        7947,
+        16993
+      ],
+      "path": "PHerc0813/volumes/20250821151723-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "a2e211589a10cf79e59a257df32d04cf6ef17ae656a2761f2b4b633f8ccd51d2",
+        "0/zarr.json": "a20df59e59b017b35d8143a5529abf8b2ea6f6978e4b7fed6f29feb61ac77345",
+        "6/zarr.json": "ad0070a06059308324f92fc05b744479d7486f533dfce29ffe3ec7c8d02f5dd8"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223203449",
+      "shape": [
+        7949,
+        7949,
+        17000
+      ],
+      "path": "PHerc0813/volumes/20261223203449-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "60adb1554bc1f7a29525295020e4d856e998b223122409721ac21a41e0f446ab",
+        "0/zarr.json": "36798dbfb9fdd708147c4bfceab1f3e3b770b8c10d860e3d7306d913564dbf6e"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": [],
+    "campbell": {
+      "matrix": [
+        [
+          1.0000116815535278,
+          -1.643857691702236e-05,
+          -1.1866976303616769e-05,
+          1.1381965005554895
+        ],
+        [
+          -4.984593998217487e-05,
+          1.0000428832105688,
+          1.1123766882943282e-05,
+          0.8916973375824739
+        ],
+        [
+          -4.4989579299791114e-06,
+          1.7765799801361638e-05,
+          1.0026967597317584,
+          -2.402288937931045
+        ]
+      ],
+      "file": "20261223203449-to-20250821151723-r1/fit/transform.json",
+      "sha256": "fa9200da43d1e8b09d5d40bf1aebe171fdc4e7860a583c62257e00f4b4569e35"
+    }
+  },
+  "0343": {
+    "scroll": "PHerc0343",
+    "acquisition": "20250509220833",
+    "pitch": 8.64,
+    "keV": 116.0,
+    "primary": false,
+    "A": {
+      "id": "20250521140437",
+      "shape": [
+        8595,
+        8595,
+        17998
+      ],
+      "path": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "574f2fe054b2af2f3144c58493ca0eb2bd5fb2764b5a394d9fb5dd1e3e6a0ab5",
+        "0/zarr.json": "e0192e0330409f9f52db18a26dfc488c6058f6ee2f6864807386dfdfd4db31db",
+        "6/zarr.json": "1b7f20f1ca5eefcc37730b343c98a0416bc488b12f663d34f0cea302572d96b8"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223155043",
+      "shape": [
+        8595,
+        8595,
+        17999
+      ],
+      "path": "PHerc0343/volumes/20261223155043-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "4e0e36461749afaa6e5d36bf1ecefab0d1c11bec75698a4a8dc4b07293bd6224",
+        "0/zarr.json": "e6bb7a035a5cb6187c369c5eda5cbe2b47d6f618196e2ad06530e8f3e3d50570"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {
+      "20261007213123": {
+        "path": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+        "credits": [
+          "Erwin Nieuwlaar"
+        ],
+        "files": {
+          "meta.json": "46e404e08e91f83cd80042177ea58f4932153ca7ae26c354c323cb80eda0c9f5",
+          "x.tif": "7e61be9eaf18a4c77493051130ae0a37084e589de56a27f8f18382fb891f566b",
+          "y.tif": "46724e4b18353ab5203a1fa363e1bcdb3ebe02b3a27d95393e932859a5b7e522",
+          "z.tif": "3e2c49b79a1053918ac04e0d4d11888f94085ebeccfe3b93c8c044dba2f0250d"
+        }
+      }
+    },
+    "official_folders": []
+  },
+  "0306B": {
+    "scroll": "PHerc0306B",
+    "acquisition": "20250510062844",
+    "pitch": 8.64,
+    "keV": 116.0,
+    "primary": false,
+    "A": {
+      "id": "20250521133212",
+      "shape": [
+        8849,
+        8849,
+        15898
+      ],
+      "path": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "4d3ff3b536c449a0d50244bf7579afb2411222a65a4760659facbff9f55990c1",
+        "0/zarr.json": "9401305e52d40c16037ef24083a1f4c923be206fb7f0e659e1685b0e34f03dbc",
+        "6/zarr.json": "f35bb9658c458b8ac103252a6967daeed7636f4f6c0239486d2d281f6a9083b0"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261202112005",
+      "shape": [
+        8849,
+        8849,
+        15898
+      ],
+      "path": "PHerc0306B/volumes/20261202112005-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "8a5a63c985e2d430c15c190d52754eb73bfdfcdddc14a8ad46b97afb4fd7687a",
+        "0/zarr.json": "9401305e52d40c16037ef24083a1f4c923be206fb7f0e659e1685b0e34f03dbc"
+      },
+      "axis_unit": "voxel"
+    },
+    "meshes": {
+      "20261028110559": {
+        "path": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+        "credits": [
+          "Liam Warner (segmentation, ink)",
+          "Nicola Bodill (papyrology)"
+        ],
+        "files": {
+          "meta.json": "b546aa1db018cf877cf0b18c04e29d4ac163887f146ad467ac77c0e984de77df",
+          "x.tif": "eda19cd0cb6635a9e2b058146bafb5836a7eb618e51e8da926babc44be378d95",
+          "y.tif": "7c6dd316d9866338a30ab179e3f95438e1c10490a8ed074e4046c452b6f602e4",
+          "z.tif": "9d30b1ebb61dc2817366750bda3e71f9a42ee3980e42ab026ed355cd31a59549"
+        }
+      }
+    },
+    "official_folders": [
+      "PHerc0306B/transforms/20261202112005-to-20250521133212-r1/"
+    ],
+    "official": {
+      "matrix": [
+        [
+          0.9996541413186529,
+          1.2584549911332887e-05,
+          3.8384966540063477e-07,
+          1.4619099589950546
+        ],
+        [
+          -1.2051599076730621e-05,
+          0.9996665875265897,
+          -1.0301416427582813e-05,
+          1.5655206554754628
+        ],
+        [
+          -6.808647881449734e-08,
+          6.417349914389896e-06,
+          1.0032661721527294,
+          -49.82398837972134
+        ]
+      ],
+      "steps": [
+        {
+          "from_volume_id": "20261202112005",
+          "to_volume_id": "20250521133212",
+          "revision": 1,
+          "inverted": true
+        }
+      ],
+      "file": "20261202112005-to-20250521133212-r1/fit/transform.json",
+      "sha256": "ac2884c5597cce5f63e12ea436aa2c2c733fa3ee68c70f95b01164c45a38a72d"
+    }
+  },
+  "0175B": {
+    "scroll": "PHerc0175B",
+    "acquisition": "20250510115222",
+    "pitch": 8.64,
+    "keV": 116.0,
+    "primary": false,
+    "A": {
+      "id": "20250521125822",
+      "shape": [
+        9613,
+        9613,
+        15897
+      ],
+      "path": "PHerc0175B/volumes/20250521125822-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "27f1ccdf6ed524870cc704e179a4f2b8e7fbf35cedd29be33ffa4824d0b0f312",
+        "0/zarr.json": "818a3a4870555cdec4cbb93e2d35fbe43d640afd33e2096a9725f34e5a440eda",
+        "6/zarr.json": "4059fd35873d85440b4f8427ddb4a21f6c7f348f0c06772f4dbfeb1a0c98a2ec"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223152650",
+      "shape": [
+        9613,
+        9613,
+        15899
+      ],
+      "path": "PHerc0175B/volumes/20261223152650-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "c0c246c6ca0fd39464444c685d11283e4aaf048bbb6f7f3cfe53ce0abc70df05",
+        "0/zarr.json": "94b66e3c29688345717443abc44cb29bcf20c73327d484ec6487c297bb642ddd"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": []
+  },
+  "0483A": {
+    "scroll": "PHerc0483A",
+    "acquisition": "20250510022723",
+    "pitch": 8.64,
+    "keV": 116.0,
+    "primary": false,
+    "A": {
+      "id": "20250521140913",
+      "shape": [
+        8849,
+        8849,
+        15898
+      ],
+      "path": "PHerc0483A/volumes/20250521140913-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "4e8ed9927b979a620aadaed385c422a70769e2431e6dfe2a780a543a67ac67e1",
+        "0/zarr.json": "9401305e52d40c16037ef24083a1f4c923be206fb7f0e659e1685b0e34f03dbc",
+        "6/zarr.json": "f35bb9658c458b8ac103252a6967daeed7636f4f6c0239486d2d281f6a9083b0"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223153213",
+      "shape": [
+        8849,
+        8849,
+        15898
+      ],
+      "path": "PHerc0483A/volumes/20261223153213-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "3bf8063e01dbc19391c443e6f4d5ee8070f3f746b281ff3072550941ef7f1423",
+        "0/zarr.json": "4e415644c7dcfb8d2557647d167354bca75870aa75676224e7820e0ab06a48fa"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": []
+  },
+  "0139": {
+    "scroll": "PHerc0139",
+    "acquisition": "20250720065842",
+    "pitch": 9.362,
+    "keV": 113.0,
+    "primary": false,
+    "A": {
+      "id": "20250728140407",
+      "shape": [
+        6621,
+        6621,
+        20974
+      ],
+      "path": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "84ffa46ffb571b630f027ef07447587843eb7a59c18243448e9ad8eda511a7ce",
+        "0/zarr.json": "1ff7743e74c5dc5f3bbeeeed1a328b119a8425f0cda7bc20825c2a6af5218d13",
+        "6/zarr.json": "25e424f80fd7cd66034ea005219a30b45eecc09170e2ed2d403c31ac88c7a7c2"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223220525",
+      "shape": [
+        6624,
+        6624,
+        20975
+      ],
+      "path": "PHerc0139/volumes/20261223220525-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "58cc9bb88a1431b596c3173d64555bb2f052fc0ff78f504b2ea96264b857748d",
+        "0/zarr.json": "9e35d8b0e08b0a19ae5a98e5bab61bb5946bbb95955348a3d40cf74edbe49f38"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": [
+      "PHerc0139/transforms/20250820105138-to-20250728140407-r1/",
+      "PHerc0139/transforms/20250822062710-to-20250728140407-r1/",
+      "PHerc0139/transforms/20251107132835-to-20250728140407-r1/",
+      "PHerc0139/transforms/20251107135911-to-20250728140407-r1/",
+      "PHerc0139/transforms/20260102150214-to-20250728140407-r1/",
+      "PHerc0139/transforms/20260102150214-to-20250728140407-r2/",
+      "PHerc0139/transforms/20260319133050-to-20250728140407-r1/",
+      "PHerc0139/transforms/20260319133554-to-20250728140407-r1/",
+      "PHerc0139/transforms/20260413113053-to-20260102150214-r1/",
+      "PHerc0139/transforms/20260413113053-to-20260102150214-r2/",
+      "PHerc0139/transforms/20260930100252-to-20260102150214-r1/"
+    ]
+  },
+  "0814": {
+    "scroll": "PHerc0814",
+    "acquisition": "20250719170512",
+    "pitch": 9.362,
+    "keV": 113.0,
+    "primary": false,
+    "A": {
+      "id": "20250804134230",
+      "shape": [
+        5784,
+        5784,
+        19390
+      ],
+      "path": "PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "51a5c3a5e583550f963b655e73208ae4475b5c43d4910d0560cb700b1c1a1a09",
+        "0/zarr.json": "6f2f6911dbb9c73f3476394e72b433c91b91558504b299125d7b87dcd9609659",
+        "6/zarr.json": "e7e1ccfdf79bcb27a1eac4a068fa9e223e1ae70667dbafcba2f4b824d6ad4c80"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223201937",
+      "shape": [
+        5787,
+        5787,
+        19981
+      ],
+      "path": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "a2e111fbb64bc3df659a738aa13679ba0cf9d934a8d5af8c805a6375a7cdab3f",
+        "0/zarr.json": "38da812588ea70372ee63bc6991227ed9fa8fa75e429442599555c9e29296c45"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {
+      "20250925161630": {
+        "path": "PHerc0814/segments/20250925161630-auto_grown_20250925161630635/mesh/20250925161630-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "a82e3aff36e1643961b5f82b44aa4e0fbf507791236348f8400acbc5315a696b",
+          "x.tif": "e52291eebcd1785dbec24bd99f0e8c7faf74a6b1a95666523d1fcb2168d7be7a",
+          "y.tif": "0836889c47d622bba2f1eed32cf0cbc684229bf0f802b2596a1d6f5c338d90e2",
+          "z.tif": "117221e9595edbbc3c5fee59f6204202e679d8197fc2189176be78b0567b8131"
+        }
+      },
+      "20250925182632": {
+        "path": "PHerc0814/segments/20250925182632-auto_grown_20250925182632715/mesh/20250925182632-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "97e7bb47ef5ba9d0667608bf0d67cbb894029c1c07b1700a25a618271521684a",
+          "x.tif": "36dd50f42e9c2b9ac3c8379ed1394d48d29b805a26b04c26d2ab79e723819031",
+          "y.tif": "aa0123ec5ac86aa9b81b99856ea9513c3180f562f053e59724876a6e56e4f692",
+          "z.tif": "c7f291b0487066833a93e9464f6a1ca76318d6bebcf859f616a77f6188fe6105"
+        }
+      },
+      "20250925204843": {
+        "path": "PHerc0814/segments/20250925204843-auto_grown_20250925204843950/mesh/20250925204843-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "86e4b226c52d92c685ac0ba443069ca2ba2a2e0b13e7af895a313afaf41fa776",
+          "x.tif": "c9a23b69ff0c95222ab6d24c477e0fc9eaf59b483fa38d72f4be54b1f6843719",
+          "y.tif": "73c881e6c22b6dc5eff20d151bd7ddfa4b590677f8524b23ab025b15678dbdef",
+          "z.tif": "6ade2195c60688b33c7ff2f7e0364377197e014262fa42aa1973d30711ea6bb9"
+        }
+      },
+      "20250925212701": {
+        "path": "PHerc0814/segments/20250925212701-auto_grown_20250925212701145/mesh/20250925212701-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "ad5b2c1782a0b8c26a799858fee574f5aafe4cdf6308cda5e5cb56f7adfec25b",
+          "x.tif": "d80ab2ed2d6d470571fa79e5a68e6e9583f64400608cfd284fb2699cbd021284",
+          "y.tif": "a2d00deaff661fcdc29e803e8f2f7fbfcaf429b57ff2e5ab3f43772403324345",
+          "z.tif": "2ad6d38a81fde6faf431c73ca2db2e43fdbbe425b74bf26c5806a7ace49acf2c"
+        }
+      },
+      "20250925222237": {
+        "path": "PHerc0814/segments/20250925222237-auto_grown_20250925222237459/mesh/20250925222237-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "0e72b8117daf084d646645d6f0d9a902416e1a335e3d5f6e714bf13ea450bdf3",
+          "x.tif": "72f0e90d4cea386c126a4c8b7a544db58740faee9b55838aa3cadd2a13ab85e0",
+          "y.tif": "b7e9827c1fe1342d91ca9a341eaa805a3c0725b9805b7e776e58772b08e31ea6",
+          "z.tif": "45d5c0ba6a072e99a2705d8da4d433f0c28c7cbdb5e85f85c6a4fdc3ee7e344e"
+        }
+      },
+      "20250926051122": {
+        "path": "PHerc0814/segments/20250926051122-auto_grown_20250926051122829/mesh/20250926051122-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "2a19f8988837fba2a9a4898208600d49bafbe011fafb0f7a203ab8776be788bf",
+          "x.tif": "344005063f1f64c057742e9cfad5d0d5ba10117f3ddd3de076cd4189ab852a4e",
+          "y.tif": "43664ddd4d080af3ce273ab5ad6b47fe3fa362a56139962f0e20ef564fb6352a",
+          "z.tif": "cfd59ddef1f6254390061319f65b098c39c3a83f9342eab0e6435685c3033bd9"
+        }
+      },
+      "20250926165636": {
+        "path": "PHerc0814/segments/20250926165636-auto_trace_20250926165636789/mesh/20250926165636-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "0d8db1c2eafea3beec69de4c15dacc5eaf635d43ff37060156863b581b1176ad",
+          "x.tif": "2a2f4fcf441383839eddcb9b606199d20d982472b89270442604df953d07338e",
+          "y.tif": "4b052fbeda51508c3c8a7df16dcae8a8c56bb95b9e971915a2c4edd4dc2a14f8",
+          "z.tif": "c0a2960c7dd77c99833e02da889d08a478ef759f2e7bc6bb2a49cb4d30dd6f2f"
+        }
+      },
+      "20250926203608": {
+        "path": "PHerc0814/segments/20250926203608-auto_grown_20250926203608932/mesh/20250926203608-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "63739b3cb14d50999081e97067ceb226b3a838e43648cc52e4f57bcd6dfc929a",
+          "x.tif": "88669e014e0fb8ba38b70adc77c5e6d097ac47dc1f3d3f904bbb877d8ac60413",
+          "y.tif": "30206149b7f652b2bd337bce30edf116e6d2ffeda27998ef4eb9a68a66317d45",
+          "z.tif": "1bb941776322378c3ce72ccc5268cb22a47afe13142dcb8332d5e3de2b77fe77"
+        }
+      },
+      "20250928235953": {
+        "path": "PHerc0814/segments/20250928235953-auto_grown_20250928235953722/mesh/20250928235953-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "1d9c3ae2e3a7738d33db2fe871f7828353fa453fa540593b1214e906d6efafdc",
+          "x.tif": "add46a9b6939b6800272168fe9a2593062e32f64363104df2a59735b7e56d265",
+          "y.tif": "d93e2733673c12d88e8ab2c73028040701de9bdcb81d6fbeb7f0a1ef6b4f1f74",
+          "z.tif": "0e66b35aff4a6014402be94b2b54fde02c1a2b40f9a7c7535f277c5d3be6211f"
+        }
+      },
+      "20250929040153": {
+        "path": "PHerc0814/segments/20250929040153-auto_grown_20250929040153260/mesh/20250929040153-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "3ed15b457647d2eaa473d63f3748865f8292e69b987dad0148969a72a7101d09",
+          "x.tif": "bf640eb92993068ea3708c449da0067930461811ba1352ca004b5e7c723d71ea",
+          "y.tif": "768e06a28cc4fed1876b76111a82d003ccca16a167ab4669548c31e79d8296f7",
+          "z.tif": "30291ad916cea20b6e2c24761833990a4123c52e0ebd01d2f897ccf755d63bf7"
+        }
+      },
+      "20250930083742": {
+        "path": "PHerc0814/segments/20250930083742-auto_grown_20250930083742882/mesh/20250930083742-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "941c889b58d7aa72ae40aaf338dc1f9d0ec663b628f37c226d9be3d9e1a42b48",
+          "x.tif": "5fae669c917b34715e7dbf7afb859f40d80867d70ad2248a3a7651e6b548bed3",
+          "y.tif": "6b76adc718e1664eea368fdafe7ddafbaf9b8dbfff2f47a6ad179c3063848289",
+          "z.tif": "2b7c53aa98e3d99fca280f12e1963f54d0c1a4a4efb510d1c4b3fbfbb509470a"
+        }
+      },
+      "20251001060526": {
+        "path": "PHerc0814/segments/20251001060526-auto_grown_20251001060526760/mesh/20251001060526-on-20250804134230-9.362um.tifxyz/",
+        "credits": [],
+        "files": {
+          "meta.json": "e818c3961e1cc783dcf21f981512e1137ca96f81487b5712ada9e02e8c12ddbc",
+          "x.tif": "282a016ae487c1ea25fbca0598d09b4a20745df4db3bb4eed5c53ead02f0849f",
+          "y.tif": "7ad051ee1271ed6cdfa3b5c76037b642b81a9aedf8bd293c0b4cde13ef6eb665",
+          "z.tif": "6fd63add69c7aef295412a168e5bdd4c2767ffc8275ab3e34915a9ff1f75906c"
+        }
+      }
+    },
+    "official_folders": [
+      "PHerc0814/transforms/20260309142202-to-20250804134230-r1/",
+      "PHerc0814/transforms/20260309142202-to-20250804134230-r2/",
+      "PHerc0814/transforms/20260521123630-to-20260309142202-r1/"
+    ]
+  },
+  "0490A": {
+    "scroll": "PHerc0490A",
+    "acquisition": "20250509181146",
+    "pitch": 8.64,
+    "keV": 116.0,
+    "primary": false,
+    "A": {
+      "id": "20250521151210",
+      "shape": [
+        9101,
+        9101,
+        11698
+      ],
+      "path": "PHerc0490A/volumes/20250521151210-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "e25a35a2b1e2d5bea4f37926859f6bc940aca50bd43231745b1dd79e75737d43",
+        "0/zarr.json": "bd84b9a512d3ceb8d7e4172de19bc5b60a391329075c89bf5713fedcb8f3de2a",
+        "6/zarr.json": "d3e4b0b5b17e3653c297017639181ed1d365be0d1d6e8641ee20e9fc8a458fec"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223153121",
+      "shape": [
+        9101,
+        9101,
+        11698
+      ],
+      "path": "PHerc0490A/volumes/20261223153121-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "cd6d44a0fce094471469dd9225d7d8c3243c50f453d31f493f9154a089ee4657",
+        "0/zarr.json": "922a0300fe81334b04c6eeb3a8f258ac65f41462aa69b247b1cc08b2c8f664fe"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": []
+  },
+  "0490B": {
+    "scroll": "PHerc0490B",
+    "acquisition": "20250509082300",
+    "pitch": 8.64,
+    "keV": 116.0,
+    "primary": false,
+    "A": {
+      "id": "20250521151215",
+      "shape": [
+        8343,
+        8343,
+        10648
+      ],
+      "path": "PHerc0490B/volumes/20250521151215-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "144d63e757e9a621a97b551535386c8439bcd9dc4306ea8ad1641751b0ae41f8",
+        "0/zarr.json": "26dde8b2cac5ffcf7fb2af06453fab926a6f6f25670b5e7b9e361da88a00c61a",
+        "6/zarr.json": "77cf906964d332889ae3e5d195f18f87f89bbb84701e01912824e916bc01410f"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223160523",
+      "shape": [
+        8343,
+        8343,
+        10649
+      ],
+      "path": "PHerc0490B/volumes/20261223160523-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "059e2ebb54f659022648f94a5e86e3024ed4f3c8b22737bcbdb574c09d8ca2cf",
+        "0/zarr.json": "aba562e6eefae98288907d93955edd28a425978f21a68a2b5ccd6c7eb631a847"
+      },
+      "axis_unit": "micrometer"
+    },
+    "meshes": {},
+    "official_folders": []
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "1447": {
+    "shape_zyx": [
+      380,
+      131,
+      131
+    ],
+    "sha256": "3288b518dd168d009bf2a4255cb8c0e1af98561fe0b966b461e713ee3f4ae7f2"
+  },
+  "1218": {
+    "shape_zyx": [
+      364,
+      119,
+      119
+    ],
+    "sha256": "aebafb6ad6b532d3b67b417aad9edaa60fc5df85a4f58982df28ef73f50a9713"
+  },
+  "0268": {
+    "shape_zyx": [
+      232,
+      190,
+      190
+    ],
+    "sha256": "55aba05059f30a99dc052c1bb7e9393c819f23df25bae0d35e1c24e5da7e460d"
+  },
+  "0211": {
+    "shape_zyx": [
+      304,
+      125,
+      125
+    ],
+    "sha256": "f34a10e2b536704669fb06c5c44095e19bd7e0706b2cd2579bcd6259140485ac"
+  },
+  "0257": {
+    "shape_zyx": [
+      295,
+      132,
+      132
+    ],
+    "sha256": "71a770c5af968e107d364af06e72d621b5f68dbe090c7dd68d178c15b1d5646c"
+  },
+  "1203": {
+    "shape_zyx": [
+      297,
+      107,
+      107
+    ],
+    "sha256": "7c2936a1a683d42efa003dd41d96bb5d8659fb2e6b2760ecd1d9cf851d44ab78"
+  },
+  "0125": {
+    "shape_zyx": [
+      326,
+      132,
+      132
+    ],
+    "sha256": "ceac9d9e21a03f7ecbcc52894d06246181fb48d2bfabe13d31c1a3fc9b3d647f"
+  },
+  "0191": {
+    "shape_zyx": [
+      297,
+      132,
+      132
+    ],
+    "sha256": "eefa47ceb0160e44cdba3cf24c8d57b4883db28a7c9c003f72cd5dbcf5b348b6"
+  },
+  "0358": {
+    "shape_zyx": [
+      231,
+      122,
+      122
+    ],
+    "sha256": "e3e842a7b4fba1b9f9b250a028350d1543734d1c249e1720b4a1698fd35cf9c4"
+  },
+  "0813": {
+    "shape_zyx": [
+      266,
+      125,
+      125
+    ],
+    "sha256": "a3a0a5eae41a0875b5bf3e3a1e4bd1dd801643668aa32510cbed329a34cef033"
+  },
+  "0343": {
+    "shape_zyx": [
+      282,
+      135,
+      135
+    ],
+    "sha256": "2c109ea7e5be58fc08b5c1de85fb024b7c82506b64defee52693d8fa2469bd90"
+  },
+  "0306B": {
+    "shape_zyx": [
+      249,
+      139,
+      139
+    ],
+    "sha256": "79ee6e414d69c61becbbae873b4bd0b796488a4ca9cc5d7bc014fcee6fba47af"
+  },
+  "0175B": {
+    "shape_zyx": [
+      249,
+      151,
+      151
+    ],
+    "sha256": "60bd29f167fa2b2c50b6accdda55bfca1133eb0a7667df8ffc91f89c40421a12"
+  },
+  "0483A": {
+    "shape_zyx": [
+      249,
+      139,
+      139
+    ],
+    "sha256": "8df5ccc08bb963296f32b86fd5315a100abc1dd8d4f580b011a4d87a4955a457"
+  },
+  "0139": {
+    "shape_zyx": [
+      328,
+      104,
+      104
+    ],
+    "sha256": "41ae07fa2dc5e3a3d26e800cad21d7444903b34ec1f084c9cc12e62d38326755"
+  },
+  "0814": {
+    "shape_zyx": [
+      303,
+      91,
+      91
+    ],
+    "sha256": "3b830e10d43d07790cbe709f07a5665bbb0fb141284023b751bf6f81b7c3d2d3"
+  },
+  "0490A": {
+    "shape_zyx": [
+      183,
+      143,
+      143
+    ],
+    "sha256": "e4b79311d115d99c308cadde7ee9385020d1714c288a31deaeb52d5cbcbc4968"
+  },
+  "0490B": {
+    "shape_zyx": [
+      167,
+      131,
+      131
+    ],
+    "sha256": "f541f25317aecfe9f28654b36184cb123c0102f30c1494168c96aa3580a4dc7f"
+  }
+}
