@@ -1,0 +1,34 @@
+{
+  "consoleTail": [],
+  "externalId": null,
+  "finishedAtMs": 1798504268576,
+  "jobId": "job-1",
+  "kind": "segmentation.save",
+  "label": "Save segment",
+  "message": "Segment saved",
+  "outputPath": null,
+  "progressHistory": [
+    {
+      "jobId": "job-1",
+      "kind": "segmentation.save",
+      "message": "Save segment",
+      "phase": "started",
+      "seq": 1,
+      "source": "autosave"
+    },
+    {
+      "jobId": "job-1",
+      "kind": "segmentation.save",
+      "message": "Segment saved",
+      "phase": "finished",
+      "result": null,
+      "seq": 2,
+      "source": "autosave",
+      "success": true
+    }
+  ],
+  "result": null,
+  "source": "autosave",
+  "startedAtMs": 1798504268494,
+  "state": "succeeded"
+}

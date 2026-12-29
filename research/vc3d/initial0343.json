@@ -1,0 +1,31 @@
+{
+  "20261007213123-0": {
+    "name": "20261007213123",
+    "uuid": "d7618617-9d84-5442-b818-2f48734513c9",
+    "coordinates": {
+      "scale_factor": 1,
+      "volume_uuid": "20261223155043"
+    },
+    "revision": "93a73818-22db-422a-a9d2-027da66d88cc",
+    "created_at": "2026-12-29T00:32:02Z",
+    "stored_sha256": "ca667bf5dd949c8bda91a72e300a0796b1c5ac0a2453c3072ce67b9632666bb8",
+    "original_sha256": "ca667bf5dd949c8bda91a72e300a0796b1c5ac0a2453c3072ce67b9632666bb8",
+    "changed": 0,
+    "max_vox": 0.0,
+    "index_rc": [
+      0,
+      0
+    ],
+    "before": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "after": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "valid_unchanged": true
+  }
+}

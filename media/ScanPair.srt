@@ -1,0 +1,127 @@
+1
+00:00:00,360 --> 00:00:02,620
+See that thin orange line?
+
+2
+00:00:02,820 --> 00:00:05,450
+Someone traced a layer of papyrus
+
+3
+00:00:05,450 --> 00:00:07,380
+inside this ancient scroll.
+
+4
+00:00:07,540 --> 00:00:10,560
+Reconstruct the same X-rays a different way,
+
+5
+00:00:10,630 --> 00:00:12,680
+and the coordinates can shift.
+
+6
+00:00:12,890 --> 00:00:15,770
+ScanPair carries that work across.
+
+7
+00:00:16,120 --> 00:00:19,040
+In some scrolls, the error repeats.
+
+8
+00:00:19,150 --> 00:00:21,500
+Watch the high point turn
+
+9
+00:00:21,500 --> 00:00:24,050
+as we move up through the slices.
+
+10
+00:00:24,100 --> 00:00:26,890
+Here, the effect is greatly exaggerated.
+
+11
+00:00:26,960 --> 00:00:29,010
+We test each scroll separately
+
+12
+00:00:29,010 --> 00:00:31,490
+before switching on the correction.
+
+13
+00:00:32,320 --> 00:00:33,900
+Draw on the original.
+
+14
+00:00:33,980 --> 00:00:37,020
+Each point moves in three dimensions.
+
+15
+00:00:37,180 --> 00:00:40,040
+Now hold the target slice still,
+
+16
+00:00:40,080 --> 00:00:41,550
+and switch maps.
+
+17
+00:00:41,740 --> 00:00:43,960
+Here, the error drops
+
+18
+00:00:43,960 --> 00:00:47,080
+from nearly twelve microns to just over two.
+
+19
+00:00:47,200 --> 00:00:50,390
+Compare the fibers side by side.
+
+20
+00:00:51,270 --> 00:00:54,350
+Across ten scrolls, the results were mixed.
+
+21
+00:00:54,520 --> 00:00:56,470
+We got 27 more points
+
+22
+00:00:56,470 --> 00:00:58,020
+within one voxel
+
+23
+00:00:58,090 --> 00:01:00,570
+than the best conventional fits.
+
+24
+00:01:01,290 --> 00:01:03,510
+But on points from real meshes,
+
+25
+00:01:03,510 --> 00:01:04,930
+we lost nine.
+
+26
+00:01:05,130 --> 00:01:07,210
+And hiding every uncertain point
+
+27
+00:01:07,210 --> 00:01:09,450
+would discard good matches, too.
+
+28
+00:01:10,100 --> 00:01:13,300
+For this scroll, the older map did better.
+
+29
+00:01:13,450 --> 00:01:16,650
+Export a copy with the gaps marked.
+
+30
+00:01:16,780 --> 00:01:19,300
+Here it is in VC3D,
+
+31
+00:01:19,300 --> 00:01:22,710
+after an edit, a save, and a restart.
+
+32
+00:01:22,850 --> 00:01:25,440
+Check the sheet before you carry on.

@@ -1865,3 +1865,9 @@ body.expanded:has(#nl-badge-frame) .viewer > * {
     font-size: 10px;
   }
 }
+
+.mast a.brand { color:var(--ink,#f1f4f3);text-decoration:none }
+.mast .identity a { color:#82d9e7;white-space:nowrap;text-decoration:none }
+.mast .identity a:hover { text-decoration:underline }
+@media(max-width:460px){.mast .identity{padding-left:6px;font-size:10px}.mast .bar{gap:6px}.mast .identity a{display:block}}
+@media(max-width:364px){.mast .brand h1{font-size:16px}.mast .identity {display:flex;border:0;padding:0}.mast .brand img{display:none}}

@@ -1,0 +1,632 @@
+{
+  "1447": {
+    "seed": [
+      0.0033966355191566923,
+      -78.6677449640967
+    ],
+    "A": {
+      "id": "20250521151220",
+      "shape": [
+        8343,
+        8343,
+        24297
+      ],
+      "path": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "b78f809b4a67b7af67356f46037e81983045c16ef0dabe16492b27b64cd893c4",
+        "0/zarr.json": "cd227cf54ae71ff1942136ac8ba3b77db6ab2218cc3bc1b6fb60dfd5ff9390a1",
+        "6/zarr.json": "52db74ae0cd052e92a2a56dc693afa599f950be4665290bb27c353643bde5b37"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223155235",
+      "shape": [
+        8343,
+        8343,
+        24298
+      ],
+      "path": "PHerc1447/volumes/20261223155235-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "6000c0f9be2df9088e4d6e65681be6d8fc6324d6f23090742ec4c8f63a8ca49e",
+        "0/zarr.json": "300d40144502c6f59ad9986032c0dd22e47866eb975143b8f00ba3840be394dd"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "1218": {
+    "seed": [
+      0.0034773673784529993,
+      -75.6124538885683
+    ],
+    "A": {
+      "id": "20250521120456",
+      "shape": [
+        7593,
+        7593,
+        23247
+      ],
+      "path": "PHerc1218/volumes/20250521120456-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "75b1da789728ba216323a5d12df38c229269f712110fb294ff2d20f6536cecc7",
+        "0/zarr.json": "d2ecba170db5c1fe4aa8d00e11d8ee3afc3077c58fdc4f99b0a312436528678a",
+        "6/zarr.json": "5ab59a4c5b6299b7361006d2984609c1a16cb24c0f2545a59033497f4f0b52a9"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223210333",
+      "shape": [
+        7593,
+        7593,
+        23249
+      ],
+      "path": "PHerc1218/volumes/20261223210333-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "579872863c06b5213ce874ab366466ee21f79a50c90b22fe2024b21d12288be7",
+        "0/zarr.json": "82161a4e275081fc723856fe5cdaa5274c38c6a79f404d16737564b1a4d74bfc"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0268": {
+    "seed": [
+      0.0030539252975388125,
+      -42.961092919491215
+    ],
+    "A": {
+      "id": "20251110183117",
+      "shape": [
+        12145,
+        12145,
+        14833
+      ],
+      "path": "PHerc0268/volumes/20251110183117-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "f7e628eb18f566774fac304accfbee3ec640c5283a7a14f017da96d7e1c52d08",
+        "0/zarr.json": "d26518f1aca508613043510c3a0007eb0e1e4ab8daa9fd0b740e68926e4c8857",
+        "6/zarr.json": "241c90bd575793036221788177eb4fd65e8f4563c66408e7e495fc0d65fd033f"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223214137",
+      "shape": [
+        12145,
+        12145,
+        14848
+      ],
+      "path": "PHerc0268/volumes/20261223214137-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "b1c7ecbdf167eb45d78ed680ae20128e16f861bb8254eb2c52c7ed5f9b5a7cf2",
+        "0/zarr.json": "e5db55fc9f1b275d7a7b97964484add0263d77231021a80e2bd156ce32ac31ac"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0211": {
+    "seed": [
+      0.002891319261062251,
+      -2.1755790711325096
+    ],
+    "A": {
+      "id": "20250821151803",
+      "shape": [
+        7948,
+        7948,
+        19416
+      ],
+      "path": "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "53de8773fe96e9a0b0c78e2749bb0543cdc6ad17d563d2f2fb100718572c8454",
+        "0/zarr.json": "9e235d1757d9b4e193797a0210c9c9c62c484e43e2f285fdab30e214c2af7cca",
+        "6/zarr.json": "8ba1389751541109763106c8924b0f67fe9d34ab510622ad9d7179e744c46d12"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223201402",
+      "shape": [
+        7949,
+        7949,
+        19982
+      ],
+      "path": "PHerc0211/volumes/20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "78343d9d17cb71e80ecad336947118ad2e63eafdd89477bcf8cd844df10773f3",
+        "0/zarr.json": "a697b85437f419c76d0325dd3b763c8042aabff3f9ca5c0f6aed698159d19a4c"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0257": {
+    "seed": [
+      0.002758856900277865,
+      -1.5131157861222626
+    ],
+    "A": {
+      "id": "20250821151750",
+      "shape": [
+        8388,
+        8388,
+        18872
+      ],
+      "path": "PHerc0257/volumes/20250821151750-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "4226d42084ffae6bca2aefab13ad703665acdd14712082d7a003ad8d6040d5cd",
+        "0/zarr.json": "89676826050ce5c1f42b8b14679c513564358417bb7b8819f4dd534b7e348e4f",
+        "6/zarr.json": "26976ea60a8dd3ea72d51c01937dd3733b0f4454ad4ced21c8a828d1fc58ce78"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223202814",
+      "shape": [
+        8388,
+        8388,
+        18988
+      ],
+      "path": "PHerc0257/volumes/20261223202814-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "60c60a4575a83e5d984f31b0dce2e95c0686f4dbc1542f86c6987fc9ef6d7255",
+        "0/zarr.json": "1ca4cf6d09c18014b330e6c46b6d401bdd054c53aeb5f27be6cbe011b75ecf36"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "1203": {
+    "seed": [
+      0.0026708602026715815,
+      -2.38506589312633
+    ],
+    "A": {
+      "id": "20250820131727",
+      "shape": [
+        6844,
+        6844,
+        18977
+      ],
+      "path": "PHerc1203/volumes/20250820131727-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "d8abad4894826e6b9f01b447c3dd8e9da869a5bec07968a6ed080d07a6ceee64",
+        "0/zarr.json": "4350fcf3e38679fe04df32452d81d783d3bfb5d40fda11658e92bd0d9d04a801",
+        "6/zarr.json": "93517184ded04772e551680d6d568c15a0a3da07a8b1fb9f0621f160ca7a8c06"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223201356",
+      "shape": [
+        6845,
+        6845,
+        18987
+      ],
+      "path": "PHerc1203/volumes/20261223201356-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "466f4763e120969b806024f01dd876c171600bd44c869bff3987e1b84bdfc200",
+        "0/zarr.json": "20478fc8d20064c779398a8a5edd01aadf1dceec5f930723f7c096c76fb8e019"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0125": {
+    "seed": [
+      0.0026901919533019007,
+      -1.2968821602649523
+    ],
+    "A": {
+      "id": "20250821151825",
+      "shape": [
+        8387,
+        8387,
+        20840
+      ],
+      "path": "PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "12cf33cc1059c71564b8612d493e92291e79c775a6b71125aefdcde60741b4a3",
+        "0/zarr.json": "540ee6d6e5dbbb1dc374e0ccfa643cd8896f14c8153fd45ed6ed74989f62fef7",
+        "6/zarr.json": "feadb9c0acf1b446556435324fede392a54c266af01dffe495802c6060b4fee2"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223220532",
+      "shape": [
+        8388,
+        8388,
+        20976
+      ],
+      "path": "PHerc0125/volumes/20261223220532-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "8f076b157e9b574bd8b78f74f85da96c6541f9a705807cc28cd571ce89cd5147",
+        "0/zarr.json": "23ee64f8ff9d3a17f2ddfc0e7184da21add18c460acc146bccda9dc7f286da92"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0191": {
+    "seed": [
+      0.0027046699293226135,
+      -0.504051691946177
+    ],
+    "A": {
+      "id": "20250821151635",
+      "shape": [
+        8387,
+        8387,
+        18977
+      ],
+      "path": "PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "c7af42cb750e20d2e9558c063272d98d959208565343449545bb789b65e61ac6",
+        "0/zarr.json": "9f2614f73a2839a68fde93ebe00cee0a897219f687e8ca0ceace4af548f442e3",
+        "6/zarr.json": "42cc6f3f8a5aeb9ccd4d28cb29b0070d187c8016ae0b707482f4c7ce2acd05d6"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223220531",
+      "shape": [
+        8388,
+        8388,
+        18989
+      ],
+      "path": "PHerc0191/volumes/20261223220531-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "af515843b9d2b59a131c9e7dffc2d1a69929e478e77063bb594341d02a08d79c",
+        "0/zarr.json": "abab7ebf4d798170069e19067aec047bf4527ba5117537c1ee909d393b6dd177"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0358": {
+    "seed": [
+      0.0026165424141618167,
+      -36.47674210303553
+    ],
+    "A": {
+      "id": "20250821151737",
+      "shape": [
+        7783,
+        7783,
+        14744
+      ],
+      "path": "PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "88dff068e3bdccea8382e9f07d84249f3c696c3a32d2d7f604b321ba9ca0436f",
+        "0/zarr.json": "98a62a7de75150728948b7f48c9dc4cfb8f1c3941256a2823e04a6a13f2bf8cc",
+        "6/zarr.json": "4b7375fea1aebd399b0893d4484b52cd70dda2333df35bb47161a0963195ffad"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223203033",
+      "shape": [
+        7783,
+        7783,
+        15013
+      ],
+      "path": "PHerc0358/volumes/20261223203033-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "64ffc2c925e1d0783bb5da3e5915847b52a4aa5599d939563a9a9e6260eb0803",
+        "0/zarr.json": "1a96dc78335cbb1335e86fc2a7ae7f788aa4bf85ad595ce7523c9c06027f43b2"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0813": {
+    "seed": [
+      0.002734157811824304,
+      -2.8848842338759493
+    ],
+    "A": {
+      "id": "20250821151723",
+      "shape": [
+        7947,
+        7947,
+        16993
+      ],
+      "path": "PHerc0813/volumes/20250821151723-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "a2e211589a10cf79e59a257df32d04cf6ef17ae656a2761f2b4b633f8ccd51d2",
+        "0/zarr.json": "a20df59e59b017b35d8143a5529abf8b2ea6f6978e4b7fed6f29feb61ac77345",
+        "6/zarr.json": "ad0070a06059308324f92fc05b744479d7486f533dfce29ffe3ec7c8d02f5dd8"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223203449",
+      "shape": [
+        7949,
+        7949,
+        17000
+      ],
+      "path": "PHerc0813/volumes/20261223203449-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "60adb1554bc1f7a29525295020e4d856e998b223122409721ac21a41e0f446ab",
+        "0/zarr.json": "36798dbfb9fdd708147c4bfceab1f3e3b770b8c10d860e3d7306d913564dbf6e"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0343": {
+    "seed": [
+      0.003354064386039385,
+      -56.63687245932613
+    ],
+    "A": {
+      "id": "20250521140437",
+      "shape": [
+        8595,
+        8595,
+        17998
+      ],
+      "path": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "574f2fe054b2af2f3144c58493ca0eb2bd5fb2764b5a394d9fb5dd1e3e6a0ab5",
+        "0/zarr.json": "e0192e0330409f9f52db18a26dfc488c6058f6ee2f6864807386dfdfd4db31db",
+        "6/zarr.json": "1b7f20f1ca5eefcc37730b343c98a0416bc488b12f663d34f0cea302572d96b8"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223155043",
+      "shape": [
+        8595,
+        8595,
+        17999
+      ],
+      "path": "PHerc0343/volumes/20261223155043-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "4e0e36461749afaa6e5d36bf1ecefab0d1c11bec75698a4a8dc4b07293bd6224",
+        "0/zarr.json": "e6bb7a035a5cb6187c369c5eda5cbe2b47d6f618196e2ad06530e8f3e3d50570"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0306B": {
+    "seed": [
+      0.003235974807770136,
+      -49.54143138531971
+    ],
+    "A": {
+      "id": "20250521133212",
+      "shape": [
+        8849,
+        8849,
+        15898
+      ],
+      "path": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "4d3ff3b536c449a0d50244bf7579afb2411222a65a4760659facbff9f55990c1",
+        "0/zarr.json": "9401305e52d40c16037ef24083a1f4c923be206fb7f0e659e1685b0e34f03dbc",
+        "6/zarr.json": "f35bb9658c458b8ac103252a6967daeed7636f4f6c0239486d2d281f6a9083b0"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261202112005",
+      "shape": [
+        8849,
+        8849,
+        15898
+      ],
+      "path": "PHerc0306B/volumes/20261202112005-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "8a5a63c985e2d430c15c190d52754eb73bfdfcdddc14a8ad46b97afb4fd7687a",
+        "0/zarr.json": "9401305e52d40c16037ef24083a1f4c923be206fb7f0e659e1685b0e34f03dbc"
+      },
+      "axis_unit": "voxel"
+    }
+  },
+  "0175B": {
+    "seed": [
+      0.003339590570194017,
+      -49.63072451124712
+    ],
+    "A": {
+      "id": "20250521125822",
+      "shape": [
+        9613,
+        9613,
+        15897
+      ],
+      "path": "PHerc0175B/volumes/20250521125822-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "27f1ccdf6ed524870cc704e179a4f2b8e7fbf35cedd29be33ffa4824d0b0f312",
+        "0/zarr.json": "818a3a4870555cdec4cbb93e2d35fbe43d640afd33e2096a9725f34e5a440eda",
+        "6/zarr.json": "4059fd35873d85440b4f8427ddb4a21f6c7f348f0c06772f4dbfeb1a0c98a2ec"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223152650",
+      "shape": [
+        9613,
+        9613,
+        15899
+      ],
+      "path": "PHerc0175B/volumes/20261223152650-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "c0c246c6ca0fd39464444c685d11283e4aaf048bbb6f7f3cfe53ce0abc70df05",
+        "0/zarr.json": "94b66e3c29688345717443abc44cb29bcf20c73327d484ec6487c297bb642ddd"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0483A": {
+    "seed": [
+      0.0031873179123970263,
+      -49.36476659822681
+    ],
+    "A": {
+      "id": "20250521140913",
+      "shape": [
+        8849,
+        8849,
+        15898
+      ],
+      "path": "PHerc0483A/volumes/20250521140913-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "4e8ed9927b979a620aadaed385c422a70769e2431e6dfe2a780a543a67ac67e1",
+        "0/zarr.json": "9401305e52d40c16037ef24083a1f4c923be206fb7f0e659e1685b0e34f03dbc",
+        "6/zarr.json": "f35bb9658c458b8ac103252a6967daeed7636f4f6c0239486d2d281f6a9083b0"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223153213",
+      "shape": [
+        8849,
+        8849,
+        15898
+      ],
+      "path": "PHerc0483A/volumes/20261223153213-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "3bf8063e01dbc19391c443e6f4d5ee8070f3f746b281ff3072550941ef7f1423",
+        "0/zarr.json": "4e415644c7dcfb8d2557647d167354bca75870aa75676224e7820e0ab06a48fa"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0139": {
+    "seed": [
+      0.002666237669451403,
+      -2.199866675006897
+    ],
+    "A": {
+      "id": "20250728140407",
+      "shape": [
+        6621,
+        6621,
+        20974
+      ],
+      "path": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "84ffa46ffb571b630f027ef07447587843eb7a59c18243448e9ad8eda511a7ce",
+        "0/zarr.json": "1ff7743e74c5dc5f3bbeeeed1a328b119a8425f0cda7bc20825c2a6af5218d13",
+        "6/zarr.json": "25e424f80fd7cd66034ea005219a30b45eecc09170e2ed2d403c31ac88c7a7c2"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223220525",
+      "shape": [
+        6624,
+        6624,
+        20975
+      ],
+      "path": "PHerc0139/volumes/20261223220525-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "58cc9bb88a1431b596c3173d64555bb2f052fc0ff78f504b2ea96264b857748d",
+        "0/zarr.json": "9e35d8b0e08b0a19ae5a98e5bab61bb5946bbb95955348a3d40cf74edbe49f38"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0814": {
+    "seed": [
+      0.002632017783781372,
+      -50.819087893939205
+    ],
+    "A": {
+      "id": "20250804134230",
+      "shape": [
+        5784,
+        5784,
+        19390
+      ],
+      "path": "PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "51a5c3a5e583550f963b655e73208ae4475b5c43d4910d0560cb700b1c1a1a09",
+        "0/zarr.json": "6f2f6911dbb9c73f3476394e72b433c91b91558504b299125d7b87dcd9609659",
+        "6/zarr.json": "e7e1ccfdf79bcb27a1eac4a068fa9e223e1ae70667dbafcba2f4b824d6ad4c80"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223201937",
+      "shape": [
+        5787,
+        5787,
+        19981
+      ],
+      "path": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "a2e111fbb64bc3df659a738aa13679ba0cf9d934a8d5af8c805a6375a7cdab3f",
+        "0/zarr.json": "38da812588ea70372ee63bc6991227ed9fa8fa75e429442599555c9e29296c45"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0490A": {
+    "seed": [
+      0.0031229688567210876,
+      -35.598979419354656
+    ],
+    "A": {
+      "id": "20250521151210",
+      "shape": [
+        9101,
+        9101,
+        11698
+      ],
+      "path": "PHerc0490A/volumes/20250521151210-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "e25a35a2b1e2d5bea4f37926859f6bc940aca50bd43231745b1dd79e75737d43",
+        "0/zarr.json": "bd84b9a512d3ceb8d7e4172de19bc5b60a391329075c89bf5713fedcb8f3de2a",
+        "6/zarr.json": "d3e4b0b5b17e3653c297017639181ed1d365be0d1d6e8641ee20e9fc8a458fec"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223153121",
+      "shape": [
+        9101,
+        9101,
+        11698
+      ],
+      "path": "PHerc0490A/volumes/20261223153121-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "cd6d44a0fce094471469dd9225d7d8c3243c50f453d31f493f9154a089ee4657",
+        "0/zarr.json": "922a0300fe81334b04c6eeb3a8f258ac65f41462aa69b247b1cc08b2c8f664fe"
+      },
+      "axis_unit": "micrometer"
+    }
+  },
+  "0490B": {
+    "seed": [
+      0.0033277540560359333,
+      -32.25293449139143
+    ],
+    "A": {
+      "id": "20250521151215",
+      "shape": [
+        8343,
+        8343,
+        10648
+      ],
+      "path": "PHerc0490B/volumes/20250521151215-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "144d63e757e9a621a97b551535386c8439bcd9dc4306ea8ad1641751b0ae41f8",
+        "0/zarr.json": "26dde8b2cac5ffcf7fb2af06453fab926a6f6f25670b5e7b9e361da88a00c61a",
+        "6/zarr.json": "77cf906964d332889ae3e5d195f18f87f89bbb84701e01912824e916bc01410f"
+      },
+      "axis_unit": "voxel"
+    },
+    "C": {
+      "id": "20261223160523",
+      "shape": [
+        8343,
+        8343,
+        10649
+      ],
+      "path": "PHerc0490B/volumes/20261223160523-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "headers": {
+        "zarr.json": "059e2ebb54f659022648f94a5e86e3024ed4f3c8b22737bcbdb574c09d8ca2cf",
+        "0/zarr.json": "aba562e6eefae98288907d93955edd28a425978f21a68a2b5ccd6c7eb631a847"
+      },
+      "axis_unit": "micrometer"
+    }
+  }
+}

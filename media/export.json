@@ -1,0 +1,86 @@
+{
+  "filename": "PHerc1447-20261223155235.tifxyz.zip",
+  "files": [
+    "PHerc1447-20261223155235.tifxyz/x.tif",
+    "PHerc1447-20261223155235.tifxyz/y.tif",
+    "PHerc1447-20261223155235.tifxyz/z.tif",
+    "PHerc1447-20261223155235.tifxyz/mask.tif",
+    "PHerc1447-20261223155235.tifxyz/region.tif",
+    "PHerc1447-20261223155235.tifxyz/wave_weight.tif",
+    "PHerc1447-20261223155235.tifxyz/preview.png",
+    "PHerc1447-20261223155235.tifxyz/meta.json",
+    "PHerc1447-20261223155235.tifxyz/transfer.json"
+  ],
+  "receipt": {
+    "schema": "scanpair.transfer.v1",
+    "version": "2.0.0",
+    "scroll": "PHerc1447",
+    "acquisition": "20250509011039",
+    "source_volume": "20250521151220",
+    "target_volume": "20261223155235",
+    "axis_order": "XYZ",
+    "level": 0,
+    "pitch_um": 8.64,
+    "method": "legacy",
+    "applied_method": "legacy",
+    "decision": "periodic",
+    "map_sha256": "972c91cf0c4281d73510f549fe73714cce485805b72a802a2c8425db31ae159d",
+    "counts": {
+      "invalid_input": 10197,
+      "outside_source": 0,
+      "outside_target": 0,
+      "interior": 11344,
+      "transition": 541,
+      "extrapolation": 2170,
+      "withheld": 0,
+      "new_wave_active": 0,
+      "valid_source": 14055,
+      "in_source": 14055,
+      "in_target": 14055,
+      "retained": 14055
+    },
+    "support_only": false,
+    "region_codes": {
+      "0": {
+        "label": "invalid_input",
+        "color": "#10191e"
+      },
+      "1": {
+        "label": "outside_source",
+        "color": "#8c4552"
+      },
+      "2": {
+        "label": "outside_target",
+        "color": "#ec7580"
+      },
+      "3": {
+        "label": "interior",
+        "color": "#57d7c3"
+      },
+      "4": {
+        "label": "transition",
+        "color": "#94acef"
+      },
+      "5": {
+        "label": "extrapolation",
+        "color": "#f5bd69"
+      },
+      "6": {
+        "label": "withheld",
+        "color": "#746a84"
+      }
+    },
+    "frame_evidence": "public file hashes",
+    "segment": "20250502205333",
+    "input_sha256": {
+      "meta.json": "50e9e645e53319f36605c8b2ca23db55edbffe9739d8cac95c832a6a8f6a385c",
+      "x.tif": "5a8e45cad6ac97522887294076669381bef4503c24fe4f47c23bf6fbe6ac9d77",
+      "y.tif": "d7d086029e687f2088440fc5ade77f16ecf9dbdb30b825849036aef165d15570",
+      "z.tif": "41103852222a54c28d375959ad3c04711dd6babe2f6be75e5a06cf92ed6448da"
+    },
+    "output_grid_sha256": "d1b3e38e5b40a5cc5d343d2d63a9bc2ccf56eda2500ecea82501708473fef4d5",
+    "output_uuid": "3d68c2b8-0d22-533c-969c-c7addc5b0b1b",
+    "warning": "Geometry only. Interior and transition refer to the new calibration, including when a different map is used. Extrapolated points need inspection. No CT signal, tissue, sheet identity or label eligibility is inferred.",
+    "new_wave": "wave_weight.tif is the applied new correction weight. Zero for other methods."
+  }
+}

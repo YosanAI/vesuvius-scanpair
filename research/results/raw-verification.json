@@ -1,0 +1,326 @@
+[
+  {
+    "pair": "1447",
+    "stage": "cal",
+    "sorted_json": "18407914fa06983139fefe439f86e0ad13aaf390b0af222f91717418f1d83f21",
+    "rows": 768,
+    "raw": "9d02c2e474943efffb53b8f9bd284360a65d9be10a766cbc902b76294f0b3411",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "1447",
+    "stage": "test",
+    "sorted_json": "65a03724b42d33497818918013fe28877f87ed895f076b7c46bef0f9b3585850",
+    "rows": 312,
+    "raw": "f97901aefc1edd576404d65f018064e844fb16241deaa64bf4e1027138ea4335",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "1218",
+    "stage": "cal",
+    "sorted_json": "32d827353fcd39f7a8ff0acffc9961e406e9d78ba1586d0ee36c64da3ab2c409",
+    "rows": 576,
+    "raw": "68526aac0a8e6897c74969b9c34d9161acc74704ad776b5faab5d682098338ad",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "1218",
+    "stage": "test",
+    "sorted_json": "c40bb286be79cc4a39827da0b76f1a5074ae184c31f941faedeef0ed121420c1",
+    "rows": 216,
+    "raw": "4c3056d93001a9a4f2dbc32aa23a0b7c8f04ab123dffb10337e6f910ae7b1b26",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0268",
+    "stage": "cal",
+    "sorted_json": "a99f99c6933a44b4c28ae0822c52a676d4da7349c75d864377cd525f46c74257",
+    "rows": 576,
+    "raw": "b6c6bc3a99e546646fe9c93136c89bfd3fd7db739d6d2d36c05c1390df83d56a",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0268",
+    "stage": "test",
+    "sorted_json": "2368095eec58241ced5c7281e4404944fc6b852aaec2b174878a1aac3ade5c00",
+    "rows": 216,
+    "raw": "161ea38e0edccc63e233d9a2adbb1edd653e5a1d846d2fc8fff645ade3adcfc5",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0211",
+    "stage": "cal",
+    "sorted_json": "34dcf177b8aecf5084450c0dd7e6e26ccd1f75246e6ff7e95318ca5137ea98b2",
+    "rows": 628,
+    "raw": "af9404b514b7cfdb1e365538b2281ee89ae87e38a28ee6745c9de3ba3e702c75",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0211",
+    "stage": "test",
+    "sorted_json": "74b0120c14f93deaafeb1eba85d659b6f9593099d64367758e7f237d8ba1c118",
+    "rows": 281,
+    "raw": "783459c4764d377683cf919e3c3cc081a250d7527388fc8016d9431ac2ecc664",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0257",
+    "stage": "cal",
+    "sorted_json": "2dcbda712c477b10587b28be362b8f53f7d4fb442fb2fc0a3c024e2e302c4500",
+    "rows": 576,
+    "raw": "5f9960f4479553ba9d9d26b69d17a0d946eb8855654e065be643e052308375ee",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0257",
+    "stage": "test",
+    "sorted_json": "4fc053d4c2d50fbef9ac725627d31f02e11493d3d1f803a7aa2db5afea61d86c",
+    "rows": 216,
+    "raw": "4bc65a0ec8504adaaaa2469c5899e7728a989b802033f64b531462d0191321c3",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "1203",
+    "stage": "cal",
+    "sorted_json": "cfa6a5066053cf4b8296d2266e4967abe527909c0b25407893ecce67e400aeb8",
+    "rows": 576,
+    "raw": "501db441bd3d15ae497bf36bd68ef3ba1f2c8a14eb0a1f82d8291c8aab64e21d",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "1203",
+    "stage": "test",
+    "sorted_json": "6c110d62d4261281f8e3345e969612cfd2cb5221d5c9a6a484a9aa86c04a45dc",
+    "rows": 216,
+    "raw": "8a464142bd5bedd108307cf7177d62efb5e645efec8504f38f5a9e76bb0094dd",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0125",
+    "stage": "cal",
+    "sorted_json": "60b2d8b5f653c02ce85f52ccc97cb053a2efea00302a3cafa26d45349f3dd978",
+    "rows": 576,
+    "raw": "efdbfb384ced3af77ebaf8baafe3727c35ad58f2606a0b4d096536fb807653b1",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0125",
+    "stage": "test",
+    "sorted_json": "146022efbf67ba3c4cf216df6de8f40ace48e97a0ca9b8b40e7a826fc3b9393f",
+    "rows": 216,
+    "raw": "f13d1a41e017d262d955bd78f8b7517ab2fce2652a1dad2f6116a893c85034e9",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0191",
+    "stage": "cal",
+    "sorted_json": "beb1a3cc6c684d5bfbb1ebdf6601c9e7aaa20e714611ec19784735340488e9bc",
+    "rows": 576,
+    "raw": "781aa06620f81f2276d19db95999fc9461f696bd896a43793f206dd6bf9d8880",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0191",
+    "stage": "test",
+    "sorted_json": "e472b388841d55905174428fbfc681fa81573aa9187159b128b576535a988d1a",
+    "rows": 216,
+    "raw": "fe48f0ac3c7eb6adc280b9f9b7806c8d6941d2d9b20369b2962ed97904bacd0d",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0358",
+    "stage": "cal",
+    "sorted_json": "31f0bc3dbe4970d863a3c3ccbf3c69753b6ead5ec9f7ec84e39da68e010a4b25",
+    "rows": 576,
+    "raw": "ef1ba294e2de7153d0da9b4540d7b015c74eb88367f15ffa52da4775878fb232",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0358",
+    "stage": "test",
+    "sorted_json": "15adb630e829fa0eabed4801292bc5b50c85fe5c559b29f74112e649ad777444",
+    "rows": 216,
+    "raw": "28b1c3de89183f08269036c4c06448d4b8b192dd82aefd1e82147d5e49699a6e",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0813",
+    "stage": "cal",
+    "sorted_json": "d883d71658d26365fba853e81b37582b991515a72043ccf4f917f27b576a1b93",
+    "rows": 576,
+    "raw": "4bc7f992031ae357a3f99630a84a240ba5c11caeca589cb5c0438acac3439c2a",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0813",
+    "stage": "test",
+    "sorted_json": "d8eb16e4c077701a621accc5053c5397e99033f0591cc1892d3f25156cf8a99f",
+    "rows": 216,
+    "raw": "9c851e52fb9fb1769b1f35e1595f6cd1f369d46f7c77d2c08ada56e729227680",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0343",
+    "stage": "cal",
+    "sorted_json": "01d7d42e914292b0d51f11dea3a9a59297fd2f2ad52c9e44f773b3e57ef9a1a4",
+    "rows": 641,
+    "raw": "5e15a3947d60d79df72861863b3c6fffa2a004f85c31d64024ca2f4e3f02939e",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0343",
+    "stage": "test",
+    "sorted_json": "60869681d7aa6789afe5ce80e8b9ea72a80475b54e06e90dd7a83d5e6ab9520c",
+    "rows": 275,
+    "raw": "ff76e2bd016efdf7f9f4d28a4312549377a7e3c69cd9eebaf17eb283a6214ace",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0306B",
+    "stage": "cal",
+    "sorted_json": "e0a304934992ca268859b0a44e019c64d790885e395001af1444e207e0c52f8e",
+    "rows": 625,
+    "raw": "31e533f5d99ee5624f50b8779df5379916af19eae174919629981b89d536ee0e",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0306B",
+    "stage": "test",
+    "sorted_json": "6ffe648037b5901b5ad17dc9b52efc88cb3b2a7f011673f169c3f0e3f8bf740d",
+    "rows": 312,
+    "raw": "9c397a7ebb151f4e69f23c324261d0db1a54ef27e0895be44d6d45bff6debfb7",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0175B",
+    "stage": "cal",
+    "sorted_json": "ebcec9d84e7e75fb5b355ba470074091eee7ae4afeced13179f450eb6f0318cb",
+    "rows": 576,
+    "raw": "ac70eb703598e229fa295b6c38439e01d2e8a80ad35a441cbfd6063b8e20d369",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0175B",
+    "stage": "test",
+    "sorted_json": "46ac850d22965995f443ff6e50b4e4ae81aac0546c0ef5268e2cb688e145c933",
+    "rows": 216,
+    "raw": "a6e138d50b88ff61658e6b16ad0c3fd81a6ce2b82683b9b62731d38e479cb6ef",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0483A",
+    "stage": "cal",
+    "sorted_json": "eae9640e3bab0afad9764cf732513ad1111a0bc566b9d2223161bdac3c70947d",
+    "rows": 576,
+    "raw": "491fb8417c856841bd3cb5a3d1f2df0ee53a7aab7ac424d85faf6cfb05e38a86",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0483A",
+    "stage": "test",
+    "sorted_json": "bb80820f5654a5bd57f29855c4603f55bd8870cd4d272e380251f05c2260609c",
+    "rows": 216,
+    "raw": "8c3d8c940be3a1d47d95b1ec3724ea86cebb8242b5124a9e858440cbf74bdfd3",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0139",
+    "stage": "cal",
+    "sorted_json": "080b5293e0b188d0530fa1847bb496ae1baa7ae332bc275304c785df9e8ef19b",
+    "rows": 576,
+    "raw": "0af7e8f1bd7d739a8bf671d5edce16691432c872537971b71387622cd0d5652a",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0139",
+    "stage": "test",
+    "sorted_json": "900cc23b5cd66e2527c253ab78018626e4cb8fbb4a7947fc3bf940401b723eeb",
+    "rows": 216,
+    "raw": "fef5f8e77968bd90a46107c0ab0039160f15dbab6d8346d34afebcc778449eb2",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0814",
+    "stage": "cal",
+    "sorted_json": "742a91d4a75c998c1d6667808ea32de16b7e7860698c2e1bcfa2c4c84755084d",
+    "rows": 767,
+    "raw": "8efc185cbe2d6b8ab3d159f74da210b504a6b843012f374c2e04b7407255dc9f",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0814",
+    "stage": "test",
+    "sorted_json": "ad43488bd8659b9952d03e7e5aaa7a377bff9dff1487f988d5cb33bd9d62269b",
+    "rows": 312,
+    "raw": "105ff0748a474e3207c6750979e7f70dfbefa3bf3428648fcce70aa6514b8cb9",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0490A",
+    "stage": "cal",
+    "sorted_json": "caf962282df22511095f6ab3e044f83eae0933ab616ebfc421131e69c876cc8b",
+    "rows": 576,
+    "raw": "d6b419e9a02c0f2496a8ba9b5dc34f2c833d671da471b9cf750906693c374be3",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0490A",
+    "stage": "test",
+    "sorted_json": "4bb2ca3029d6a5828e7249aff6d7cb70466f8d226690e6c813f151feb09368ca",
+    "rows": 216,
+    "raw": "1a84f36ea7724ac2203d0dc7a157e9f8b800d04a3da3145ff135cfd84f0bb4ff",
+    "exact": true,
+    "pilots": 0
+  },
+  {
+    "pair": "0490B",
+    "stage": "cal",
+    "sorted_json": "0bc2f059b165ea17c8d966170b1e8d4cf9e104b78953485eb770d9807ac0dc69",
+    "rows": 573,
+    "raw": "5ddf9026209b34086d6cb2f52b5f6a00effb2b9fe8631a6191004a08721b3f31",
+    "exact": true,
+    "pilots": 12
+  },
+  {
+    "pair": "0490B",
+    "stage": "test",
+    "sorted_json": "75d8b2112bc68671bd5dfceaf982338354baa84b8602ecbf47b0b245ad2819f8",
+    "rows": 216,
+    "raw": "b68ef3398c9cca7053ca546b35fd718539c47a2fe57feecf2473545a8b1e1742",
+    "exact": true,
+    "pilots": 0
+  }
+]

@@ -12,6 +12,10 @@ export const paired = (a, b) => (a > 0 ? 1 : 0) + (b > 0 ? 2 : 0);
 const cache = new Map();
 
 export async function get(path, kind = "json") {
+  if (globalThis.scanpairOffline) {
+    const raw = Uint8Array.from(atob(globalThis.scanpairOffline["data/" + path]), c => c.charCodeAt(0));
+    return kind === "json" ? JSON.parse(new TextDecoder().decode(raw)) : raw.buffer;
+  }
   const ac = new AbortController();
   const timer = setTimeout(() => ac.abort(), 23000);
   try {

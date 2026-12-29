@@ -391,6 +391,7 @@ def failures(browser, url):
 
 
 def exercise(browser, url, local):
+    url = url.split("#")[0] + "#case=R09.0"
     desktop(browser, url)
     mobile(browser, url)
     if local:

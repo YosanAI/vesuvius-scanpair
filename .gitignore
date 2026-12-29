@@ -28,3 +28,8 @@ test-results/
 *.zip
 *.zarr/
 *.pdf
+
+# Local CT inspection files may reveal a location on a private trace.
+*.spct
+!/example/PHerc0343-u134-v58.spct
+/ScanPair-Offline.html

@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Map and sampling equations](../docs/method.md) · [Window CSV](results/windows.csv) · [Position CSV](results/positions.csv)
 
-Run commands from the repository root after [installing ScanPair](../README.md#rebuild-a-real-crop). The numerical code uses a CPU. For reproducible timing, start with `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1`. Use new names for output files.
+Run commands from the repository root after [installing ScanPair](../RESCANS.md#rebuild-a-real-crop). The numerical code uses a CPU. For reproducible timing, start with `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1`. Use new names for output files.
 
 ## Offline replay
 

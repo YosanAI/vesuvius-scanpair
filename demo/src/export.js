@@ -26,13 +26,13 @@ function npy(input, shape, dtype = "|u1") {
   buf.set(new Uint8Array(input.buffer, input.byteOffset, input.byteLength), 10 + text.length);
   return buf;
 }
-function zip(entries) {
+export function zip(entries, suffix = ".npy") {
   const parts = [],
     index = [];
   let offset = 0,
     central = 0;
   for (const [name, buf] of Object.entries(entries)) {
-    const n = enc.encode(name + ".npy"),
+    const n = enc.encode(name + suffix),
       crc = crc32(buf);
     const local = header(30);
     local.u32(0, 0x04034b50);

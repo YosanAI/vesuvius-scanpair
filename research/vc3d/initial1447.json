@@ -1,0 +1,60 @@
+{
+  "20250502182142-0": {
+    "name": "20250502182142",
+    "uuid": "1524dd9f-6762-5de3-8de5-4ac636fe47d4",
+    "coordinates": {
+      "scale_factor": 1,
+      "volume_uuid": "20261223155235"
+    },
+    "revision": "727c013b-74e6-4bcb-9819-3d56f8144806",
+    "created_at": "2026-12-29T00:28:03Z",
+    "stored_sha256": "6588420129c4094b248b3b05147b991ca0dc504ce262ed6bbb23f134a9cbbbd3",
+    "original_sha256": "6588420129c4094b248b3b05147b991ca0dc504ce262ed6bbb23f134a9cbbbd3",
+    "changed": 0,
+    "max_vox": 0.0,
+    "index_rc": [
+      0,
+      0
+    ],
+    "before": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "after": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "valid_unchanged": true
+  },
+  "20250502205333-0": {
+    "name": "20250502205333",
+    "uuid": "3d68c2b8-0d22-533c-969c-c7addc5b0b1b",
+    "coordinates": {
+      "scale_factor": 1,
+      "volume_uuid": "20261223155235"
+    },
+    "revision": "7fff5227-c1bc-4c54-9b36-6b9ccec6a94d",
+    "created_at": "2026-12-29T00:28:03Z",
+    "stored_sha256": "d1b3e38e5b40a5cc5d343d2d63a9bc2ccf56eda2500ecea82501708473fef4d5",
+    "original_sha256": "d1b3e38e5b40a5cc5d343d2d63a9bc2ccf56eda2500ecea82501708473fef4d5",
+    "changed": 0,
+    "max_vox": 0.0,
+    "index_rc": [
+      0,
+      0
+    ],
+    "before": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "after": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "valid_unchanged": true
+  }
+}

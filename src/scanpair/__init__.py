@@ -1,7 +1,7 @@
-"""Transfer PHerc1447 surface coordinates between the 116 and 99 keV scans."""
+"""Transfer surfaces between same-scan reconstructions or PHerc1447 rescans."""
 
 from .transforms import points
 from .volumes import A, B, C
 
 __all__ = ["A", "B", "C", "points"]
-__version__ = "1.0.0"
+__version__ = "2.0.0"

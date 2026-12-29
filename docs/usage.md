@@ -1,6 +1,6 @@
 # Working with a pair
 
-[Back to ScanPair](../README.md) · [Viewer](https://vesuvius-scanpair.netlify.app/) · [Method](method.md)
+[Back to ScanPair](../README.md) · [Separate scans](https://vesuvius-scanpair.netlify.app/#case=R09.0) · [Method](method.md)
 
 ## Choose a trace and a rectangle
 
@@ -56,10 +56,10 @@ import numpy as np
 root = Path("output/example")
 meta = json.loads((root / "pair.json").read_text())
 with np.load(root / "pair.npz", allow_pickle=False) as pair:
-    a, b = pair["images"]               # each K, Y, X
-    paired = pair["support"] == 3      # K, Y, X
-    tile_present = pair["present"]     # Y, X
-    i = 15 - meta["layers"][0]         # for crops that include layer 15
+    a, b = pair["images"]  # each K, Y, X
+    paired = pair["support"] == 3  # K, Y, X
+    tile_present = pair["present"]  # Y, X
+    i = 15 - meta["layers"][0]  # for crops that include layer 15
     print(a[i, 32, 32], b[i, 32, 32], paired[i, 32, 32])
     print(paired.all(axis=0).sum())
 ```
@@ -72,6 +72,7 @@ The output uses NGFF 0.4 metadata in a Zarr v2 store. The intensity array has on
 
 ```python
 import zarr
+
 g = zarr.open_group("output/example/pair.ome.zarr", mode="r", zarr_format=2)
 print(g["0"].shape, g["labels/support/0"].shape)
 print(g["0"][:, 15, 32, 32])
@@ -86,6 +87,7 @@ The NGFF z axis increases with the file index. Its scale is **+8.64 µm** and it
 ```python
 import json
 import numpy as np
+
 with np.load("PHerc1447-R09.0-direct-0-30.npz", allow_pickle=False) as pair:
     print(json.loads(pair["metadata"].tobytes()))
     print(pair["layers"], pair["images"].shape, pair["support"].shape)
@@ -119,9 +121,10 @@ If interrupted, repeat the same build command with the same cache. It reuses ver
 
 ```python
 import zarr
+
 g = zarr.open_group("output/PHerc1447.ome.zarr", mode="r", zarr_format=2)
-print(g["0"].shape)                      # (2, 31, 2980, 3240)
-print(g["0"][:, 15, 2139, 1663])         # [132, 138]
+print(g["0"].shape)  # (2, 31, 2980, 3240)
+print(g["0"][:, 15, 2139, 1663])  # [132, 138]
 print(g["labels/support/0"][15, 2139, 1663])  # 3
 ```
 

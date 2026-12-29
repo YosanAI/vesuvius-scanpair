@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>How to transfer a papyrus trace · ScanPair</title>
+    <meta
+      name="description"
+      content="An 87-second walkthrough of drawing, comparing and exporting a tifxyz surface into another reconstruction of the same scan."
+    />
+    <meta
+      property="og:title"
+      content="Transfer a papyrus trace with ScanPair"
+    />
+    <meta
+      property="og:image"
+      content="https://vesuvius-scanpair.netlify.app/watch/poster.jpg"
+    />
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <style>
+      @font-face {
+        font-family: Inter;
+        src: url("../fonts/inter.woff2") format("woff2");
+        font-weight: 100 900;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: auto;
+        max-width: 1120px;
+        padding: 0 clamp(18px, 4vw, 44px) 52px;
+        color: #f1f5f5;
+        background: #101417;
+        font:
+          16px/1.6 Inter,
+          system-ui,
+          sans-serif;
+      }
+      nav,
+      header,
+      section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px 18px;
+      }
+      nav {
+        padding: 20px 0;
+        border-bottom: 1px solid #354248;
+      }
+      nav a {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        font-weight: 650;
+        text-decoration: none;
+      }
+      nav a:first-child {
+        font-size: 21px;
+        color: inherit;
+      }
+      a {
+        color: #78e1cf;
+        text-underline-offset: 4px;
+      }
+      a:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid #f6c177;
+        outline-offset: 5px;
+      }
+      h1 {
+        font-size: clamp(24px, 4vw, 39px);
+        letter-spacing: -0.03em;
+        line-height: 1.18;
+        margin: 0;
+      }
+      header {
+        margin: 26px 0 21px;
+        align-items: baseline;
+      }
+      span,
+      footer,
+      p {
+        color: #b1c1c6;
+      }
+      video {
+        display: block;
+        background: black;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        border-radius: 10px;
+        border: 1px solid #354248;
+      }
+      section {
+        margin: 20px 0;
+      }
+      section a:first-child {
+        font-weight: 620;
+      }
+      details,
+      footer {
+        border-top: 1px solid #354248;
+        padding-top: 15px;
+        margin-top: 19px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      p {
+        max-width: 78ch;
+      }
+      footer {
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Viewer">
+      <a href="../"
+        ><img alt="" src="../mark.svg" width="32" height="32" />ScanPair</a
+      >
+      <a href="../#sample=0343-0892">Try the example ↗</a>
+    </nav>
+    <main>
+      <header>
+        <h1>Same scan, new reconstruction</h1>
+        <span>1 min 27 sec · English · Captioned</span>
+      </header>
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        poster="poster.jpg"
+        width="1280"
+        height="720"
+        aria-label="A walkthrough of surface transfer, limitations and the VC3D edit check"
+      >
+        <source src="ScanPair.mp4" type="video/mp4" />
+        <track
+          label="English"
+          kind="captions"
+          srclang="en"
+          src="ScanPair.vtt"
+        />
+        <a href="ScanPair.mp4">Download the captioned MP4</a>
+      </video>
+      <section aria-label="Files and evidence">
+        <a download href="ScanPair.mp4">Download MP4 · 9.76 MB</a>
+        <a download href="ScanPair.srt">SRT captions</a>
+        <a href="../#sample=0343-0892&amp;fibers=1">Inspect the fibers</a>
+        <a
+          href="https://github.com/YosanAI/vesuvius-scanpair/tree/main/research"
+          >Read the study</a
+        >
+      </section>
+      <p>
+        The correction beat the best conventional fit per pair on volume points
+        (1,997 vs 1,970 of 2,160). It lost on mesh vertices (375 vs 384 of 412).
+        Both scroll-level intervals include zero.
+        <a href="../#sample=1447-1070">See what the coverage mask removes.</a>
+      </p>
+      <details>
+        <summary>Read the transcript</summary>
+        <p>
+          See that thin orange line? Someone traced a layer of papyrus inside
+          this ancient scroll. Reconstruct the same X-rays a different way, and
+          the coordinates can shift. ScanPair carries that work across.
+        </p>
+        <p>
+          In some scrolls, the error repeats. Watch the high point turn as we
+          move up through the slices. Here, the effect is greatly exaggerated.
+          We test each scroll separately before switching on the correction.
+        </p>
+        <p>
+          Draw on the original. Each point moves in three dimensions. Now hold
+          the target slice still, and switch maps. Here, the error drops from
+          nearly twelve microns to just over two. Compare the fibers side by
+          side.
+        </p>
+        <p>
+          Across ten scrolls, the results were mixed. We got 27 more points
+          within one voxel than the best conventional fits. But on points from
+          real meshes, we lost nine. And hiding every uncertain point would
+          discard good matches, too.
+        </p>
+        <p>
+          For this scroll, the older map did better. Export a copy with the gaps
+          marked. Here it is in VC3D, after an edit, a save, and a restart.
+          Check the sheet before you carry on.
+        </p>
+      </details>
+    </main>
+    <footer>
+      Vesuvius Challenge CT and traces, adapted under
+      <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a
+      >.
+      <a href="https://github.com/YosanAI/vesuvius-scanpair/blob/main/NOTICE.md"
+        >Sources and credits</a
+      >. Synthetic narration.
+    </footer>
+  </body>
+</html>

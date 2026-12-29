@@ -1,0 +1,875 @@
+{
+  "schema": 1,
+  "sites": [
+    {
+      "id": "1447-1047",
+      "key": "1447",
+      "title": "Surface transfer",
+      "description": "The prior full map is closest here. Check XY first. The original trace appears to cross several visible layers.",
+      "volume_site": false,
+      "segment": "20250502205333",
+      "uv": [
+        91,
+        72
+      ],
+      "source": [
+        3931.64990234375,
+        3257.445556640625,
+        13768.9033203125
+      ],
+      "reference": [
+        3931.715611586698,
+        3257.431318749916,
+        13735.695503834706
+      ],
+      "origins": [
+        [
+          3868,
+          3194,
+          13705
+        ],
+        [
+          3868,
+          3194,
+          13673
+        ]
+      ],
+      "side": 128,
+      "filter_distance_vox": 0.015315374918624912,
+      "pixels": {
+        "file": "ct/1447-1047.bin",
+        "sha256": "bb2c3599dd3263436a11c788a626934c1befe240bc54768672e38b52cf12c7f9",
+        "bytes": 3672603,
+        "raw_sha256": "b6f07d791fc4ce32135b844af17c1330ae476a9db0b300f1dea5c4bf6e084ffe",
+        "size": 4194304
+      },
+      "error_vox": {
+        "ordinary": 1.0903094690641744,
+        "policy": 0.3800658435605876,
+        "campbell": 1.284202799909263,
+        "legacy": 0.2391660788871914,
+        "affine": 1.0565799822061366
+      },
+      "section": {
+        "methods": [
+          "source",
+          "campbell",
+          "affine",
+          "ordinary",
+          "guarded",
+          "legacy"
+        ],
+        "side": 320,
+        "step": 20,
+        "radius": 12,
+        "area_mm2": 15.753988995601823,
+        "xy": {
+          "A": [
+            3932,
+            3258,
+            13769
+          ],
+          "C": [
+            3932,
+            3258,
+            13737
+          ]
+        },
+        "absent": [
+          0,
+          0
+        ],
+        "pixels": {
+          "file": "sections/1447-1047.bin",
+          "sha256": "5738ad4ec83ec9740a75c60a744f610a6ca5c77056bd83de5ed07ba06cdf0667",
+          "bytes": 1365830,
+          "raw_sha256": "240cd3615909729a75573d8fa2cfd3c2ecaa5f5ab1cae5b32caca2fd86f22fa7",
+          "size": 1637966
+        }
+      },
+      "wide_mm2": 131.9,
+      "inspection": "Check the original. Its contour crosses multiple visible layers in XY. A close local match can carry this problem into C."
+    },
+    {
+      "id": "0343-0892",
+      "key": "0343",
+      "title": "Surface gain",
+      "description": "The correction is active on this additional scroll. An ordinary miss becomes a hit.",
+      "volume_site": false,
+      "segment": "20261007213123",
+      "uv": [
+        132,
+        63
+      ],
+      "source": [
+        5593.4453125,
+        4788.42138671875,
+        10416.6259765625
+      ],
+      "reference": [
+        5593.162516062474,
+        4788.039231382624,
+        10395.713655878544
+      ],
+      "origins": [
+        [
+          5530,
+          4725,
+          10353
+        ],
+        [
+          5530,
+          4725,
+          10331
+        ]
+      ],
+      "side": 128,
+      "filter_distance_vox": 0.04134738165281612,
+      "pixels": {
+        "file": "ct/0343-0892.bin",
+        "sha256": "793c1701337a5400e2715ae5cef9a2ae662b18f9f4799c25ed01e5ba808748ec",
+        "bytes": 3707613,
+        "raw_sha256": "457eeaa505f6fbd4d8731647eea60302f5850fbcff11c4ba67c4009e907ae216",
+        "size": 4194304
+      },
+      "error_vox": {
+        "ordinary": 1.3502429812106078,
+        "policy": 0.2752939740317813,
+        "affine": 0.8726595368967448
+      },
+      "section": {
+        "methods": [
+          "source",
+          "affine",
+          "ordinary",
+          "guarded"
+        ],
+        "side": 320,
+        "step": 20,
+        "radius": 12,
+        "area_mm2": 16.831953170989625,
+        "xy": {
+          "A": [
+            5594,
+            4789,
+            10417
+          ],
+          "C": [
+            5594,
+            4789,
+            10395
+          ]
+        },
+        "absent": [
+          0,
+          0
+        ],
+        "pixels": {
+          "file": "sections/0343-0892.bin",
+          "sha256": "a66c2837dad9b4f82826bc5d8bbed6fd8b5a1666c8227881088d4813324afe34",
+          "bytes": 1008136,
+          "raw_sha256": "5def138762632c104ba7f6dcdeaa715d1e143e362039903a4c3bdc6c047c4874",
+          "size": 1160244
+        }
+      },
+      "wide_mm2": 142.5
+    },
+    {
+      "id": "0211-0886",
+      "key": "0211",
+      "title": "Typical surface",
+      "description": "A small error near the median for this surface. The calibration gate kept the ordinary fit.",
+      "volume_site": false,
+      "segment": "20261028201525",
+      "uv": [
+        45,
+        52
+      ],
+      "source": [
+        3748.3076171875,
+        3387.27099609375,
+        8531.15234375
+      ],
+      "reference": [
+        3748.74282610401,
+        3387.720371706046,
+        8553.323589009446
+      ],
+      "origins": [
+        [
+          3701,
+          3340,
+          8484
+        ],
+        [
+          3701,
+          3340,
+          8506
+        ]
+      ],
+      "side": 96,
+      "filter_distance_vox": 0.026684110589293993,
+      "pixels": {
+        "file": "ct/0211-0886.bin",
+        "sha256": "9490749da6045272f7cf1525ecd2af87ec1462eab93766afba45d5c12fc001e9",
+        "bytes": 1584549,
+        "raw_sha256": "a2b578bd3638b6520c0969846407e64a6b60e7965e590db972334525eddc4274",
+        "size": 1769472
+      },
+      "error_vox": {
+        "ordinary": 0.1598898216536755,
+        "policy": 0.1598898216536755,
+        "campbell": 0.12173134926430865,
+        "affine": 0.21183034568258968
+      },
+      "section": {
+        "methods": [
+          "source",
+          "campbell",
+          "affine",
+          "ordinary"
+        ],
+        "side": 320,
+        "step": 20,
+        "radius": 12,
+        "area_mm2": 20.385045750617824,
+        "xy": {
+          "A": [
+            3749,
+            3388,
+            8532
+          ],
+          "C": [
+            3749,
+            3388,
+            8554
+          ]
+        },
+        "absent": [
+          0,
+          0
+        ],
+        "pixels": {
+          "file": "sections/0211-0886.bin",
+          "sha256": "451248db631b0adbc11c4b4c19a339c5159a292f47a982ce3fa250d0c1f51660",
+          "bytes": 1013155,
+          "raw_sha256": "ce36f8728a46e5d223014d49dc294d6aba085eb3ce8ccadb1b87143cffc3bf96",
+          "size": 1160244
+        }
+      }
+    },
+    {
+      "id": "0306B-0890",
+      "key": "0306B",
+      "title": "Official comparison",
+      "description": "An exact official registration is available. The ordinary fit misses, while the official and guarded maps pass.",
+      "volume_site": false,
+      "segment": "20261028110559",
+      "uv": [
+        254,
+        73
+      ],
+      "source": [
+        4517.14794921875,
+        3347.5771484375,
+        8935.939453125
+      ],
+      "reference": [
+        4517.068439780023,
+        3348.0583967523835,
+        8916.290185433409
+      ],
+      "origins": [
+        [
+          4470,
+          3300,
+          8888
+        ],
+        [
+          4470,
+          3300,
+          8867
+        ]
+      ],
+      "side": 96,
+      "filter_distance_vox": 0.018639801739075326,
+      "pixels": {
+        "file": "ct/0306B-0890.bin",
+        "sha256": "372815854ca10d72db0473daad566116da68fc715c12b27388b6b11753e9dad0",
+        "bytes": 1549749,
+        "raw_sha256": "0864b90c19134e4826cc75abd9ad0b68ff4820106a97b410d3386c6ba9f62313",
+        "size": 1769472
+      },
+      "error_vox": {
+        "ordinary": 1.11746918915728,
+        "policy": 0.3653710563797441,
+        "official": 0.9838432987727043,
+        "affine": 0.9944088149356946
+      },
+      "section": {
+        "methods": [
+          "source",
+          "official",
+          "affine",
+          "ordinary",
+          "guarded"
+        ],
+        "side": 320,
+        "step": 20,
+        "radius": 12,
+        "area_mm2": 17.709572115872337,
+        "xy": {
+          "A": [
+            4518,
+            3348,
+            8936
+          ],
+          "C": [
+            4518,
+            3348,
+            8915
+          ]
+        },
+        "absent": [
+          0,
+          0
+        ],
+        "pixels": {
+          "file": "sections/0306B-0890.bin",
+          "sha256": "88d5506b9e5c12868df52321e9b8970be9e5c6045126942b8bb7a68f0f6390b4",
+          "bytes": 1213195,
+          "raw_sha256": "d75c555d4b8acc3ac117c5ad899eb5ed2ab0b944317644c478ce645f5d81f841",
+          "size": 1399105
+        }
+      }
+    },
+    {
+      "id": "1447-1050",
+      "key": "1447",
+      "title": "High slices",
+      "description": "Outside the new calibration hull, the guarded option uses the ordinary field. The default is the prior full map.",
+      "volume_site": false,
+      "segment": "20250502182142",
+      "uv": [
+        79,
+        70
+      ],
+      "source": [
+        5333.041015625,
+        3253.470947265625,
+        21720.15234375
+      ],
+      "reference": [
+        5332.865297903843,
+        3253.2433831366257,
+        21715.341463298948
+      ],
+      "origins": [
+        [
+          5286,
+          3206,
+          21673
+        ],
+        [
+          5286,
+          3206,
+          21668
+        ]
+      ],
+      "side": 96,
+      "filter_distance_vox": 0.048090400206933025,
+      "pixels": {
+        "file": "ct/1447-1050.bin",
+        "sha256": "eedc9ae39c8681c44169ad843ece08e01fd0f2786a1dfeb91b5d218a211bdbbe",
+        "bytes": 1552055,
+        "raw_sha256": "c71c47e9799381793a19df9564336e5a9bb3b583081f9d04fbbdfe63dc6c13fc",
+        "size": 1769472
+      },
+      "error_vox": {
+        "ordinary": 0.5513706607030643,
+        "policy": 0.5513706607030643,
+        "campbell": 0.6720723147495432,
+        "legacy": 0.21123186800137356,
+        "affine": 0.683411981900377
+      },
+      "section": {
+        "methods": [
+          "source",
+          "campbell",
+          "affine",
+          "ordinary",
+          "guarded",
+          "legacy"
+        ],
+        "side": 320,
+        "step": 20,
+        "radius": 12,
+        "area_mm2": 17.13628183563003,
+        "xy": {
+          "A": [
+            5334,
+            3254,
+            21721
+          ],
+          "C": [
+            5334,
+            3254,
+            21716
+          ]
+        },
+        "absent": [
+          0,
+          0
+        ],
+        "pixels": {
+          "file": "sections/1447-1050.bin",
+          "sha256": "56eb841be2f50f026188d7a88fb1f8da5ff562d637ae5d418e961d8a615b9323",
+          "bytes": 1414893,
+          "raw_sha256": "569e84f839261a6f2120c4020ea2cf7db2fa7e163e9ac5d2ed2f3f32018a990f",
+          "size": 1637966
+        }
+      },
+      "inspection": "This grid extends beyond the new calibration region. Check the original contour and the gaps in both volumes."
+    },
+    {
+      "id": "1447-1070",
+      "key": "1447",
+      "title": "Boundary fallback",
+      "description": "Outside support, the guarded option falls back and misses. The prior full map passes. Check the broken layers closely.",
+      "volume_site": false,
+      "segment": "20250502182142",
+      "uv": [
+        41,
+        44
+      ],
+      "source": [
+        4756.49072265625,
+        2784.025390625,
+        21189.5078125
+      ],
+      "reference": [
+        4756.513490171993,
+        2784.1689862475973,
+        21181.188689589802
+      ],
+      "origins": [
+        [
+          4693,
+          2721,
+          21126
+        ],
+        [
+          4693,
+          2721,
+          21119
+        ]
+      ],
+      "side": 128,
+      "filter_distance_vox": 0.0605339199681022,
+      "pixels": {
+        "file": "ct/1447-1070.bin",
+        "sha256": "363e1ba1cfccf911ce1e7f460e03288aa66d25778ce2e7660805d48ea48f2d69",
+        "bytes": 3413325,
+        "raw_sha256": "9f8a2ced4658436bae3e1c3bc5b7b26a5294bb18e44a7a99cc90f76c0bb8574e",
+        "size": 4194304
+      },
+      "error_vox": {
+        "ordinary": 1.3528082967331385,
+        "policy": 1.3528082967331385,
+        "campbell": 1.315396478641648,
+        "legacy": 0.2020483731874244,
+        "affine": 1.108058483593287
+      },
+      "section": {
+        "methods": [
+          "source",
+          "campbell",
+          "affine",
+          "ordinary",
+          "guarded",
+          "legacy"
+        ],
+        "side": 320,
+        "step": 20,
+        "radius": 12,
+        "area_mm2": 17.122681384073715,
+        "xy": {
+          "A": [
+            4757,
+            2785,
+            21190
+          ],
+          "C": [
+            4757,
+            2785,
+            21183
+          ]
+        },
+        "absent": [
+          13,
+          11
+        ],
+        "pixels": {
+          "file": "sections/1447-1070.bin",
+          "sha256": "cb85e525c320d7a89cc14b056d93f6b53649b313acc79d12d7ac331476db133c",
+          "bytes": 1145630,
+          "raw_sha256": "0b23ea736c239f759618d7433e6d183bf3ac256a90a8358842014883265d828b",
+          "size": 1637966
+        }
+      },
+      "inspection": "This grid extends beyond the new calibration region. Check the original contour and the gaps in both volumes."
+    },
+    {
+      "id": "1447-1079",
+      "key": "1447",
+      "title": "Surface loss",
+      "description": "The smooth fit is closer than both the guarded fit and the prior map. All three are within a voxel.",
+      "volume_site": false,
+      "segment": "20260928183144",
+      "uv": [
+        302,
+        181
+      ],
+      "source": [
+        4352.1044921875,
+        3836.247314453125,
+        13877.96875
+      ],
+      "reference": [
+        4352.236045801191,
+        3836.122961189529,
+        13846.039235865359
+      ],
+      "origins": [
+        [
+          4305,
+          3789,
+          13830
+        ],
+        [
+          4305,
+          3789,
+          13798
+        ]
+      ],
+      "side": 96,
+      "filter_distance_vox": 0.10887695935839305,
+      "pixels": {
+        "file": "ct/1447-1079.bin",
+        "sha256": "c182831404908661d0a8111f6325b8e36db115981726789e42be029e7abdc45b",
+        "bytes": 1596673,
+        "raw_sha256": "2bc9b05c608602a57ed2618e19960f8110c2f4912e41d35db154e8fae9e69728",
+        "size": 1769472
+      },
+      "error_vox": {
+        "ordinary": 0.256712316104546,
+        "policy": 0.5428906453195259,
+        "campbell": 0.327255252347296,
+        "legacy": 0.4964186719831661,
+        "affine": 0.22612837183260603
+      },
+      "section": {
+        "methods": [
+          "source",
+          "campbell",
+          "affine",
+          "ordinary",
+          "guarded",
+          "legacy"
+        ],
+        "side": 320,
+        "step": 20,
+        "radius": 12,
+        "area_mm2": 17.81120423520232,
+        "xy": {
+          "A": [
+            4353,
+            3837,
+            13878
+          ],
+          "C": [
+            4353,
+            3837,
+            13846
+          ]
+        },
+        "absent": [
+          0,
+          0
+        ],
+        "pixels": {
+          "file": "sections/1447-1079.bin",
+          "sha256": "0812cbf6c3102f37dc7a633e47ee02682246af0dd2708f71d0f0a0359a18b968",
+          "bytes": 1394933,
+          "raw_sha256": "8659d365dbd535ddbca313ba37bac3b7f584c3097cbcf5b206afbda7b1c83fab",
+          "size": 1637966
+        }
+      }
+    },
+    {
+      "id": "0268-0602",
+      "key": "0268",
+      "title": "Volume gain",
+      "description": "An interior improvement on a primary scroll. This is a CT block with no bundled surface.",
+      "volume_site": true,
+      "segment": null,
+      "uv": null,
+      "source": [
+        3615.5,
+        9311.5,
+        8607.5
+      ],
+      "reference": [
+        3615.5454584114154,
+        9311.680034109648,
+        8592.871317388766
+      ],
+      "origins": [
+        [
+          3568,
+          9264,
+          8560
+        ],
+        [
+          3568,
+          9264,
+          8543
+        ]
+      ],
+      "side": 96,
+      "filter_distance_vox": 0.07925128808937688,
+      "pixels": {
+        "file": "ct/0268-0602.bin",
+        "sha256": "65062977b11dd8e455ea07a4177203d56a5b97bbfe3aba4fe9d14c9e6539d712",
+        "bytes": 1472632,
+        "raw_sha256": "3f63645c21e42747706d65232843364f8c9ebd8bbf604285cb123d706162d006",
+        "size": 1769472
+      },
+      "error_vox": {
+        "ordinary": 1.221556022213507,
+        "policy": 0.26581167587977655,
+        "campbell": 0.994836010088252,
+        "affine": 1.2654924410819237
+      }
+    },
+    {
+      "id": "1218-0594",
+      "key": "1218",
+      "title": "Largest increase",
+      "description": "The largest primary error increase. The guarded fit is 0.469 voxel worse, still within tolerance.",
+      "volume_site": true,
+      "segment": null,
+      "uv": null,
+      "source": [
+        5663.5,
+        3743.5,
+        13087.5
+      ],
+      "reference": [
+        5663.452998883043,
+        3743.5215242448094,
+        13056.78705052408
+      ],
+      "origins": [
+        [
+          5616,
+          3696,
+          13040
+        ],
+        [
+          5616,
+          3696,
+          13010
+        ]
+      ],
+      "side": 96,
+      "filter_distance_vox": 0.02682744993952831,
+      "pixels": {
+        "file": "ct/1218-0594.bin",
+        "sha256": "ea0dcf1d08d837e172f179692ecb40897e0ac3b9ec9cc1a57460e03000c1e3ba",
+        "bytes": 1500637,
+        "raw_sha256": "7653fef609ee8de82f4e172400b279be1f5ac6599a6421c7e19a194954c65174",
+        "size": 1769472
+      },
+      "error_vox": {
+        "ordinary": 0.143995889761701,
+        "policy": 0.6126351991389233,
+        "campbell": 0.3735825592280564,
+        "affine": 0.25387207998800226
+      }
+    },
+    {
+      "id": "1447-0674",
+      "key": "1447",
+      "title": "Lost hit",
+      "description": "The only primary hit lost by the locked rule. The ordinary fit just passes and both nonlinear maps miss.",
+      "volume_site": true,
+      "segment": null,
+      "uv": null,
+      "source": [
+        3551.5,
+        3231.5,
+        11807.5
+      ],
+      "reference": [
+        3552.0340281653707,
+        3231.305464940344,
+        11767.869856015168
+      ],
+      "origins": [
+        [
+          3504,
+          3184,
+          11760
+        ],
+        [
+          3504,
+          3184,
+          11721
+        ]
+      ],
+      "side": 96,
+      "filter_distance_vox": 0.16375039705196312,
+      "pixels": {
+        "file": "ct/1447-0674.bin",
+        "sha256": "0267b9a012541311577d4c0c055d421b430d5b153ed51c67836e88a83660ea9b",
+        "bytes": 1462356,
+        "raw_sha256": "5c302181f34a067b97fea38e6b5c27c38df496b733a14b825c372b3bbdec020a",
+        "size": 1769472
+      },
+      "error_vox": {
+        "ordinary": 0.9505276826138376,
+        "policy": 1.0384752636796024,
+        "campbell": 1.3430695057186015,
+        "legacy": 1.0166076113583566,
+        "affine": 1.0699470130250863
+      }
+    },
+    {
+      "id": "0191-0611",
+      "key": "0191",
+      "title": "Largest error",
+      "description": "Both predictions miss by 2.298 voxels. Check the image and the match itself before drawing a conclusion.",
+      "volume_site": true,
+      "segment": null,
+      "uv": null,
+      "source": [
+        6303.5,
+        5343.5,
+        2783.5
+      ],
+      "reference": [
+        6301.238264995705,
+        5342.149509204207,
+        2790.5356964679067
+      ],
+      "origins": [
+        [
+          6256,
+          5296,
+          2736
+        ],
+        [
+          6256,
+          5296,
+          2743
+        ]
+      ],
+      "side": 96,
+      "filter_distance_vox": 0.0622229975097473,
+      "pixels": {
+        "file": "ct/0191-0611.bin",
+        "sha256": "e650fbbb90421829d0e3130194315504858369eba1f2910c85668289a6031d77",
+        "bytes": 1634350,
+        "raw_sha256": "21622a2451178206debe453e5fffe614b74688f00b97abca8dee699bf6fdfac8",
+        "size": 1769472
+      },
+      "error_vox": {
+        "ordinary": 2.297982632345217,
+        "policy": 2.297982632345217,
+        "campbell": 2.926885808264326,
+        "affine": 2.85219770379187
+      }
+    }
+  ],
+  "surfaces": {
+    "20250502205333": {
+      "file": "surfaces/20250502205333.bin",
+      "sha256": "e3c249b258a69f702fab9a41aa6da1beb28b4256f566419669f2571661fa4b19",
+      "bytes": 142211,
+      "raw_sha256": "53c3e755f05f7cf784c6fbcf838038dc9b812dc2a3302f7160628b6ef527fa06",
+      "size": 291024,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "rows": 188,
+      "cols": 129
+    },
+    "20261007213123": {
+      "file": "surfaces/20261007213123.bin",
+      "sha256": "801bbe771008b1d306619db219407537e2322ad6f676c674c9536605c8b27491",
+      "bytes": 278166,
+      "raw_sha256": "f5146eac0a7fd931f66ca2aab01f1cf147ad826486ba93bcd6f1eb8e7fe8cf11",
+      "size": 541044,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "rows": 133,
+      "cols": 339
+    },
+    "20261028201525": {
+      "file": "surfaces/20261028201525.bin",
+      "sha256": "6642be9c7ac53b3ae5af92cf70983ee6bdaa91b77ac01d4a48a20fc73fd58e56",
+      "bytes": 226866,
+      "raw_sha256": "4846811718fa5968ee149c502ceea70b559afa130a2b957607e290374a71c0ec",
+      "size": 309600,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "rows": 86,
+      "cols": 300
+    },
+    "20261028110559": {
+      "file": "surfaces/20261028110559.bin",
+      "sha256": "85ab09bdfbc0c85a2c2b6d4c7c9bd7161cf63c023851683a9e4fee0305424f52",
+      "bytes": 757242,
+      "raw_sha256": "2b909bfaa6cb19b16f0a81fb902fb66102cb8d12b0b77a6fb2897ae1f5995567",
+      "size": 1002432,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "rows": 227,
+      "cols": 368
+    },
+    "20250502182142": {
+      "file": "surfaces/20250502182142.bin",
+      "sha256": "2abafea332e345b2c4939db619ae051dba2b037687b1aea2d9ce6e502352b43c",
+      "bytes": 122588,
+      "raw_sha256": "d976d247ce6eb8c5244ab96edb9b2a37a397fd04d5189b4c709b1a6fe7f3464c",
+      "size": 288768,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "rows": 188,
+      "cols": 128
+    },
+    "20260928183144": {
+      "file": "surfaces/20260928183144.bin",
+      "sha256": "d3a386514382523964eff95571d3958901f2316d2bf75d1e3435a48868210377",
+      "bytes": 776779,
+      "raw_sha256": "3d7cd90ec454e0f837ae072937e4ca3964b66511767b6a41c92b8cb4e59c4e27",
+      "size": 1164240,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "rows": 231,
+      "cols": 420
+    }
+  }
+}

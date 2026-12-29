@@ -1,0 +1,3 @@
+# Upstream fitting routines
+
+These three files are unmodified excerpts at file granularity from [ScrollPrize/villa, PR #2505](https://github.com/ScrollPrize/villa/pull/2505) by Johannes Rudolph and contributors, merged as [14f56f2](https://github.com/ScrollPrize/villa/tree/14f56f2b39eec158addef00466ffe64570639dd1/foundation/volume-registration/pipeline/volreg/cores). The adjacent [MIT license](LICENSE) is from the same commit. The comparison driver checks each SHA-256 before import. Kept outside the installed package for a reproducible fitting comparison using the same control set. Do not reformat the upstream files.

@@ -110,7 +110,8 @@ function cases() {
     img.addEventListener("error", () => {
       img.hidden = true;
     });
-    img.src = "data/" + ex.id + "/preview.png";
+    const name = "data/" + ex.id + "/preview.png";
+    img.src = globalThis.scanpairOffline ? "data:image/png;base64," + globalThis.scanpairOffline[name] : name;
     button.querySelector(".title").textContent = ex.title;
     button.querySelector(".id").textContent = ex.id === "edge" ? "64 × 64" : ex.id;
     button.addEventListener("click", () => openCase(ex.id, s.method));

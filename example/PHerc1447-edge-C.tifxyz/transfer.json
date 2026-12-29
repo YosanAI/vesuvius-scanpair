@@ -1,0 +1,72 @@
+{
+  "schema": "scanpair.transfer.v1",
+  "version": "2.0.0",
+  "scroll": "PHerc1447",
+  "acquisition": "20250509011039",
+  "source_volume": "20250521151220",
+  "target_volume": "20261223155235",
+  "method": "legacy",
+  "decision": "periodic",
+  "applied_method": "legacy",
+  "map_sha256": "972c91cf0c4281d73510f549fe73714cce485805b72a802a2c8425db31ae159d",
+  "axis_order": "XYZ",
+  "level": 0,
+  "pitch_um": 8.64,
+  "support_only": false,
+  "counts": {
+    "invalid_input": 11983,
+    "outside_source": 0,
+    "outside_target": 0,
+    "interior": 0,
+    "transition": 0,
+    "extrapolation": 12081,
+    "withheld": 0,
+    "valid_source": 12081,
+    "in_source": 12081,
+    "in_target": 12081,
+    "retained": 12081,
+    "new_wave_active": 0
+  },
+  "region_codes": {
+    "0": {
+      "label": "invalid_input",
+      "color": "#10191e"
+    },
+    "1": {
+      "label": "outside_source",
+      "color": "#8c4552"
+    },
+    "2": {
+      "label": "outside_target",
+      "color": "#ec7580"
+    },
+    "3": {
+      "label": "interior",
+      "color": "#57d7c3"
+    },
+    "4": {
+      "label": "transition",
+      "color": "#94acef"
+    },
+    "5": {
+      "label": "extrapolation",
+      "color": "#f5bd69"
+    },
+    "6": {
+      "label": "withheld",
+      "color": "#746a84"
+    }
+  },
+  "new_wave": "wave_weight.tif is the applied new correction weight. Zero for other methods.",
+  "warning": "Geometry only. Interior and transition refer to the new calibration, including when a different map is used. Extrapolated points need inspection. No CT signal, tissue, sheet identity or label eligibility is inferred.",
+  "input_sha256": {
+    "meta.json": "fbe5c5bb6b9fb21cc9428efd4d01022c7c98766cbfd5d6d166784db30ff191b2",
+    "x.tif": "470261a4fd685c5b7727f026896a27eefb50011c522bf28cc55642f7fe5929c5",
+    "y.tif": "910a3a8afe800999e314b3b6907cae8a0e2cb15bea7fee42f765c63db68cce50",
+    "z.tif": "78ba0c564abb24bb885140d78a51c9b79e1bacd9e9f907d44963e99e5ce6b38c"
+  },
+  "segment": "20250502182142",
+  "frame_evidence": "public file hashes",
+  "output_grid_sha256": "6588420129c4094b248b3b05147b991ca0dc504ce262ed6bbb23f134a9cbbbd3",
+  "output_uuid": "1524dd9f-6762-5de3-8de5-4ac636fe47d4"
+}

@@ -1,0 +1,804 @@
+<svg id="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" /></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></symbol>
+  <symbol id="open" viewBox="0 0 24 24">
+    <path d="M3 9V6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2M3 19V9h18l-2 10z" />
+  </symbol>
+  <symbol id="link" viewBox="0 0 24 24">
+    <path
+      d="m10 14 4-4m-1-3 2-2a4 4 0 0 1 6 6l-2 2m-8 4-2 2a4 4 0 0 1-6-6l2-2"
+    />
+  </symbol>
+  <symbol id="help" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9" />
+    <path d="M9 9a3 3 0 1 1 4.5 2.6c-1.2.65-1.5 1.2-1.5 2.4M12 17h.01" />
+  </symbol>
+  <symbol id="download" viewBox="0 0 24 24">
+    <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" />
+  </symbol>
+  <symbol id="point" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="7" />
+    <path d="M12 2v5m0 10v5M2 12h5m10 0h5" />
+  </symbol>
+  <symbol id="draw" viewBox="0 0 24 24">
+    <path d="m15 5 4 4M4 20l5-1L21 7l-4-4L5 15z" />
+  </symbol>
+  <symbol id="hand" viewBox="0 0 24 24">
+    <path
+      d="M7 13V6a1.5 1.5 0 1 1 3 0V4a1.5 1.5 0 0 1 3 0v2a1.5 1.5 0 1 1 3 0v2a1.5 1.5 0 1 1 3 0v7a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2L3 13a1.8 1.8 0 0 1 3-2zM10 6v5m3-5v5m3-3v3"
+    />
+  </symbol>
+  <symbol id="blink" viewBox="0 0 24 24">
+    <path d="M2 12c5-9 15-9 20 0-5 9-15 9-20 0Z" />
+    <circle cx="12" cy="12" r="3" />
+  </symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></symbol>
+  <symbol id="cube" viewBox="0 0 24 24">
+    <path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5m-9 5v10" />
+  </symbol>
+  <symbol id="out" viewBox="0 0 24 24">
+    <path d="M6 18 18 6H8m10 0v10" />
+  </symbol>
+  <symbol id="close" viewBox="0 0 24 24">
+    <path d="m5 5 14 14M19 5 5 19" />
+  </symbol>
+  <symbol id="reset" viewBox="0 0 24 24">
+    <path d="M5 9a8 8 0 1 1 0 7M5 3v6h6" />
+  </symbol>
+  <symbol id="expand" viewBox="0 0 24 24">
+    <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" />
+  </symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" /></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path d="M3 12h18m-7-7 7 7-7 7" />
+  </symbol>
+  <symbol id="sliders" viewBox="0 0 24 24">
+    <path d="M4 7h7m4 0h5M4 17h3m4 0h9" />
+    <circle cx="13" cy="7" r="2" />
+    <circle cx="9" cy="17" r="2" />
+  </symbol>
+</svg>
+<header class="mast">
+  <div class="wrap top">
+    <a href="#sample=1447-1047" class="brand" aria-label="ScanPair home">
+      <svg class="wordmark" viewBox="0 0 40 40" aria-hidden="true">
+        <path
+          stroke="#f5bd72"
+          d="M3 15C10 3 16 7 21 12s10 7 16-2M3 21c7-12 13-8 18-3s10 7 16-2"
+        />
+        <path
+          stroke="#76d8e5"
+          d="M3 27c7-12 13-8 18-3s10 7 16-2M3 33c7-12 13-8 18-3s10 7 16-2"
+        />
+      </svg>
+      <h1>ScanPair</h1>
+    </a>
+    <nav aria-label="Workflow" class="modes">
+      <a href="#sample=1447-1047" aria-current="page"
+        >Same scan · New reconstruction</a
+      >
+      <a href="#case=R09.0">Separate scans</a>
+    </nav>
+    <div class="actions">
+      <button class="quiet" id="catalogButton" disabled>
+        <svg><use href="#cube" /></svg>Maps
+      </button>
+      <button class="quiet" data-dialog="guide">
+        <svg><use href="#help" /></svg>Guide
+      </button>
+      <a
+        class="quiet git"
+        href="https://github.com/YosanAI/vesuvius-scanpair"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GitHub<svg><use href="#out" /></svg
+      ></a>
+      <button class="open" id="openFiles" disabled>
+        <svg><use href="#open" /></svg>Open tifxyz
+      </button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="picker" aria-label="Surface and map selection">
+    <div class="siteBlock">
+      <div class="field">
+        <label for="samples">Public CT sample</label>
+        <div class="sampleRow">
+          <select
+            id="samples"
+            disabled
+            aria-label="Choose a public CT location"
+          >
+            <option>Loading samples…</option>
+          </select>
+          <div class="step group">
+            <button
+              id="previous"
+              aria-label="Previous sample"
+              title="Previous sample"
+              disabled
+            >
+              <svg><use href="#prev" /></svg>
+            </button>
+            <button
+              id="following"
+              aria-label="Next sample"
+              title="Next sample"
+              disabled
+            >
+              <svg><use href="#next" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="privateTitle" hidden>
+        <span class="eyebrow">Local surface</span>
+        <strong id="privateName"></strong>
+        <button class="outline" id="backSamples">Return to samples</button>
+      </div>
+    </div>
+    <div class="field mapChoice">
+      <label for="method">Transfer map <span id="defaultTag"></span></label>
+      <div class="sampleRow">
+        <select id="method" disabled>
+          <option>Loading map…</option>
+        </select>
+        <button
+          class="quiet icon"
+          id="mapDetails"
+          title="Map evidence and download"
+          aria-label="Map evidence and download"
+          disabled
+        >
+          <svg><use href="#sliders" /></svg>
+        </button>
+      </div>
+    </div>
+    <div class="summary">
+      <div id="identifier"></div>
+      <div id="acqLabel"></div>
+    </div>
+    <button
+      id="share"
+      aria-label="Copy sample link"
+      title="Copy sample link"
+      class="outline"
+      disabled
+    >
+      <svg><use href="#link" /></svg><span>Copy link</span>
+    </button>
+  </section>
+  <section id="notice" class="notice" role="status" hidden>
+    <span></span><button id="retry">Retry</button>
+  </section>
+  <div class="workspace" id="workspace" aria-busy="true">
+    <section class="scene" id="scene" aria-label="Native CT planes">
+      <div class="tools">
+        <div class="group views" aria-label="Section">
+          <button data-plane="xy" aria-pressed="true">XY</button>
+          <button data-plane="xz" aria-pressed="false">XZ</button>
+          <button data-plane="yz" aria-pressed="false">YZ</button>
+          <button
+            data-plane="fiber"
+            title="Tangent plane through the mesh vertex"
+            aria-pressed="false"
+          >
+            Fiber plane
+          </button>
+        </div>
+        <div class="group modeset" aria-label="Pointer tool">
+          <button
+            data-tool="point"
+            title="Pick a point on A"
+            aria-label="Pick a point"
+            aria-pressed="true"
+          >
+            <svg><use href="#point" /></svg>
+          </button>
+          <button
+            data-tool="draw"
+            title="Draw a segment on A"
+            aria-pressed="false"
+          >
+            <svg><use href="#draw" /></svg>Draw
+          </button>
+          <button
+            data-tool="pan"
+            title="Pan both views"
+            aria-label="Pan both views"
+            aria-pressed="false"
+          >
+            <svg><use href="#hand" /></svg>
+          </button>
+        </div>
+        <button
+          id="blinkCT"
+          class="quiet"
+          aria-pressed="false"
+          title="Alternate A and C pixels in the right pane"
+        >
+          <svg><use href="#blink" /></svg>Blink
+        </button>
+        <div class="zoom">
+          <button
+            id="zoomOut"
+            class="quiet icon"
+            title="Zoom out"
+            aria-label="Zoom out"
+          >
+            <svg><use href="#minus" /></svg>
+          </button>
+          <button id="zoomValue" class="quiet" title="Reset zoom and pan">
+            1×
+          </button>
+          <button
+            id="zoomIn"
+            class="quiet icon"
+            title="Zoom in"
+            aria-label="Zoom in"
+          >
+            <svg><use href="#plus" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="panels">
+        <section class="panel a" aria-label="Original reconstruction">
+          <div class="panelTitle">
+            <span class="chip">A</span><strong>Original</strong
+            ><span class="axis" id="aSlice"></span>
+          </div>
+          <div class="scan">
+            <canvas
+              id="original"
+              tabindex="0"
+              aria-label="A native CT, pick or draw with a pointer, or move with arrow keys"
+            ></canvas>
+          </div>
+          <div class="coords">
+            <span id="aID"></span><span id="aXYZ"></span>
+          </div>
+        </section>
+        <section class="panel c" aria-label="Alternate reconstruction">
+          <div class="panelTitle">
+            <span class="chip" id="cChip">C</span
+            ><strong id="targetTitle">Alternate</strong
+            ><span class="axis" id="cSlice"></span>
+          </div>
+          <div class="scan">
+            <canvas
+              id="alternate"
+              tabindex="0"
+              aria-label="C native CT, place a manual mark or move it with arrow keys"
+            ></canvas>
+          </div>
+          <div class="coords">
+            <span id="cID"></span><span id="cXYZ"></span>
+          </div>
+        </section>
+      </div>
+      <div class="sliceBar">
+        <label class="slide" for="depth"
+          >Slice
+          <input
+            id="depth"
+            type="range"
+            min="-32"
+            max="32"
+            value="0"
+            step="1"
+          />
+          <output id="depthVal" for="depth">0</output>
+        </label>
+        <label class="slide" for="targetOffset"
+          >C trim
+          <input
+            id="targetOffset"
+            type="range"
+            min="-12"
+            max="12"
+            value="0"
+            step="1"
+          />
+          <output id="trimVal" for="targetOffset">0</output>
+        </label>
+        <label class="slide" for="contrast"
+          >Contrast
+          <input
+            id="contrast"
+            type="range"
+            min="65"
+            max="275"
+            value="139"
+            step="1"
+          />
+        </label>
+        <button
+          id="resetView"
+          title="Reset CT view, line and marks"
+          aria-label="Reset CT view, line and marks"
+          class="quiet icon"
+        >
+          <svg><use href="#reset" /></svg>
+        </button>
+      </div>
+      <div class="patient">
+        <div class="text">
+          <strong id="readTitle">Inspect a point</strong>
+          <div id="readout">
+            Choose a feature in the original reconstruction.
+          </div>
+        </div>
+        <button id="resetLine" class="outline" hidden>Clear line</button>
+        <button id="traceDownload" class="outline" hidden>
+          <svg><use href="#download" /></svg>Line
+        </button>
+        <button id="blind" class="outline">Blind check</button>
+        <button id="reveal" class="solid" hidden>Reveal</button>
+      </div>
+      <div class="options">
+        <label
+          ><input type="checkbox" id="overlays" checked /> Show marks</label
+        >
+        <label><input type="checkbox" id="reference" /> CT reference</label>
+        <span id="offsetLabel"></span>
+      </div>
+    </section>
+    <aside class="inspector" id="inspector">
+      <div class="inspectHead">
+        <h2 id="coverageTitle">Surface coverage</h2>
+        <button class="outline" id="attachCT" hidden>Open CT</button>
+        <button
+          class="outline"
+          id="fibers"
+          title="Compare curved surfaces and XY sections"
+          hidden
+        >
+          Fibers<svg><use href="#out" /></svg>
+        </button>
+        <button
+          id="expandMesh"
+          class="quiet icon"
+          title="Expand or restore the mesh"
+          aria-label="Expand or restore the mesh"
+          aria-pressed="false"
+        >
+          <svg><use href="#expand" /></svg>
+        </button>
+      </div>
+      <div class="meshBody">
+        <div id="meshStage">
+          <canvas
+            id="surface"
+            tabindex="0"
+            aria-label="Surface model. Drag or use arrow keys to rotate. Select a vertex to inspect."
+          ></canvas>
+          <div class="group meshMode">
+            <button data-mesh="3d" aria-pressed="true">3D</button
+            ><button data-mesh="uv" aria-pressed="false">UV</button>
+          </div>
+          <div class="meshZoom">
+            <button
+              id="meshMinus"
+              class="icon quiet"
+              aria-label="Zoom out on mesh"
+            >
+              <svg><use href="#minus" /></svg>
+            </button>
+            <button
+              id="meshPlus"
+              class="icon quiet"
+              aria-label="Zoom in on mesh"
+            >
+              <svg><use href="#plus" /></svg>
+            </button>
+            <button id="meshReset" class="icon quiet" aria-label="Reset mesh">
+              <svg><use href="#reset" /></svg>
+            </button>
+          </div>
+          <span id="meshHint">Drag to rotate</span>
+        </div>
+        <div class="details">
+          <div class="meshId" id="meshId"></div>
+          <div id="selection" hidden></div>
+          <div id="counts">
+            <span id="retained">…</span><span id="total"></span>
+          </div>
+          <div id="bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <dl class="legend" id="legend">
+            <div>
+              <dt>Interior</dt>
+              <dd id="solidCount"></dd>
+            </div>
+            <div>
+              <dt>Transition</dt>
+              <dd id="blendCount"></dd>
+            </div>
+            <div>
+              <dt>Extrapolation</dt>
+              <dd id="outCount"></dd>
+            </div>
+            <div>
+              <dt>Omitted</dt>
+              <dd id="skipCount"></dd>
+            </div>
+          </dl>
+          <p id="mapNote" class="muted"></p>
+          <div id="supportBox">
+            <label class="support"
+              ><input type="checkbox" id="supportOnly" /> Mask
+              extrapolation</label
+            >
+          </div>
+          <button id="exportMesh" class="solid" disabled>
+            <svg><use href="#download" /></svg>Export tifxyz
+          </button>
+          <button id="downloadMap" class="outline" disabled>
+            <svg><use href="#download" /></svg>Map JSON
+          </button>
+        </div>
+      </div>
+    </aside>
+    <div id="busy" role="status"><span>Checking CT and map…</span></div>
+  </div>
+  <section class="evidence" id="evidence" aria-label="Sample result">
+    <div class="caption">
+      <div class="eyebrow" id="caseKind"></div>
+      <p id="caseStory"></p>
+    </div>
+    <div class="metric">
+      <h3>Ordinary error</h3>
+      <span id="ordinaryError"></span>
+    </div>
+    <div class="metric">
+      <h3>Selected error</h3>
+      <span id="methodError"></span>
+    </div>
+    <button class="quiet" id="showEvidence" data-dialog="research">
+      Study details <svg><use href="#out" /></svg>
+    </button>
+  </section>
+  <section id="localNote" hidden>
+    <strong>Local geometry only</strong>
+    <span
+      >No CT supplied for this grid. Inspect the exported mesh against the
+      target volume before use.</span
+    >
+  </section>
+</main>
+<footer class="wrap">
+  <div>
+    Vesuvius Challenge · Native XYZ <span class="sep">/</span>
+    <button class="textBtn" data-dialog="credits">Data &amp; credits</button>
+  </div>
+  <div>
+    <button class="textBtn" data-dialog="research">Research</button
+    ><a
+      href="https://github.com/YosanAI/vesuvius-scanpair"
+      target="_blank"
+      rel="noopener noreferrer"
+      >Source <svg><use href="#out" /></svg
+    ></a>
+  </div>
+</footer>
+<div id="toast" role="status" hidden></div>
+<dialog id="sheetView">
+  <form method="dialog">
+    <div>
+      <div class="eyebrow" id="sheetKicker"></div>
+      <h2>Fibers on the traced surface</h2>
+    </div>
+    <button class="quiet icon" aria-label="Close">
+      <svg><use href="#close" /></svg>
+    </button>
+  </form>
+  <div id="sheetStatus" role="status"></div>
+  <div id="sheetReady" hidden>
+    <div class="sheetTools">
+      <label for="sheetMethod">Compare with</label>
+      <select id="sheetMethod"></select>
+      <label
+        ><input id="sheetOverlay" type="checkbox" checked /> XY contours</label
+      >
+      <button class="outline" id="sheetZoom" aria-pressed="false">2×</button>
+    </div>
+    <p id="sheetCaution" hidden></p>
+    <div class="sheetGrids">
+      <div class="panel a">
+        <div class="panelTitle">
+          <span class="chip">A</span><strong>Original</strong>
+        </div>
+        <canvas
+          id="sheetA"
+          width="481"
+          height="481"
+          aria-label="Original CT on the traced surface"
+        ></canvas>
+        <div class="planeInfo" id="planeA"></div>
+        <canvas
+          id="axialA"
+          width="800"
+          height="388"
+          aria-label="Original in XY"
+        ></canvas>
+      </div>
+      <div class="panel c">
+        <div class="panelTitle">
+          <span class="chip">C</span><strong>Alternate</strong>
+        </div>
+        <canvas
+          id="sheetC"
+          width="481"
+          height="481"
+          aria-label="Target CT at the mapped surface"
+        ></canvas>
+        <div class="planeInfo" id="planeC"></div>
+        <canvas
+          id="axialC"
+          width="800"
+          height="388"
+          aria-label="Alternate in XY"
+        ></canvas>
+      </div>
+    </div>
+    <div id="fiberReport" aria-live="polite"></div>
+    <a id="wideStudy" hidden target="_blank" rel="noopener noreferrer"></a>
+    <p class="fine">
+      Top images sample CT on corresponding triangles. Changing methods moves
+      the surface sampled in C. The XY pixels below stay fixed. Lines mark
+      actual triangle intersections. Missing cells and masked CT stay black.
+      Local CT agreement does not establish sheet identity.
+    </p>
+  </div>
+</dialog>
+<dialog id="catalog">
+  <form method="dialog">
+    <h2>Reconstruction maps</h2>
+    <button class="quiet icon" aria-label="Close">
+      <svg><use href="#close" /></svg>
+    </button>
+  </form>
+  <p>
+    Each file holds one verified A → C pair and its available methods.
+    Coordinates use absolute XYZ voxel centers at level zero.
+  </p>
+  <label for="catalogPair">Scroll and source volume</label>
+  <select id="catalogPair"></select>
+  <div id="catalogBody" aria-live="polite"></div>
+  <div class="catalogActions">
+    <button class="outline" id="catalogSave">
+      <svg><use href="#download" /></svg>Map JSON
+    </button>
+    <button class="solid" id="catalogLoad">
+      <svg><use href="#open" /></svg>Open tifxyz
+    </button>
+  </div>
+  <p class="fine">
+    A map is a lookup by exact IDs. The guarded wave fades to the ordinary fit
+    outside well-sampled regions. Examine amber regions in the alternate CT. A
+    default can reflect the release safety check.
+  </p>
+</dialog>
+<dialog id="guide">
+  <form method="dialog">
+    <h2>Trace a feature from A to C</h2>
+    <button class="quiet icon" aria-label="Close">
+      <svg><use href="#close" /></svg>
+    </button>
+  </form>
+  <p>
+    <a href="watch/" target="_blank" rel="noopener noreferrer"
+      >Watch the 87-second walkthrough ↗</a
+    >
+  </p>
+  <p>
+    Each pair shows two reconstructions of the same X-rays. Open
+    <b>Separate scans</b> to compare the original with a different physical
+    acquisition.
+  </p>
+  <ol>
+    <li>
+      <b>Pick or draw on A.</b> The ring on C is a 3D prediction projected into
+      the fixed target plane. Dashed marks sit more than one voxel off that
+      plane. Change <b>C trim</b> to inspect the depth.
+    </li>
+    <li>
+      <b>Change the transfer map.</b> The pixels stay fixed. Blink alternates A
+      and C on the right. A fiber plane cuts both volumes parallel to the local
+      UV tangent, with an integer crop translation. It does not flatten a whole
+      sheet.
+    </li>
+    <li>
+      <b>Try a blind check.</b> Enter this mode before picking A or switching
+      samples. Place a square on C before revealing the ring. The distance to
+      your mark is separate from the measured CT error at the original sample.
+    </li>
+    <li>
+      <b>Rotate the surface.</b> Use Fibers to see the CT sampled along actual
+      mesh triangles and their intersections with the fixed XY sections. The UV
+      view preserves the grid layout. Select a vertex to see its mapped XYZ.
+      Colors describe the new calibration domain. They cannot verify tissue or
+      sheet identity.
+    </li>
+    <li>
+      <b>Export.</b> Use Maps to check all 18 pairs. Open tifxyz transfers your
+      own surface in the browser. Save a new mesh, mask, diagnostic planes, PNG
+      and receipt. In VC3D, bind to the C volume shown at coordinate scale 1.
+      Always check neighboring slices. For your own grid, pick a vertex in UV
+      and select <b>Open CT</b> to prepare or load the matching local window.
+    </li>
+  </ol>
+  <p>
+    All positions are level-zero XYZ voxel centers. Slice moves both planes.
+    Wheel to zoom, drag with the hand to pan, or use the buttons. Arrow keys
+    move a point on a focused canvas. Escape closes a dialog or enlarged view.
+  </p>
+</dialog>
+<dialog id="local">
+  <form method="dialog">
+    <h2>Open a local surface</h2>
+    <button class="quiet icon" aria-label="Close">
+      <svg><use href="#close" /></svg>
+    </button>
+  </form>
+  <p>
+    Select the files of <b>one original A mesh</b>. The input stays in your
+    browser. The only network resources are public project files.
+  </p>
+  <div class="fileArea" id="drop">
+    <b>Drop the files here</b
+    ><span>meta.json · x.tif · y.tif · z.tif · mask.tif if present</span>
+    <div class="fileBtns">
+      <button class="outline" id="pickFiles">Choose files</button>
+      <button class="outline" id="pickDirectory">Choose folder</button>
+    </div>
+    <input type="file" multiple id="files" hidden />
+    <input type="file" webkitdirectory multiple id="directory" hidden />
+  </div>
+  <p id="fileStatus" role="status"></p>
+  <label for="sourceID">Original volume A</label>
+  <select id="sourceID">
+    <option value="">Read from verified input</option>
+  </select>
+  <label for="targetID">Alternate reconstruction C</label>
+  <select id="targetID" disabled>
+    <option>Choose a source first</option>
+  </select>
+  <label id="confirmBox" hidden
+    ><input id="confirm" type="checkbox" />I verified this original volume and
+    absolute level-zero XYZ. There is no crop offset, axis swap or extra
+    coordinate scaling.</label
+  >
+  <p class="fine">
+    If present, include the complete mask. Files from different private grids of
+    equal size cannot always be identified. The same-acquisition pair is looked
+    up by verified source ID. ScanPair never fits a private mesh. Use the Python
+    CLI above two million vertices.
+  </p>
+  <button id="applyFiles" class="solid" disabled>
+    Transfer locally <svg><use href="#arrow" /></svg>
+  </button>
+</dialog>
+<dialog id="windowDialog">
+  <form method="dialog">
+    <h2>Inspect a local vertex</h2>
+    <button class="quiet icon" aria-label="Close">
+      <svg><use href="#close" /></svg>
+    </button>
+  </form>
+  <p>
+    Pick a vertex in <b>UV</b> or 3D to prepare a command for that point.
+    Replace <b>ORIGINAL.tifxyz</b> with your original folder and use a new
+    output filename.
+  </p>
+  <code id="windowCommand"></code>
+  <button class="outline" id="copyWindow">Copy command</button>
+  <p id="windowConfirm" hidden>
+    Only use <b>--confirm-level-zero</b> if you have checked the volume, XYZ
+    axes, scale and origin.
+  </p>
+  <p>
+    The Python command reads a small pair of native 96³ CT cubes. With
+    <b>--public</b>, the data host sees volume and byte ranges for the area.
+    Omit that flag to read only your cache. The mesh stays local.
+  </p>
+  <p>
+    Open the resulting file here for synchronized planes, drawing and a blind
+    check. The file must match this exact mesh and mask.
+  </p>
+  <button class="solid" id="pickWindow">Open .spct file</button>
+  <input type="file" id="windowFile" accept=".spct" hidden />
+  <p id="windowStatus" role="status"></p>
+  <button class="outline" id="useSample" hidden>
+    View bundled CT at a sample vertex
+  </button>
+</dialog>
+<dialog id="mapInfo">
+  <form method="dialog">
+    <h2>Map and calibration</h2>
+    <button class="quiet icon" aria-label="Close">
+      <svg><use href="#close" /></svg>
+    </button>
+  </form>
+  <div id="methodInfo"></div>
+  <p class="fine">
+    The rotating term fades across 160 voxels inside the calibration hull and at
+    distances of 1,100–1,900 voxels from the nearest control. Outside support
+    the guarded method uses the ordinary fit. The historical PHerc1447 field
+    uses a different calibration.
+  </p>
+  <button id="saveModel" class="outline">
+    <svg><use href="#download" /></svg>Download map JSON
+  </button>
+</dialog>
+<dialog id="research">
+  <form method="dialog">
+    <h2>What the study found</h2>
+    <button class="quiet icon" aria-label="Close">
+      <svg><use href="#close" /></svg>
+    </button>
+  </form>
+  <p>
+    Across ten previously studied scrolls, the locked rule passed
+    <b>1,997 of 2,160</b> new regional attempts within one target voxel. The
+    calibration-selected ordinary fit passed 1,957. The best conventional method
+    per pair, chosen in hindsight, passed 1,969. Adding Villa’s fitting routines
+    raises that to 1,970.
+  </p>
+  <p>
+    There were 41 rescues, one lost hit and 53 missing references. A
+    whole-scroll 95% bootstrap interval for the gain over the selected ordinary
+    fit runs from 0.00 to 4.17 percentage points. It includes zero. The prior
+    PHerc1447 field remains the default after a separate release check.
+  </p>
+  <p>
+    At 412 mesh sites across five scrolls, the rule passed 375 versus 353 for
+    the ordinary fit and 384 for the strongest conventional comparison per pair
+    including Villa. These are local CT checks. Geometry retained in frame can
+    still miss the correct layer. These illustrations were chosen after scoring.
+  </p>
+  <p>
+    <a
+      href="https://github.com/YosanAI/vesuvius-scanpair/tree/main/research"
+      target="_blank"
+      rel="noopener noreferrer"
+      >Read the protocol, errors and limitations ↗</a
+    >
+  </p>
+</dialog>
+<dialog id="credits">
+  <form method="dialog">
+    <h2>Data and credits</h2>
+    <button class="quiet icon" aria-label="Close">
+      <svg><use href="#close" /></svg>
+    </button>
+  </form>
+  <p>
+    CT and surfaces from the Vesuvius Challenge Open Data collection. Public
+    sample reconstructions, geometry, maps and derived measurements are shared
+    under
+    <a
+      href="https://creativecommons.org/licenses/by-nc/4.0/"
+      target="_blank"
+      rel="noopener noreferrer"
+      >CC BY-NC 4.0</a
+    >. Credit the original contributors and identify changes. Source code is
+    MIT.
+  </p>
+  <p id="specificCredit"></p>
+  <p>
+    Ryan Campbell published the same-acquisition offset analysis, matched blocks
+    and C-to-A affine registrations. ScanPair inverts those maps. Thanks to
+    Johannes Rudolph and Villa contributors for registration tools, and the
+    tracers credited in the project.
+  </p>
+  <p>
+    <a
+      href="https://github.com/YosanAI/vesuvius-scanpair/blob/main/NOTICE.md"
+      target="_blank"
+      rel="noopener noreferrer"
+      >Full sources, credits and changes ↗</a
+    >
+  </p>
+</dialog>

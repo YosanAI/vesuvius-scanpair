@@ -1,0 +1,17 @@
+# Exact file bytes are part of the experiment. Avoid checkout-dependent CRLF changes.
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv text eol=lf
+*.vtt text eol=lf
+*.srt text eol=lf
+*.tif binary
+*.npz binary
+*.gz binary
+*.bin binary
+*.mp4 binary
+*.woff2 binary
+# Keep the upstream notices and pinned Villa files byte-for-byte, including whitespace.
+LICENSES/*-OFL.txt -text -whitespace
+research/vendor/villa/*.py -text -whitespace
+research/vendor/villa/LICENSE -text
+*.spct binary

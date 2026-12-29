@@ -1,0 +1,597 @@
+{
+  "primary_volume": {
+    "ordinary": 1957,
+    "policy": 1997,
+    "standard": 1969,
+    "extended": 1970,
+    "prior": 1975,
+    "default": 2005,
+    "villa": 1925,
+    "linear": 1872,
+    "attempts": 2160,
+    "references": 2107,
+    "clusters": 10,
+    "paired": {
+      "ordinary": {
+        "gained": 41,
+        "lost": 1,
+        "net": 40,
+        "delta_pp": 1.8518518518518519,
+        "cluster_interval_pp": [
+          0.0,
+          4.166666666666667
+        ],
+        "gaining": 3,
+        "flat": 7,
+        "losing": 0
+      },
+      "standard": {
+        "gained": 34,
+        "lost": 6,
+        "net": 28,
+        "delta_pp": 1.2962962962962963,
+        "cluster_interval_pp": [
+          -0.18518518518518517,
+          3.5185185185185186
+        ],
+        "gaining": 2,
+        "flat": 7,
+        "losing": 1
+      },
+      "extended": {
+        "gained": 33,
+        "lost": 6,
+        "net": 27,
+        "delta_pp": 1.25,
+        "cluster_interval_pp": [
+          -0.2777777777777778,
+          3.5185185185185186
+        ],
+        "gaining": 2,
+        "flat": 7,
+        "losing": 1
+      },
+      "prior": {
+        "gained": 30,
+        "lost": 8,
+        "net": 22,
+        "delta_pp": 1.0185185185185186,
+        "cluster_interval_pp": [
+          -0.7870370370370371,
+          3.5185185185185186
+        ],
+        "gaining": 2,
+        "flat": 7,
+        "losing": 1
+      },
+      "villa": {
+        "gained": 106,
+        "lost": 34,
+        "net": 72,
+        "delta_pp": 3.3333333333333335,
+        "cluster_interval_pp": [
+          0.32407407407407407,
+          7.407407407407407
+        ],
+        "gaining": 7,
+        "flat": 2,
+        "losing": 1
+      },
+      "linear": {
+        "gained": 167,
+        "lost": 42,
+        "net": 125,
+        "delta_pp": 5.787037037037037,
+        "cluster_interval_pp": [
+          1.8055555555555556,
+          10.74074074074074
+        ],
+        "gaining": 8,
+        "flat": 1,
+        "losing": 1
+      }
+    },
+    "common": {
+      "supported": {
+        "attempts": 1200,
+        "refs": 1188,
+        "ordinary": 1131,
+        "policy": 1171,
+        "standard": 1139,
+        "extended": 1138,
+        "prior": 1141,
+        "default": 1171,
+        "villa": 1124,
+        "linear": 1076
+      },
+      "outside": {
+        "attempts": 960,
+        "refs": 919,
+        "ordinary": 826,
+        "policy": 826,
+        "standard": 830,
+        "extended": 832,
+        "prior": 834,
+        "default": 834,
+        "villa": 801,
+        "linear": 796
+      }
+    }
+  },
+  "primary_mesh": {
+    "ordinary": 125,
+    "policy": 130,
+    "standard": 138,
+    "extended": 138,
+    "prior": 149,
+    "default": 149,
+    "villa": 137,
+    "linear": 137,
+    "attempts": 161,
+    "references": 150,
+    "clusters": 2,
+    "paired": {
+      "ordinary": {
+        "gained": 5,
+        "lost": 0,
+        "net": 5,
+        "delta_pp": 3.1055900621118013,
+        "cluster_interval_pp": [
+          0.0,
+          5.208333333333333
+        ],
+        "gaining": 1,
+        "flat": 1,
+        "losing": 0
+      },
+      "standard": {
+        "gained": 4,
+        "lost": 12,
+        "net": -8,
+        "delta_pp": -4.968944099378882,
+        "cluster_interval_pp": [
+          -8.333333333333334,
+          0.0
+        ],
+        "gaining": 0,
+        "flat": 1,
+        "losing": 1
+      },
+      "extended": {
+        "gained": 4,
+        "lost": 12,
+        "net": -8,
+        "delta_pp": -4.968944099378882,
+        "cluster_interval_pp": [
+          -8.333333333333334,
+          0.0
+        ],
+        "gaining": 0,
+        "flat": 1,
+        "losing": 1
+      },
+      "prior": {
+        "gained": 0,
+        "lost": 19,
+        "net": -19,
+        "delta_pp": -11.801242236024844,
+        "cluster_interval_pp": [
+          -19.791666666666668,
+          0.0
+        ],
+        "gaining": 0,
+        "flat": 1,
+        "losing": 1
+      },
+      "villa": {
+        "gained": 3,
+        "lost": 10,
+        "net": -7,
+        "delta_pp": -4.3478260869565215,
+        "cluster_interval_pp": [
+          -7.291666666666667,
+          0.0
+        ],
+        "gaining": 0,
+        "flat": 1,
+        "losing": 1
+      },
+      "linear": {
+        "gained": 3,
+        "lost": 10,
+        "net": -7,
+        "delta_pp": -4.3478260869565215,
+        "cluster_interval_pp": [
+          -7.291666666666667,
+          0.0
+        ],
+        "gaining": 0,
+        "flat": 1,
+        "losing": 1
+      }
+    },
+    "common": {
+      "supported": {
+        "attempts": 88,
+        "refs": 87,
+        "ordinary": 81,
+        "policy": 86,
+        "standard": 82,
+        "extended": 82,
+        "prior": 86,
+        "default": 86,
+        "villa": 83,
+        "linear": 83
+      },
+      "outside": {
+        "attempts": 73,
+        "refs": 63,
+        "ordinary": 44,
+        "policy": 44,
+        "standard": 56,
+        "extended": 56,
+        "prior": 63,
+        "default": 63,
+        "villa": 54,
+        "linear": 54
+      }
+    }
+  },
+  "all_mesh": {
+    "ordinary": 353,
+    "policy": 375,
+    "standard": 383,
+    "extended": 384,
+    "prior": 395,
+    "default": 394,
+    "villa": 373,
+    "linear": 381,
+    "attempts": 412,
+    "references": 401,
+    "clusters": 5,
+    "paired": {
+      "ordinary": {
+        "gained": 22,
+        "lost": 0,
+        "net": 22,
+        "delta_pp": 5.339805825242719,
+        "cluster_interval_pp": [
+          0.7177033492822966,
+          13.31360946745562
+        ],
+        "gaining": 3,
+        "flat": 2,
+        "losing": 0
+      },
+      "standard": {
+        "gained": 8,
+        "lost": 16,
+        "net": -8,
+        "delta_pp": -1.941747572815534,
+        "cluster_interval_pp": [
+          -5.417607223476298,
+          1.183431952662722
+        ],
+        "gaining": 1,
+        "flat": 2,
+        "losing": 2
+      },
+      "extended": {
+        "gained": 7,
+        "lost": 16,
+        "net": -9,
+        "delta_pp": -2.1844660194174756,
+        "cluster_interval_pp": [
+          -5.643340857787811,
+          0.5813953488372093
+        ],
+        "gaining": 1,
+        "flat": 2,
+        "losing": 2
+      },
+      "prior": {
+        "gained": 3,
+        "lost": 23,
+        "net": -20,
+        "delta_pp": -4.854368932038835,
+        "cluster_interval_pp": [
+          -13.140311804008908,
+          0.5813953488372093
+        ],
+        "gaining": 1,
+        "flat": 2,
+        "losing": 2
+      },
+      "villa": {
+        "gained": 13,
+        "lost": 11,
+        "net": 2,
+        "delta_pp": 0.4854368932038835,
+        "cluster_interval_pp": [
+          -4.375,
+          7.317073170731708
+        ],
+        "gaining": 1,
+        "flat": 3,
+        "losing": 1
+      },
+      "linear": {
+        "gained": 5,
+        "lost": 11,
+        "net": -6,
+        "delta_pp": -1.4563106796116505,
+        "cluster_interval_pp": [
+          -4.67706013363029,
+          0.8130081300813008
+        ],
+        "gaining": 1,
+        "flat": 3,
+        "losing": 1
+      }
+    },
+    "common": {
+      "supported": {
+        "attempts": 274,
+        "refs": 273,
+        "ordinary": 250,
+        "policy": 272,
+        "standard": 264,
+        "extended": 265,
+        "prior": 269,
+        "default": 272,
+        "villa": 259,
+        "linear": 267
+      },
+      "outside": {
+        "attempts": 138,
+        "refs": 128,
+        "ordinary": 103,
+        "policy": 103,
+        "standard": 119,
+        "extended": 119,
+        "prior": 126,
+        "default": 122,
+        "villa": 114,
+        "linear": 114
+      }
+    }
+  },
+  "additional_volume": {
+    "ordinary": 1538,
+    "policy": 1584,
+    "standard": 1592,
+    "extended": 1593,
+    "prior": 1593,
+    "default": 1611,
+    "villa": 1537,
+    "linear": 1573,
+    "attempts": 1728,
+    "references": 1702,
+    "clusters": 7,
+    "paired": {
+      "ordinary": {
+        "gained": 47,
+        "lost": 1,
+        "net": 46,
+        "delta_pp": 2.662037037037037,
+        "cluster_interval_pp": [
+          0.7716049382716049,
+          5.092592592592593
+        ],
+        "gaining": 4,
+        "flat": 3,
+        "losing": 0
+      },
+      "standard": {
+        "gained": 41,
+        "lost": 49,
+        "net": -8,
+        "delta_pp": -0.46296296296296297,
+        "cluster_interval_pp": [
+          -3.009259259259259,
+          2.380952380952381
+        ],
+        "gaining": 3,
+        "flat": 2,
+        "losing": 2
+      },
+      "extended": {
+        "gained": 44,
+        "lost": 53,
+        "net": -9,
+        "delta_pp": -0.5208333333333334,
+        "cluster_interval_pp": [
+          -3.0555555555555554,
+          2.380952380952381
+        ],
+        "gaining": 3,
+        "flat": 2,
+        "losing": 2
+      },
+      "prior": {
+        "gained": 44,
+        "lost": 53,
+        "net": -9,
+        "delta_pp": -0.5208333333333334,
+        "cluster_interval_pp": [
+          -3.0555555555555554,
+          2.380952380952381
+        ],
+        "gaining": 3,
+        "flat": 2,
+        "losing": 2
+      },
+      "villa": {
+        "gained": 86,
+        "lost": 39,
+        "net": 47,
+        "delta_pp": 2.7199074074074074,
+        "cluster_interval_pp": [
+          0.2777777777777778,
+          5.9523809523809526
+        ],
+        "gaining": 5,
+        "flat": 1,
+        "losing": 1
+      },
+      "linear": {
+        "gained": 71,
+        "lost": 60,
+        "net": 11,
+        "delta_pp": 0.6365740740740741,
+        "cluster_interval_pp": [
+          -2.5925925925925926,
+          4.232804232804233
+        ],
+        "gaining": 5,
+        "flat": 0,
+        "losing": 2
+      }
+    },
+    "common": {
+      "supported": {
+        "attempts": 952,
+        "refs": 949,
+        "ordinary": 865,
+        "policy": 911,
+        "standard": 900,
+        "extended": 900,
+        "prior": 900,
+        "default": 924,
+        "villa": 881,
+        "linear": 885
+      },
+      "outside": {
+        "attempts": 776,
+        "refs": 753,
+        "ordinary": 673,
+        "policy": 673,
+        "standard": 692,
+        "extended": 693,
+        "prior": 693,
+        "default": 687,
+        "villa": 656,
+        "linear": 688
+      }
+    }
+  },
+  "additional_mesh": {
+    "ordinary": 228,
+    "policy": 245,
+    "standard": 245,
+    "extended": 246,
+    "prior": 246,
+    "default": 245,
+    "villa": 236,
+    "linear": 244,
+    "attempts": 251,
+    "references": 251,
+    "clusters": 3,
+    "paired": {
+      "ordinary": {
+        "gained": 17,
+        "lost": 0,
+        "net": 17,
+        "delta_pp": 6.772908366533865,
+        "cluster_interval_pp": [
+          0.0,
+          23.728813559322035
+        ],
+        "gaining": 2,
+        "flat": 1,
+        "losing": 0
+      },
+      "standard": {
+        "gained": 4,
+        "lost": 4,
+        "net": 0,
+        "delta_pp": 0.0,
+        "cluster_interval_pp": [
+          -2.0833333333333335,
+          3.389830508474576
+        ],
+        "gaining": 1,
+        "flat": 1,
+        "losing": 1
+      },
+      "extended": {
+        "gained": 3,
+        "lost": 4,
+        "net": -1,
+        "delta_pp": -0.398406374501992,
+        "cluster_interval_pp": [
+          -2.0833333333333335,
+          1.694915254237288
+        ],
+        "gaining": 1,
+        "flat": 1,
+        "losing": 1
+      },
+      "prior": {
+        "gained": 3,
+        "lost": 4,
+        "net": -1,
+        "delta_pp": -0.398406374501992,
+        "cluster_interval_pp": [
+          -2.0833333333333335,
+          1.694915254237288
+        ],
+        "gaining": 1,
+        "flat": 1,
+        "losing": 1
+      },
+      "villa": {
+        "gained": 10,
+        "lost": 1,
+        "net": 9,
+        "delta_pp": 3.585657370517928,
+        "cluster_interval_pp": [
+          0.0,
+          15.254237288135593
+        ],
+        "gaining": 1,
+        "flat": 2,
+        "losing": 0
+      },
+      "linear": {
+        "gained": 2,
+        "lost": 1,
+        "net": 1,
+        "delta_pp": 0.398406374501992,
+        "cluster_interval_pp": [
+          0.0,
+          1.694915254237288
+        ],
+        "gaining": 1,
+        "flat": 2,
+        "losing": 0
+      }
+    },
+    "common": {
+      "supported": {
+        "attempts": 186,
+        "refs": 186,
+        "ordinary": 169,
+        "policy": 186,
+        "standard": 182,
+        "extended": 183,
+        "prior": 183,
+        "default": 186,
+        "villa": 176,
+        "linear": 184
+      },
+      "outside": {
+        "attempts": 65,
+        "refs": 65,
+        "ordinary": 59,
+        "policy": 59,
+        "standard": 63,
+        "extended": 63,
+        "prior": 63,
+        "default": 59,
+        "villa": 60,
+        "linear": 60
+      }
+    }
+  }
+}
