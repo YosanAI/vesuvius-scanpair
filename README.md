@@ -1,6 +1,6 @@
 # ScanPair
 
-**[Open the viewer](https://vesuvius-scanpair.netlify.app/)** · [Watch the 87-second walkthrough](https://vesuvius-scanpair.netlify.app/watch/) · [Get the maps](src/scanpair/data/reconstructions/) · [Illustrated report (PDF)](research/ScanPair-Study.pdf) · [Read the study](research/README.md) · [Separate scans](RESCANS.md)
+**[Open the viewer](https://vesuvius-scanpair.netlify.app/)** · [Watch the 87-second walkthrough](https://vesuvius-scanpair.netlify.app/watch/) · [Get the maps](src/scanpair/data/reconstructions/) · [Illustrated report (PDF)](research/ScanPair-Study.pdf) · [Read the study](research/README.md) · [HARMOS comparison](research/harmos/) · [Separate scans](RESCANS.md)
 
 Move an existing papyrus trace into a different reconstruction of the same X-rays. ScanPair maps every valid `tifxyz` vertex in 3D, keeps the grid layout and writes a new surface. Inspect a fiber, see where the map extrapolates and open the result in VC3D. The original stays untouched.
 
@@ -82,6 +82,12 @@ The locked rule gained 27 / 2,160 over the conventional comparison, **+1.25 perc
 Across 33 public grids, 1,944,170 of 1,957,502 valid vertices remained in frame. We saw no flipped triangles on intact quads. We also imported three outputs into VC3D and saved and reopened small edits on two copies. Geometry checks do not measure the amount of papyrus on the right sheet. Inspect adjacent sections before using an export.
 
 [Study and figures](research/README.md) · [Per-scroll counts](research/results/per-scroll.csv) · [Every attempt](research/results/attempts.csv) · [Protocol](research/PLAN.md) · [VC3D evidence](research/vc3d/README.md)
+
+## How does ScanPair compare with HARMOS?
+
+On 17 shared reconstruction pairs, [HARMOS v2](https://github.com/AndreasHad04/vctomo-align/tree/b9b835f637c2381669dba08d777e846057e110d2) had a median error of **0.157 voxel** against 3,598 local CT matches, compared with **0.323** for the released ScanPair maps. An experimental full wave nearly tied HARMOS at the one-voxel threshold. It is separate from the maps selected by `--auto`.
+
+[**Read the comparison**](research/harmos/) for both projects’ reference sets, the PHerc1447 displacement plot, a downloadable interactive report and the replay scripts. This retrospective comparison covers reconstructions of the same exposures. The physical rescan of PHerc1447 is [evaluated separately](RESCANS.md).
 
 ## Reproduce and test
 
